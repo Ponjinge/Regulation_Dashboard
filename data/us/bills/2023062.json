@@ -1,0 +1,99 @@
+{
+  "id": "d073f85b-0064-437f-bc18-b0e7e0af6f26",
+  "legiscan_id": 2023062,
+  "state": "US",
+  "bill_number": "SB1492",
+  "title": "Deploying American Blockchains Act of 2025",
+  "description": "A bill to require the Secretary of Commerce support the leadership of the United States with respect to the deployment, use, application, and competitiveness of blockchain technology, and for other purposes.",
+  "summary": "This bill directs the Secretary of Commerce to support and advance the United States' leadership in blockchain technology by promoting its deployment, use, and application domestically and competitively on a global scale. The legislation empowers the Commerce Department to take actions that strengthen American competitiveness in blockchain technology across various sectors and applications. The bill affects federal agencies, particularly the Department of Commerce, which would bear responsibility for implementing initiatives related to blockchain development and international positioning.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:50.339+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:57:33.503+00:00",
+  "note": null,
+  "change_hash": "af022b1538c213e5374b27feda84f887",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/1492/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB1492/2025",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 195.",
+  "last_action_date": "2025-10-21",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:54.957998+00:00",
+  "updated_at": "2026-03-25T02:02:59.284965+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d073f85b-0064-437f-bc18-b0e7e0af6f26",
+      "legiscan_people_id": null,
+      "name": "Bernie Moreno",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "d073f85b-0064-437f-bc18-b0e7e0af6f26",
+      "legiscan_people_id": null,
+      "name": "Lisa Rochester",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d073f85b-0064-437f-bc18-b0e7e0af6f26",
+      "legiscan_people_id": null,
+      "name": "Tim Sheehy",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Bernie Moreno",
+  "sponsor_names": [
+    "Bernie Moreno",
+    "Lisa Rochester",
+    "Tim Sheehy"
+  ]
+}

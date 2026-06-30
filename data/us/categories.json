@@ -1,0 +1,168 @@
+{
+  "manifest": {
+    "source": "https://www.bitcoinlaws.io",
+    "data_provider": "Legiscan (via Bitcoin Laws)",
+    "scraped_at": "2026-05-18T03:37:37.804088+00:00",
+    "pages": {
+      "main": "https://www.bitcoinlaws.io/",
+      "reserve_race": null
+    },
+    "extraction": "Next.js RSC flight payload (self.__next_f.push) embedded in HTML",
+    "summary": {
+      "total": 333,
+      "active": 269,
+      "enacted": 22,
+      "dead": 42,
+      "by_state": {
+        "AK": 4,
+        "AL": 6,
+        "AR": 6,
+        "AZ": 11,
+        "CA": 4,
+        "CT": 1,
+        "DE": 4,
+        "FL": 14,
+        "GA": 3,
+        "HI": 7,
+        "IA": 2,
+        "ID": 8,
+        "IL": 7,
+        "IN": 3,
+        "KS": 4,
+        "KY": 6,
+        "LA": 5,
+        "MA": 12,
+        "MD": 11,
+        "ME": 2,
+        "MI": 10,
+        "MN": 11,
+        "MO": 4,
+        "MS": 6,
+        "NC": 2,
+        "NE": 3,
+        "NH": 2,
+        "NJ": 13,
+        "NY": 31,
+        "OH": 2,
+        "OK": 5,
+        "PA": 1,
+        "RI": 10,
+        "SC": 3,
+        "SD": 3,
+        "TN": 10,
+        "US": 57,
+        "UT": 4,
+        "VA": 7,
+        "WA": 4,
+        "WI": 9,
+        "WV": 11,
+        "WY": 5
+      },
+      "by_stage": {
+        "Committee 1": 190,
+        "Introduced": 43,
+        "Chamber 2": 39,
+        "Enacted": 22,
+        "Committee 2": 21,
+        "Chamber 1": 18
+      },
+      "by_party": {
+        "?": 21,
+        "Bipartisan": 59,
+        "D": 120,
+        "R": 133
+      }
+    },
+    "counts": {
+      "bills": 333,
+      "categories": 14,
+      "reserve_race_bills": 0
+    }
+  },
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    },
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ]
+}

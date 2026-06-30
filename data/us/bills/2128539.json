@@ -1,0 +1,63 @@
+{
+  "id": "69a50beb-8c5e-4c68-a2d5-f0ff4df1193a",
+  "legiscan_id": 2128539,
+  "state": "KY",
+  "bill_number": "HB825",
+  "title": "AN ACT relating to digital assets.",
+  "description": "Amend KRS 369.130 to make technical amendments.",
+  "summary": "This Kentucky bill makes technical amendments to state law governing digital assets under KRS 369.130. The specific changes aim to clarify or update existing regulations related to digital asset treatment, though the exact modifications are not detailed in the provided description. The amendment affects how digital assets are regulated under Kentucky state law.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:28.242+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:29.072+00:00",
+  "note": null,
+  "change_hash": "de5f9ebe4701fa091cace13415528a28",
+  "state_link": "https://apps.legislature.ky.gov/record/26RS/hb825.html",
+  "legiscan_url": "https://legiscan.com/KY/bill/HB825/2026",
+  "last_action": "to Banking & Insurance (H)",
+  "last_action_date": "2026-03-10",
+  "session_id": 2247,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:39.476821+00:00",
+  "updated_at": "2026-03-25T02:02:55.81606+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "69a50beb-8c5e-4c68-a2d5-f0ff4df1193a",
+      "legiscan_people_id": null,
+      "name": "Tom Smith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Tom Smith",
+  "sponsor_names": [
+    "Tom Smith"
+  ]
+}

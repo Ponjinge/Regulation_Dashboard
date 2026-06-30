@@ -1,0 +1,115 @@
+{
+  "id": "4f0640e1-bf80-4f9d-be13-a7432e49858a",
+  "legiscan_id": 2066375,
+  "state": "KY",
+  "bill_number": "SB32",
+  "title": "AN ACT relating to measures to strengthen Kentucky's economic infrastructure.",
+  "description": "$22",
+  "summary": "This Kentucky bill strengthens the state's economic infrastructure by prohibiting state participation in central bank digital currencies while establishing Kentucky gold and silver specie as legal tender and creating a bullion depository system. It regulates virtual currency kiosks through new licensing, reporting, and operational requirements enforced by the Department of Financial Institutions, and prohibits ownership of digital asset mining businesses by foreign parties with enforcement mechanisms led by the Attorney General. The bill also permits the State Investment Commission to invest up to 10% of excess funds in bullion while requiring various administrative regulations to be promulgated by January 1, 2027.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:52:55.177+00:00",
+  "note": null,
+  "change_hash": "24f7e8d07f9b67c06e9e37a9709d8bf9",
+  "state_link": "https://apps.legislature.ky.gov/record/26RS/sb32.html",
+  "legiscan_url": "https://legiscan.com/KY/bill/SB32/2026",
+  "last_action": "WITHDRAWN",
+  "last_action_date": "2026-02-18",
+  "session_id": 2247,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:48.594016+00:00",
+  "updated_at": "2026-03-25T02:04:51.633608+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "4f0640e1-bf80-4f9d-be13-a7432e49858a",
+      "legiscan_people_id": null,
+      "name": "Steve Rawlings",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "4f0640e1-bf80-4f9d-be13-a7432e49858a",
+      "legiscan_people_id": null,
+      "name": "Lindsey Tichenor",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4f0640e1-bf80-4f9d-be13-a7432e49858a",
+      "legiscan_people_id": null,
+      "name": "Aaron Reed",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Money Transmission",
+    "Mining & Energy",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "money-transmission",
+    "mining-energy",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Steve Rawlings",
+  "sponsor_names": [
+    "Steve Rawlings",
+    "Lindsey Tichenor",
+    "Aaron Reed"
+  ]
+}

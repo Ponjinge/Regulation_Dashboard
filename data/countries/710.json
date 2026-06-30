@@ -1,0 +1,137 @@
+{
+  "table_summary": {
+    "id": 710,
+    "name": "South Africa",
+    "stage": 3,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat-backed stablecoins currently operate unregulated as issuers. Six ZAR-pegged fiat-backed stablecoins identified in 2024. SARB's upcoming draft e-money directive may bring fiat-referenced stablecoins under prudential oversight, but this remains in draft consultation phase with no final approval. No mandatory reserve backing, custody, or redemption requirements currently enforced.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins treated as crypto assets under IFWG framework. No restrictions on issuance or operation. Limited domestic use; not a current regulatory priority. No specific regulatory requirements",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are legally possible, but unregulated. Treated as crypto assets with no specific rules for commodity reserve composition or custody.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not explicitly prohibited, but recognized as highest-risk category following TerraUSD collapse. South African regulators have not yet formally restricted them, pending comprehensive Phase 2 regulatory recommendations from IFWG. Currently permissible but unregulated.",
+    "is_stablecoin_specific": 0,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 710,
+  "url": "https://tracker.stride.sc/country.html?id=710",
+  "detail": {
+    "id": 710,
+    "name": "South Africa",
+    "stage": 3,
+    "is_stablecoin_specific": 0,
+    "yield_allowed": 2,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat-backed stablecoins currently operate unregulated as issuers. Six ZAR-pegged fiat-backed stablecoins identified in 2024. SARB's upcoming draft e-money directive may bring fiat-referenced stablecoins under prudential oversight, but this remains in draft consultation phase with no final approval. No mandatory reserve backing, custody, or redemption requirements currently enforced.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins treated as crypto assets under IFWG framework. No restrictions on issuance or operation. Limited domestic use; not a current regulatory priority. No specific regulatory requirements",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are legally possible, but unregulated. Treated as crypto assets with no specific rules for commodity reserve composition or custody.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not explicitly prohibited, but recognized as highest-risk category following TerraUSD collapse. South African regulators have not yet formally restricted them, pending comprehensive Phase 2 regulatory recommendations from IFWG. Currently permissible but unregulated.",
+    "description": "South Africa currently has no dedicated stablecoin regulatory framework. The Financial Stability Board assessed South Africa in October 2025 as having \"no framework in place\" for regulating global stablecoin arrangements. Stablecoins are treated as a type of crypto asset under the IFWG's 2021 Position Paper on Crypto Assets. Only crypto asset service providers are regulated under the FSCA's FAIS Act and FIC's AML/CFT requirements (since 2022). Stablecoin issuers face no prudential regulation: anyone can issue a stablecoin without regulatory approval, and there are no mandatory requirements for reserve backing, custody, disclosure, or redemption rights. The IFWG conducted Phase 1 (diagnostic) in 2024 focusing on ZAR-pegged stablecoins; Phase 2 regulatory recommendations remain pending. SARB and National Treasury are developing a comprehensive framework expected to progress in 2026, including cross-border crypto transaction oversight and potential amendments to exchange control regulations. ",
+    "regulator_name": "South African Reserve Bank (SARB); Financial Sector Conduct Authority (FSCA); Financial Intelligence Centre (FIC)",
+    "regulator_description": "SARB: Central bank responsible for financial stability, prudential regulation of banks, and monetary policy. Currently developing stablecoin prudential framework in collaboration with National Treasury. November 2025 flagged crypto/stablecoins as new financial stability risk; published draft e-money directive potentially capturing fiat-referenced stablecoins. Expects regulatory progress in 2026. \nFSCA: Market conduct regulator supervising ~300 licensed crypto asset service providers (intermediaries, exchanges, advisors) under FAIS Act since October 2022. Does NOT regulate stablecoin issuers as product providers. Established Crypto Asset Supervisory Engagement Forum (August 2025). \nFIC: AML/CFT/CPF supervisor requiring crypto asset service providers to be accountable institutions since December 2022, including KYC and suspicious transaction reporting obligations.\n",
+    "sponsor_issuer_id": null,
+    "currency": "ZAR",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 2,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 90,
+      "country_id": 710,
+      "title": "SARS Crypto-Asset Reporting Framework (CARF) Regulations (Draft)",
+      "enacted_date": "Draft published December 2025 (effective March 2026)",
+      "description": "STATUS: DRAFT - NOT YET LAW. Tax-focused regulations requiring reporting of crypto holdings and transactions for international exchange of information and tax compliance. Not directly regulating stablecoin issuance, but creates reporting obligations.",
+      "citation": "https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Draft-2025-29-Draft-CARF-Regulations-for-Public-Comment-15-September-2025.pdf"
+    },
+    {
+      "id": 89,
+      "country_id": 710,
+      "title": "SARB Draft Authorisation Framework for E-Money and Payment Activities (Draft)",
+      "enacted_date": "2025-11-14",
+      "description": "STATUS: DRAFT - NOT YET LAW. Public consultation period closed 5 December 2025. Proposes expanded definition of \"e-money\" that would potentially capture fiat-backed stablecoins within SARB's prudential regulatory framework. Would require authorization, capital requirements, governance standards, client fund safeguarding, and regulatory reporting for covered issuers. Finalized rules expected 2026.",
+      "citation": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/consultation-documentation/Authorisation%20Framework%20-%2014%20November%202025.pdf"
+    },
+    {
+      "id": 88,
+      "country_id": 710,
+      "title": "Financial Intelligence Centre Act, 38 of 2001 (FICA) - Amendment to Schedule 1",
+      "enacted_date": "2022-12-19",
+      "description": "Designates Crypto Asset Service Providers as \"accountable institutions\" under Schedule 1 of FICA (via Government Gazette 47596, published 29 November 2022). Requires all CASPs to register with FIC and implement AML/CFT/CPF compliance programs, including KYC, suspicious transaction reporting, and risk-based monitoring. No anonymous crypto transactions legally permitted in South Africa.",
+      "citation": "https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf"
+    },
+    {
+      "id": 51,
+      "country_id": 710,
+      "title": "FSCA Declaration of Crypto Assets as Financial Products",
+      "enacted_date": "2022-10-19",
+      "description": "Declared all crypto-assets (including stablecoins) as financial products under the Financial Advisory and Intermediary Services (FAIS) Act, requiring registration and compliance.",
+      "citation": "https://www.gov.za/sites/default/files/gcis_document/202210/47334gen1350.pdf"
+    },
+    {
+      "id": 87,
+      "country_id": 710,
+      "title": "FSCA General Notice 1350 of 2022 - Declaration of Crypto Assets as Financial Product",
+      "enacted_date": "2022-10-19",
+      "description": "FSCA declares crypto assets as \"financial products\" under the FAIS Act, establishing a licensing regime for Crypto Asset Service Providers (CASPs). Defines crypto assets as digital representations of value using cryptographic techniques and distributed ledger technology. Exempts crypto miners and NFT service providers from licensing requirements.",
+      "citation": "https://www.gov.za/sites/default/files/gcis_document/202210/47334gen1350.pdf"
+    },
+    {
+      "id": 52,
+      "country_id": 710,
+      "title": "Position Paper on Crypto Assets (SARB / Intergovernmental Fintech Working Group - IFWG)",
+      "enacted_date": "2021-06-11",
+      "description": "Outlined South Africa's regulatory stance on crypto-assets, recommending AML/CFT compliance, licensing, and integration of stablecoins under financial regulation.",
+      "citation": "https://www.resbank.co.za/content/dam/sarb/publications/media-releases/2021/fintech/IFWG%20CAR%20WG%20Position%20paper%20on%20crypto%20assets.pdf"
+    }
+  ],
+  "events": [],
+  "issuers": [
+    {
+      "id": 39,
+      "name": "Super Money",
+      "official_name": "Super Money SA (Pty) Ltd (a wholly owned subsidiary of the NYSE-listed Super Group Limited)",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 44,
+      "name": "ZAR Universal Network",
+      "official_name": "ZAR Universal Network",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

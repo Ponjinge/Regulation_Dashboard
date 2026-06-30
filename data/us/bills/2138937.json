@@ -1,0 +1,81 @@
+{
+  "id": "e1dcc1a7-7b02-4b22-8284-30b7ee7af7a4",
+  "legiscan_id": 2138937,
+  "state": "US",
+  "bill_number": "SB4251",
+  "title": "A bill to direct the Secretary of Commerce to establish a voluntary Mined in America Certification Program, to use Federal programs and authorities to promote the replacement of mining hardware related to foreign adversaries with compute infrastructure manufactured in the United States or friendly nations, and for other purposes.",
+  "description": "A bill to direct the Secretary of Commerce to establish a voluntary Mined in America Certification Program, to use Federal programs and authorities to promote the replacement of mining hardware related to foreign adversaries with compute infrastructure manufactured in the United States or friendly nations, and for other purposes.",
+  "summary": "This bill directs the Secretary of Commerce to establish a voluntary certification program called \"Mined in America\" to promote domestic mining and computing infrastructure. It authorizes the federal government to use its programs and authorities to encourage the replacement of mining hardware connected to foreign adversaries with computing equipment manufactured in the United States or allied nations. The legislation aims to strengthen domestic control over critical mining and computing technology supply chains.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-10T02:53:23.109+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-04-09T15:18:14.053+00:00",
+  "note": null,
+  "change_hash": "66e0e8e7df68fa8d09d23697b95b3ca6",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/4251/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB4251/2025",
+  "last_action": "Read twice and referred to the Committee on Finance.",
+  "last_action_date": "2026-03-26",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-04-09T15:15:23.98696+00:00",
+  "updated_at": "2026-04-10T02:53:23.129502+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e1dcc1a7-7b02-4b22-8284-30b7ee7af7a4",
+      "legiscan_people_id": null,
+      "name": "Bill Cassidy",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "e1dcc1a7-7b02-4b22-8284-30b7ee7af7a4",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Bill Cassidy",
+  "sponsor_names": [
+    "Bill Cassidy",
+    "Cynthia Lummis"
+  ]
+}

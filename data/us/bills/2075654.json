@@ -1,0 +1,151 @@
+{
+  "id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+  "legiscan_id": 2075654,
+  "state": "NJ",
+  "bill_number": "S2141",
+  "title": "Prohibits cryptocurrency automatic teller machines.",
+  "description": "Prohibits cryptocurrency automatic teller machines.",
+  "summary": "This bill prohibits any business entity from owning, controlling, installing, managing, selling, or offering for sale cryptocurrency automatic teller machines (ATMs) in New Jersey. The prohibition is enacted as an unlawful practice under the state's consumer fraud act, with violations subject to penalties of up to $10,000 for a first offense and $20,000 for subsequent offenses, along with potential cease and desist orders and damages. The bill aims to protect consumers from cryptocurrency ATM-related scams, which the Federal Trade Commission reports have resulted in fraud losses exceeding $110 million in 2023 and $65 million in the first half of 2024.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:30.072+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:37.26+00:00",
+  "note": null,
+  "change_hash": "8a89dda319a57b014c7ea23ba25c57b7",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/S2141",
+  "legiscan_url": "https://legiscan.com/NJ/bill/S2141/2026",
+  "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:55.354761+00:00",
+  "updated_at": "2026-03-25T02:03:12.306621+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Paul Moriarty",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "M. Teresa Ruiz",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Brian Stack",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Angela Mcknight",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Shirley Turner",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Joseph Cryan",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f95ca290-8368-4495-8f27-99fbbd7155ec",
+      "legiscan_people_id": null,
+      "name": "Benjie Wimberly",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Paul Moriarty",
+  "sponsor_names": [
+    "Paul Moriarty",
+    "M. Teresa Ruiz",
+    "Brian Stack",
+    "Patrick Diegnan",
+    "Angela Mcknight",
+    "Shirley Turner",
+    "Linda Greenstein",
+    "Joseph Cryan",
+    "Benjie Wimberly"
+  ]
+}

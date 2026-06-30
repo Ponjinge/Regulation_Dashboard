@@ -1,0 +1,107 @@
+{
+  "id": "b20a703e-ded1-47fc-b3be-d4cd1f4752b2",
+  "legiscan_id": 2069495,
+  "state": "FL",
+  "bill_number": "S1568",
+  "title": "Use of Digital Currency by the Department of Financial Services",
+  "description": "Establishing the Florida Stablecoin Pilot Program within the Department of Financial Services; authorizing the department to accept payment stablecoins; authorizing the department to conduct examinations, audits, and investigations of permitted payment stablecoin issuers; requiring the department to monitor and evaluate the pilot program and collect certain data, etc.",
+  "summary": "This bill establishes a stablecoin pilot program within Florida's Department of Financial Services, allowing the department to accept payments in digital currencies backed by stable assets. The department is authorized to examine, audit, and investigate companies that issue these payment stablecoins and must monitor the program's performance by collecting and evaluating relevant data. The legislation affects the Department of Financial Services, stablecoin issuers seeking to participate in the pilot program, and potentially Florida residents and businesses using these digital payment options.",
+  "status": 3,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:08.478+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:56.077+00:00",
+  "note": null,
+  "change_hash": "a0905d65c6da200b160a6f2b2dea2a17",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/1568",
+  "legiscan_url": "https://legiscan.com/FL/bill/S1568/2026",
+  "last_action": "Ordered enrolled",
+  "last_action_date": "2026-03-17",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:31.737897+00:00",
+  "updated_at": "2026-03-25T02:04:47.49856+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b20a703e-ded1-47fc-b3be-d4cd1f4752b2",
+      "legiscan_people_id": null,
+      "name": "Appropriations Committee on Agriculture, Environment, and General Government",
+      "party": "",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "b20a703e-ded1-47fc-b3be-d4cd1f4752b2",
+      "legiscan_people_id": null,
+      "name": "Banking and Insurance",
+      "party": "",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b20a703e-ded1-47fc-b3be-d4cd1f4752b2",
+      "legiscan_people_id": null,
+      "name": "Nicola DiCeglie",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Government Use & Oversight",
+    "Payments & Commerce",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "government-use-oversight",
+    "payments-commerce",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Appropriations Committee on Agriculture, Environment, and General Government",
+  "sponsor_names": [
+    "Appropriations Committee on Agriculture, Environment, and General Government",
+    "Banking and Insurance",
+    "Nicola DiCeglie"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "16ee5145-27a4-4f58-bd32-ba15625a7574",
+  "legiscan_id": 2055892,
+  "state": "FL",
+  "bill_number": "H0601",
+  "title": "Jurisdiction Over Virtual Currency Transactions",
+  "description": "Provides for jurisdiction over virtual currency transactions originating in this state & when certain acts occur in this state.",
+  "summary": "This Florida bill establishes jurisdiction for the state to regulate virtual currency transactions that originate within Florida or involve certain activities occurring within the state. The measure clarifies the legal authority of Florida courts and agencies to oversee virtual currency dealings conducted by individuals and companies engaged in such transactions. By defining when Florida has jurisdiction over these digital asset transactions, the bill aims to create a clear legal framework for enforcing state laws related to virtual currency activities.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:49:31.609+00:00",
+  "note": null,
+  "change_hash": "5c6e4b37d7daa3d2cb224e0ce149f055",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/601",
+  "legiscan_url": "https://legiscan.com/FL/bill/H0601/2026",
+  "last_action": "Died in Criminal Justice Subcommittee",
+  "last_action_date": "2026-03-13",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:26.647799+00:00",
+  "updated_at": "2026-03-25T02:02:58.522243+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "16ee5145-27a4-4f58-bd32-ba15625a7574",
+      "legiscan_people_id": null,
+      "name": "Bill Partington",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Bill Partington",
+  "sponsor_names": [
+    "Bill Partington"
+  ]
+}

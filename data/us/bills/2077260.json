@@ -1,0 +1,105 @@
+{
+  "id": "e834e869-6379-45dd-8ed1-da269cac047a",
+  "legiscan_id": 2077260,
+  "state": "NJ",
+  "bill_number": "S775",
+  "title": "\"Virtual Currency and Blockchain Regulation Act.\"",
+  "description": "\"Virtual Currency and Blockchain Regulation Act.\"",
+  "summary": "This New Jersey bill establishes a regulatory framework for virtual currency and blockchain-based digital assets, requiring developers and sellers of open blockchain tokens to file a notice of intent with the Department of Banking and Insurance and pay a $1,000 filing fee before offering tokens for sale. The bill classifies digital assets into three categories—digital consumer assets, digital securities, and virtual currency—each with different regulatory treatment, and imposes duties on facilitators (those reselling tokens) to verify proper registration and ensure tokens comply with consumptive use requirements. Violations constitute unlawful practices subject to enforcement by the state's consumer protection laws, and the bill also establishes rules for securing interests in digital assets through control agreements rather than traditional filing methods.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:29.141+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:32.775+00:00",
+  "note": null,
+  "change_hash": "025b15e0a228cd120691a3b044b9f162",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/S775",
+  "legiscan_url": "https://legiscan.com/NJ/bill/S775/2026",
+  "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:55.435579+00:00",
+  "updated_at": "2026-03-25T02:03:05.870138+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e834e869-6379-45dd-8ed1-da269cac047a",
+      "legiscan_people_id": null,
+      "name": "Robert Singer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "e834e869-6379-45dd-8ed1-da269cac047a",
+      "legiscan_people_id": null,
+      "name": "Vin Gopal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Consumer Protection",
+    "Securities & Tokens",
+    "Digital Asset Custody",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "consumer-protection",
+    "securities-tokens",
+    "digital-asset-custody",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Robert Singer",
+  "sponsor_names": [
+    "Robert Singer",
+    "Vin Gopal"
+  ]
+}

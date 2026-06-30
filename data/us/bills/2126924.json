@@ -1,0 +1,119 @@
+{
+  "id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+  "legiscan_id": 2126924,
+  "state": "RI",
+  "bill_number": "S2648",
+  "title": "Expands the definition of operator to anyone who enables customers to purchase virtual currency. Expands the definition of a transaction to include a digital product or application where payment is made in person or through a third party intermediary.",
+  "description": "FINANCIAL INSTITUTIONS -- CURRENCY TRANSMISSIONS - Expands the definition of operator to anyone who enables customers to purchase virtual currency. Expands the definition of a transaction to include a digital product or application where payment is made in person or through a third party intermediary.",
+  "summary": "This Rhode Island bill expands financial regulations governing virtual currency by broadening who is considered an \"operator\" to include anyone who enables customers to purchase virtual currency. It also expands the definition of \"transaction\" to cover digital products or applications where payment occurs in person or through a third-party intermediary, bringing more financial exchanges under state oversight of currency transmission rules.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-16T14:00:58.464+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:04.066+00:00",
+  "note": null,
+  "change_hash": "ade62380cc6030a156fa5c7ec7d1c7e7",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/S2648/2026",
+  "last_action": "Committee recommended measure be held for further study",
+  "last_action_date": "2026-04-14",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:43.06437+00:00",
+  "updated_at": "2026-04-16T14:00:58.493468+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+      "legiscan_people_id": null,
+      "name": "Victoria Gu",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+      "legiscan_people_id": null,
+      "name": "Robert Britto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+      "legiscan_people_id": null,
+      "name": "Samuel Bell",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+      "legiscan_people_id": null,
+      "name": "David Tikoian",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "71269f23-6b6d-4e93-b256-b5e4583e1203",
+      "legiscan_people_id": null,
+      "name": "Meghan Kallman",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Victoria Gu",
+  "sponsor_names": [
+    "Victoria Gu",
+    "Robert Britto",
+    "Samuel Bell",
+    "David Tikoian",
+    "Meghan Kallman"
+  ]
+}

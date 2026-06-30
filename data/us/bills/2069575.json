@@ -1,0 +1,63 @@
+{
+  "id": "ea865a1e-1cda-4698-9643-1df650a1dfc5",
+  "legiscan_id": 2069575,
+  "state": "VA",
+  "bill_number": "HB293",
+  "title": "Corporations; limited liability decentralized autonomous orgs. (LLDs), delayed effective date.",
+  "description": "$1d",
+  "summary": "This Virginia bill creates a new legal structure called a Limited Liability Decentralized Autonomous Organization (LLD) that operates using blockchain technology and smart contracts, allowing groups to form these entities by filing with the State Corporation Commission. LLDs and their participants would have limited liability protection for the organization's debts and obligations, similar to traditional limited liability companies, and the bill establishes rules for how they operate, including requirements for bylaws, operating agreements, smart contracts, and management of participant interests. The law takes effect on January 1, 2028.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:34.238+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:50:58.937+00:00",
+  "note": null,
+  "change_hash": "1910af51226ec53fadb92ee5decea0c2",
+  "state_link": "https://lis.virginia.gov/bill-details/20261/HB293",
+  "legiscan_url": "https://legiscan.com/VA/bill/HB293/2026",
+  "last_action": "Passed by indefinitely in Commerce and Labor (15-Y 0-N)",
+  "last_action_date": "2026-03-09",
+  "session_id": 2237,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:38.153484+00:00",
+  "updated_at": "2026-03-25T02:04:17.320564+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ea865a1e-1cda-4698-9643-1df650a1dfc5",
+      "legiscan_people_id": null,
+      "name": "Dan Helmer",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT"
+  ],
+  "category_slugs": [
+    "blockchain-dlt"
+  ],
+  "primary_sponsor": "Dan Helmer",
+  "sponsor_names": [
+    "Dan Helmer"
+  ]
+}

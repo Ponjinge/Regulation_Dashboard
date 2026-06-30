@@ -1,0 +1,79 @@
+{
+  "id": "273da87e-0be1-4cb3-8707-32a526293cb4",
+  "legiscan_id": 2089334,
+  "state": "MS",
+  "bill_number": "HB1625",
+  "title": "Virtual currency kiosks; require licensure in accordance with Money Transmission Modernization Act.",
+  "description": "An Act To Prohibit A Person From Operating A Virtual Currency Kiosk Without Being Licensed Under The Money Transmission Modernization Act; To Define Terms; To Require Certain Disclosures By Virtual Currency Kiosk Operators Regarding The Risks Of Virtual Currency Kiosk Transactions; To Require Virtual Currency Kiosk Operators To Provide Receipts To Customers; To Provide Fee Limits And Daily Transaction Limits; To Amend Sections 75-16-21 And 75-16-69, Mississippi Code Of 1972, To Conform With The Provisions Of This Act; To Provide That Property Used, Intended For Use Or Derived From Certain Criminal Activity Is Subject To Civil Forfeiture; To Bring Forward Sections 75-16-71 Through 75-16-85, Mississippi Code Of 1972, For The Purpose Of Possible Amendment; And For Related Purposes.",
+  "summary": "This Mississippi bill requires anyone operating a virtual currency kiosk to obtain a license under the state's Money Transmission Modernization Act, effectively prohibiting unlicensed kiosk operations. The legislation establishes consumer protections including mandatory risk disclosures, receipt requirements, and limits on transaction fees and daily transaction amounts. The bill also allows property used in or derived from certain criminal activities involving virtual currency kiosks to be subject to civil forfeiture.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-14T15:42:27.315+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:48:02.108+00:00",
+  "note": null,
+  "change_hash": "82d4377f00df10f9abab303f5c0b8e9e",
+  "state_link": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1625.xml",
+  "legiscan_url": "https://legiscan.com/MS/bill/HB1625/2026",
+  "last_action": "Approved by Governor",
+  "last_action_date": "2026-04-08",
+  "session_id": 2249,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:21.912643+00:00",
+  "updated_at": "2026-04-14T15:42:27.333407+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "273da87e-0be1-4cb3-8707-32a526293cb4",
+      "legiscan_people_id": null,
+      "name": "Shane Aguirre",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Shane Aguirre",
+  "sponsor_names": [
+    "Shane Aguirre"
+  ]
+}

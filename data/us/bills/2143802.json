@@ -1,0 +1,109 @@
+{
+  "id": "8f5631f2-b7ba-4918-9c12-47dd75d55ee1",
+  "legiscan_id": 2143802,
+  "state": "DE",
+  "bill_number": "SB18",
+  "title": "An Act To Amend Title 5 Of The Delaware Code Relating To Money Transmission.",
+  "description": "An Act To Amend Title 5 Of The Delaware Code Relating To Money Transmission.",
+  "summary": "This Delaware bill repeals and completely rewrites the state's money transmission regulations, establishing the \"Delaware Money Transmission and Virtual Currency Modernization Act.\" The new law modernizes licensing requirements and safety standards for money transmission services and virtual currency activities, while reducing regulatory burdens and protecting consumers from financial crime. The bill affects money transmission companies, virtual currency businesses, and the State Bank Commissioner who oversees licensing and supervision of these entities.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-14T17:02:29.752+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-04-20T18:43:36.025+00:00",
+  "note": null,
+  "change_hash": "cf433ffd32e2eaf39cfd43a39da3d1d5",
+  "state_link": "https://legis.delaware.gov/BillDetail?LegislationId=143117",
+  "legiscan_url": "https://legiscan.com/DE/bill/SB18/2025",
+  "last_action": "Not Worked in Committee",
+  "last_action_date": "2026-05-13",
+  "session_id": 2163,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-04-20T18:42:38.33375+00:00",
+  "updated_at": "2026-05-14T17:02:29.777796+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8f5631f2-b7ba-4918-9c12-47dd75d55ee1",
+      "legiscan_people_id": null,
+      "name": "Spiros Mantzavinos",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8f5631f2-b7ba-4918-9c12-47dd75d55ee1",
+      "legiscan_people_id": null,
+      "name": "Brian Pettyjohn",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8f5631f2-b7ba-4918-9c12-47dd75d55ee1",
+      "legiscan_people_id": null,
+      "name": "William Bush",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8f5631f2-b7ba-4918-9c12-47dd75d55ee1",
+      "legiscan_people_id": null,
+      "name": "Jeffrey Spiegelman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Spiros Mantzavinos",
+  "sponsor_names": [
+    "Spiros Mantzavinos",
+    "Brian Pettyjohn",
+    "William Bush",
+    "Jeffrey Spiegelman"
+  ]
+}

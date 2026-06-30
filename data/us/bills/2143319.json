@@ -1,0 +1,79 @@
+{
+  "id": "de8c03d8-87da-4925-bf93-141b111b68fd",
+  "legiscan_id": 2143319,
+  "state": "MA",
+  "bill_number": "S3048",
+  "title": "To stop cryptocurrency ATM misuse (\"SCAM\" Act)",
+  "description": "For legislationfor legislation to establish regulations on certain virtual currencies for fraud prevention, report the accompanying bill (Senate, No. 3048).",
+  "summary": "This Massachusetts bill aims to prevent fraud and misuse of cryptocurrency ATMs by establishing regulatory requirements for virtual currency transactions. The legislation would apply to operators and providers of cryptocurrency ATMs and related services to reduce their use in fraudulent schemes. The bill includes provisions requiring reporting and compliance measures to combat cryptocurrency-related fraud.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-17T17:41:39.351+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-04-20T18:43:37.076+00:00",
+  "note": null,
+  "change_hash": "7d386ce95af563fbbe39eda0befbf4d7",
+  "state_link": "https://malegislature.gov/Bills/194/S3048",
+  "legiscan_url": "https://legiscan.com/MA/bill/S3048/2025",
+  "last_action": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+  "last_action_date": "2026-04-15",
+  "session_id": 2182,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-04-17T17:39:35.266159+00:00",
+  "updated_at": "2026-04-20T18:43:37.100096+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "de8c03d8-87da-4925-bf93-141b111b68fd",
+      "legiscan_people_id": null,
+      "name": "Joint Committee on Financial Services",
+      "party": "",
+      "role": "Jnt",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Joint Committee on Financial Services",
+  "sponsor_names": [
+    "Joint Committee on Financial Services"
+  ]
+}

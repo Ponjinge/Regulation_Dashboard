@@ -1,0 +1,87 @@
+{
+  "id": "ce97f7c7-709d-4942-ac47-a9e3dce40680",
+  "legiscan_id": 2091794,
+  "state": "MS",
+  "bill_number": "SB2709",
+  "title": "Virtual currency kiosks and civil forfeiture of property used in the course of crimes; create provisions concerning.",
+  "description": "$25",
+  "summary": "This Mississippi bill establishes licensing and regulatory requirements for virtual currency kiosk operators, including mandates for customer disclosures about risks, transaction fee caps of 15%, daily transaction limits, fraud detection using blockchain analytics software, and designation of a chief compliance officer. The bill prohibits operators from using \"ATM\" terminology and requires enhanced protections for elderly customers, customer identification, and acknowledgment of all required disclosures. Additionally, the bill grants civil forfeiture authority to the Attorney General and law enforcement to seize property used in certain crimes under specified conditions.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:54:06.346+00:00",
+  "note": null,
+  "change_hash": "aef60a051d9544e44853ce9eb2e80dd1",
+  "state_link": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2709.xml",
+  "legiscan_url": "https://legiscan.com/MS/bill/SB2709/2026",
+  "last_action": "Died In Committee",
+  "last_action_date": "2026-02-03",
+  "session_id": 2249,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:53.599318+00:00",
+  "updated_at": "2026-03-25T02:03:10.953271+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ce97f7c7-709d-4942-ac47-a9e3dce40680",
+      "legiscan_people_id": null,
+      "name": "Nicole Boyd",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Nicole Boyd",
+  "sponsor_names": [
+    "Nicole Boyd"
+  ]
+}

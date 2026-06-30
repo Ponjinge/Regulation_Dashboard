@@ -1,0 +1,99 @@
+{
+  "id": "b8ead4be-6ebe-4aec-906d-2d5280456c01",
+  "legiscan_id": 2094020,
+  "state": "HI",
+  "bill_number": "SB3184",
+  "title": "Relating To Digital Assets.",
+  "description": "Authorizes digital asset banking in the State. Requires the Commissioner of Financial Institutions to adopt and enforce regulations for digital asset banking. Effective 9/1/2026.",
+  "summary": "This Hawaii bill authorizes banks and financial institutions to offer digital asset banking services within the state. It requires the Commissioner of Financial Institutions to create and enforce regulations that govern how digital asset banking operates. The bill takes effect on September 1, 2026.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:16.936+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:22.411+00:00",
+  "note": null,
+  "change_hash": "246662725aec1a7e95960a9cd270b47c",
+  "state_link": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3184&year=2026",
+  "legiscan_url": "https://legiscan.com/HI/bill/SB3184/2026",
+  "last_action": "Referred to CPN/LBT, WAM.",
+  "last_action_date": "2026-02-02",
+  "session_id": 2245,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:54:52.043355+00:00",
+  "updated_at": "2026-03-25T02:03:00.931724+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b8ead4be-6ebe-4aec-906d-2d5280456c01",
+      "legiscan_people_id": null,
+      "name": "Glenn Wakai",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "b8ead4be-6ebe-4aec-906d-2d5280456c01",
+      "legiscan_people_id": null,
+      "name": "Troy Hashimoto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b8ead4be-6ebe-4aec-906d-2d5280456c01",
+      "legiscan_people_id": null,
+      "name": "Joy San Buenaventura",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Glenn Wakai",
+  "sponsor_names": [
+    "Glenn Wakai",
+    "Troy Hashimoto",
+    "Joy San Buenaventura"
+  ]
+}

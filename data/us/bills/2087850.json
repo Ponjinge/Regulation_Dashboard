@@ -1,0 +1,121 @@
+{
+  "id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+  "legiscan_id": 2087850,
+  "state": "WV",
+  "bill_number": "HB4673",
+  "title": "To make gold, silver, and crypto currency legal tender in WV",
+  "description": "The purpose of this bill is to recognize gold and silver bullion and specie as legal tender in West Virginia, to authorize the West Virginia Bullion Depository, and to authorize the depository to issue transactional currency backed by gold and silver.",
+  "summary": "This bill would establish gold and silver bullion and specie as legal tender in West Virginia and create a state Bullion Depository. The depository would be authorized to issue transactional currency that is backed by gold and silver reserves, allowing these precious metals to be used in commerce within the state.",
+  "status": 1,
+  "stage": "Introduced",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-03T16:35:39.196+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-04-03T16:35:34.008+00:00",
+  "note": null,
+  "change_hash": "fcac2bfcffb4cb7f1eff0a1c7b35cd35",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4673&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/HB4673/2026",
+  "last_action": "To House Finance",
+  "last_action_date": "2026-01-21",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-04-03T16:33:56.716799+00:00",
+  "updated_at": "2026-04-03T16:35:57.669752+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Chris Anders",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Lisa White",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Laura Kimble",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Larry Kump",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Henry Dillon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2783e223-d8db-480e-b824-9ff4ceced91d",
+      "legiscan_people_id": null,
+      "name": "Raymond Funkhouser",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Payments & Commerce",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "payments-commerce",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Chris Anders",
+  "sponsor_names": [
+    "Chris Anders",
+    "Lisa White",
+    "Laura Kimble",
+    "Larry Kump",
+    "Henry Dillon",
+    "Raymond Funkhouser"
+  ]
+}

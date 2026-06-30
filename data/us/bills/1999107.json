@@ -1,0 +1,79 @@
+{
+  "id": "bb5234b8-9092-4c83-9add-84c3cf990acb",
+  "legiscan_id": 1999107,
+  "state": "MA",
+  "bill_number": "S2008",
+  "title": "Allowing for fiscal resilience through strategic investment in stable digital financial assets",
+  "description": "For legislation to permit the inclusion of bitcoin and other stable digital financial assets to serve as stores of value and provide a hedge against inflation, thereby protecting the purchasing power of state funds. Revenue.",
+  "summary": "This Massachusetts bill would authorize the state to hold bitcoin and other stable digital financial assets as part of its financial reserves to protect against inflation and preserve the value of state funds. The legislation would permit state agencies and treasury operations to include these digital assets alongside traditional financial holdings as stores of value. The bill specifically aims to provide the state with an additional hedge against inflation while managing fiscal resilience.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-01T23:10:36.66+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:57:47.736+00:00",
+  "note": null,
+  "change_hash": "a76dd5f024a835858bafd8d219ded2c4",
+  "state_link": "https://malegislature.gov/Bills/194/S2008",
+  "legiscan_url": "https://legiscan.com/MA/bill/S2008/2025",
+  "last_action": "Reporting date extended to Thursday June 25, 2026",
+  "last_action_date": "2026-04-01",
+  "session_id": 2182,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:59.857823+00:00",
+  "updated_at": "2026-04-01T23:15:37.701412+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    },
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bb5234b8-9092-4c83-9add-84c3cf990acb",
+      "legiscan_people_id": null,
+      "name": "Barry Finegold",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve",
+    "Blockchain & DLT"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "strategic-bitcoin-reserve",
+    "blockchain-dlt"
+  ],
+  "primary_sponsor": "Barry Finegold",
+  "sponsor_names": [
+    "Barry Finegold"
+  ]
+}

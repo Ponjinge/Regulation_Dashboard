@@ -1,0 +1,71 @@
+{
+  "id": "f0f260ff-e519-4c71-be11-e9db06391f64",
+  "legiscan_id": 2071341,
+  "state": "KS",
+  "bill_number": "SB310",
+  "title": "Regulating the acceptance of cryptocurrency as a form of campaign contribution.",
+  "description": "Regulating the acceptance of cryptocurrency as a form of campaign contribution.",
+  "summary": "This Kansas bill establishes regulations governing whether and how political campaigns can accept cryptocurrency donations. The bill affects candidates, campaign committees, and election officials by setting rules around the use of digital currency in campaign fundraising. Key provisions would determine acceptable practices for cryptocurrency contributions and likely outline disclosure or conversion requirements to ensure compliance with existing campaign finance laws.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:24.079+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:52.53+00:00",
+  "note": null,
+  "change_hash": "6b259a1b6fe5ee1cff5ec02e561c1de1",
+  "state_link": "https://kslegislature.gov/li/b2025_26/measures/sb310/",
+  "legiscan_url": "https://legiscan.com/KS/bill/SB310/2025",
+  "last_action": "Senate Hearing: Thursday, January 22, 2026, 10:30 AM Room 144-S",
+  "last_action_date": "2026-01-22",
+  "session_id": 2178,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:55.916632+00:00",
+  "updated_at": "2026-03-25T02:03:07.977811+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f0f260ff-e519-4c71-be11-e9db06391f64",
+      "legiscan_people_id": null,
+      "name": "Craig Bowser",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Craig Bowser",
+  "sponsor_names": [
+    "Craig Bowser"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2a05ced2-0492-4d16-9033-7b7c2288b542",
+  "legiscan_id": 2087983,
+  "state": "MS",
+  "bill_number": "HB1264",
+  "title": "Virtual Currency Kiosk Consumer Accesss Protection Act; create.",
+  "description": "An Act To Create The Virtual Currency Kiosk Consumer Access And Protection Act; To Define Certain Terms Relating To This Act; To Require A Digital Asset Kiosk Operator To Have A License To Operate A Digital Asset Kiosk; To Require Certain Reporting Of Kiosk Locations; To Require Certain Disclosures And Fraud Warnings On Kiosk Interfaces; To Require A Receipt To Be Given Upon Completion Of Any Transaction At A Digital Asset Kiosk; To Provide New Customer Transaction Limits; To Bring Forward Sections 75-16-5 Through 75-16-87, Which Relate To The Money Transmission Modernization Act, For Purposes Of Possible Amendment; And For Related Purposes.",
+  "summary": "This Mississippi bill establishes a licensing and regulatory framework for digital asset kiosk operators who provide virtual currency services to consumers. The legislation requires kiosk operators to obtain licenses, report their kiosk locations, display fraud warnings and disclosures on kiosk interfaces, provide transaction receipts, and implement transaction limits for new customers. The bill also references the existing Money Transmission Modernization Act for potential amendments related to these new digital asset kiosk requirements.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:54:05.039+00:00",
+  "note": null,
+  "change_hash": "699154926715b39d2124dcc51e8c81ac",
+  "state_link": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1264.xml",
+  "legiscan_url": "https://legiscan.com/MS/bill/HB1264/2026",
+  "last_action": "Died In Committee",
+  "last_action_date": "2026-02-03",
+  "session_id": 2249,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:52.455197+00:00",
+  "updated_at": "2026-03-25T02:03:09.43919+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2a05ced2-0492-4d16-9033-7b7c2288b542",
+      "legiscan_people_id": null,
+      "name": "Shane Aguirre",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Shane Aguirre",
+  "sponsor_names": [
+    "Shane Aguirre"
+  ]
+}

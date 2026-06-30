@@ -1,0 +1,161 @@
+{
+  "id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+  "legiscan_id": 2053561,
+  "state": "US",
+  "bill_number": "HB6179",
+  "title": "Clean Cloud Act of 2025",
+  "description": "To amend the Clean Air Act to establish requirements on the collection of electricity consumption data and emissions standards for servers and other computing equipment used for cryptocurrency mining, and for other purposes.",
+  "summary": "This bill amends the Clean Air Act to require cryptocurrency mining operations to collect and report electricity consumption data and to comply with emissions standards for their servers and computing equipment. The legislation targets cryptocurrency mining companies and establishes new federal requirements for monitoring energy use and limiting environmental pollution from their operations. By setting these standards, the bill aims to reduce the air quality impacts associated with the electricity-intensive process of cryptocurrency mining.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:47.545+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:57:12.509+00:00",
+  "note": null,
+  "change_hash": "3bf0255e02f72f7d1973f1b020e91162",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/6179/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB6179/2025",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "last_action_date": "2025-11-20",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:59.383576+00:00",
+  "updated_at": "2026-03-25T02:03:10.039278+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Steve Cohen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Kathy Castor",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Madeleine Dean",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Daniel Goldman",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Pramila Jayapal",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Kelly Morrison",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Eleanor Norton",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Mike Quigley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Chellie Pingree",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ca699b57-bd28-4da5-890d-6ffeb4e4952c",
+      "legiscan_people_id": null,
+      "name": "Johnny Olszewski",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Steve Cohen",
+  "sponsor_names": [
+    "Steve Cohen",
+    "Kathy Castor",
+    "Madeleine Dean",
+    "Daniel Goldman",
+    "Pramila Jayapal",
+    "Kelly Morrison",
+    "Eleanor Norton",
+    "Mike Quigley",
+    "Chellie Pingree",
+    "Johnny Olszewski"
+  ]
+}

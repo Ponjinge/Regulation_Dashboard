@@ -1,0 +1,249 @@
+{
+  "id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+  "legiscan_id": 2041029,
+  "state": "WI",
+  "bill_number": "AB384",
+  "title": "Virtual currency kiosks.",
+  "description": "An Act to create 217.12 of the statutes; Relating to: virtual currency kiosks.",
+  "summary": "This Wisconsin bill establishes new regulations for virtual currency kiosks by creating section 217.12 of the state statutes. The legislation sets requirements and standards that would govern the operation of physical machines that allow individuals to buy, sell, or exchange virtual currencies like cryptocurrency. The bill affects businesses that operate these kiosks as well as consumers who use them.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:48:04.535+00:00",
+  "note": null,
+  "change_hash": "5308fcd2b887fa17bc6c2e73abcfe8f0",
+  "state_link": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab384",
+  "legiscan_url": "https://legiscan.com/WI/bill/AB384/2025",
+  "last_action": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "last_action_date": "2026-03-23",
+  "session_id": 2197,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:56:27.216696+00:00",
+  "updated_at": "2026-03-25T02:04:15.168581+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Ryan Spaude",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Vincent Miresse",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Clinton Anderson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Ben DeSmidt",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Russell Goodwin",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Andrew Hysell",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Alex Joers",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Ann Roe",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Lee Snodgrass",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Randy Udell",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Ryan Clancy",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Kelda Roys",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Kristin Dassler-Alfheim",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Dora Drake",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Dianne Hesselbein",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Sarah Keyeski",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Melissa Ratcliff",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e19460c9-a30c-4238-8b9e-4b6668b94ae1",
+      "legiscan_people_id": null,
+      "name": "Jamie Wall",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ryan Spaude",
+  "sponsor_names": [
+    "Ryan Spaude",
+    "Vincent Miresse",
+    "Clinton Anderson",
+    "Ben DeSmidt",
+    "Russell Goodwin",
+    "Andrew Hysell",
+    "Alex Joers",
+    "Ann Roe",
+    "Lee Snodgrass",
+    "Randy Udell",
+    "Ryan Clancy",
+    "Kelda Roys",
+    "Kristin Dassler-Alfheim",
+    "Dora Drake",
+    "Dianne Hesselbein",
+    "Sarah Keyeski",
+    "Melissa Ratcliff",
+    "Jamie Wall"
+  ]
+}

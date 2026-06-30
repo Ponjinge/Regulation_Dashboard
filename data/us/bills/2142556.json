@@ -1,0 +1,89 @@
+{
+  "id": "82fb68b6-2b96-44d3-89a7-1f1f2e2260f7",
+  "legiscan_id": 2142556,
+  "state": "NY",
+  "bill_number": "S09891",
+  "title": "Provides for the registration and regulation of crypto kiosk and cashier crypto exchange operators.",
+  "description": "Provides for the registration and regulation of crypto kiosk and cashier crypto exchange operators.",
+  "summary": "This bill establishes registration and regulatory requirements for operators of cryptocurrency kiosks and cashier crypto exchanges in New York. Operators must register with the state banking department, provide consumer disclosures in multiple languages, maintain 72-hour hold periods on transactions of $1,000 or more, offer live customer service, and comply with fraud protection and anti-money laundering rules. The bill also grants consumers rights to cancel transactions during hold periods, receive refunds for fraudulent transactions, and pursue civil action against operators who violate these requirements, with significant penalties imposed on non-compliant operators.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-01T14:50:23.072+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-04-20T18:43:38.313+00:00",
+  "note": null,
+  "change_hash": "f6d7edcf0f20b74ae95771cf0c1b1a3a",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/S9891",
+  "legiscan_url": "https://legiscan.com/NY/bill/S09891/2025",
+  "last_action": "REPORTED AND COMMITTED TO CONSUMER PROTECTION",
+  "last_action_date": "2026-04-28",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-04-20T18:42:45.285852+00:00",
+  "updated_at": "2026-05-01T14:50:23.100479+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "82fb68b6-2b96-44d3-89a7-1f1f2e2260f7",
+      "legiscan_people_id": null,
+      "name": "James Sanders",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "82fb68b6-2b96-44d3-89a7-1f1f2e2260f7",
+      "legiscan_people_id": null,
+      "name": "Cordell Cleare",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "James Sanders",
+  "sponsor_names": [
+    "James Sanders",
+    "Cordell Cleare"
+  ]
+}

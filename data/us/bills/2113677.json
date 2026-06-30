@@ -1,0 +1,129 @@
+{
+  "id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+  "legiscan_id": 2113677,
+  "state": "GA",
+  "bill_number": "HB1272",
+  "title": "Banking and finance; licensing of payment stablecoin issuers; provisions",
+  "description": "A BILL to be entitled an Act to amend Title 7 of the Official Code of Georgia Annotated, relating to banking and finance, so as to provide for use of certain terms in the advertisement and place of business of licensed payment stablecoin issuers; to provide for licensing of payment stablecoin issuers; to provide for third-party examination or investigation; to provide for payment of certain fees and costs of examination and investigation; to provide for suspension or revocation of a license and procedures therefor; to provide for cease and desist orders; to provide for removal of certain officers and members; to provide for a short title; to provide for legislative purpose and intent; to provide for definitions; to provide for related matters; to provide for an effective date and applicability; to repeal conflicting laws; and for other purposes.",
+  "summary": "This Georgia bill establishes a licensing framework for companies that issue payment stablecoins, requiring them to obtain state approval and comply with regulatory requirements. The legislation sets rules for how licensed stablecoin issuers can advertise and operate, while granting state regulators authority to examine licensees, collect fees, and take enforcement actions including license suspension, revocation, and cease-and-desist orders. The bill also provides procedures for removing officers and members of non-compliant entities.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-13T18:47:24.301+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:51:08.366+00:00",
+  "note": null,
+  "change_hash": "4c64b01f251a6c6b9ae4091f707db26d",
+  "state_link": "https://www.legis.ga.gov/legislation/73077",
+  "legiscan_url": "https://legiscan.com/GA/bill/HB1272/2025",
+  "last_action": "Act 452",
+  "last_action_date": "2026-05-11",
+  "session_id": 2167,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:02:26.315552+00:00",
+  "updated_at": "2026-05-13T18:47:24.317947+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Todd Jones",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Scott Hilton",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Demetrius Douglas",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Hugh Williamson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Billy Mitchell",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "41b9bed7-82df-4ce9-93cf-326817dc6897",
+      "legiscan_people_id": null,
+      "name": "Noel Williams",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Money Transmission",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "money-transmission",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Todd Jones",
+  "sponsor_names": [
+    "Todd Jones",
+    "Scott Hilton",
+    "Demetrius Douglas",
+    "Hugh Williamson",
+    "Billy Mitchell",
+    "Noel Williams"
+  ]
+}

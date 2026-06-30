@@ -1,0 +1,63 @@
+{
+  "id": "37ebc118-e57e-4427-924d-8307357254e2",
+  "legiscan_id": 2058527,
+  "state": "WY",
+  "bill_number": "SF0022",
+  "title": "Unincorporated nonprofit associations-amendments.",
+  "description": "AN ACT relating to corporations, partnerships and associations; authorizing decentralized unincorporated nonprofit associations to automatically convert to unincorporated nonprofit associations as specified; conforming language in the Wyoming Decentralized Unincorporated Nonprofit Association Act with the Wyoming Unincorporated Nonprofit Association Act; requiring assets of decentralized unincorporated nonprofit associations to be distributed as required by federal law when winding up a decentralized unincorporated nonprofit association; clarifying references to decentralized unincorporated nonprofit associations; amending definitions; repealing obsolete provisions; making conforming amendments; and providing for an effective date.",
+  "summary": "This Wyoming law clarifies and streamlines rules for decentralized unincorporated nonprofit associations by allowing them to automatically convert to standard unincorporated nonprofit associations and requiring their assets to be distributed according to federal law when the organization winds up. The bill updates definitions and language in Wyoming's nonprofit association laws to ensure consistency between the Decentralized Unincorporated Nonprofit Association Act and the Unincorporated Nonprofit Association Act, affecting nonprofits and organizations operating under these structures in Wyoming.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:44.627+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:51:44.723+00:00",
+  "note": null,
+  "change_hash": "844737663936520f1bf8b496d461905d",
+  "state_link": "https://www.wyoleg.gov/Legislation/2026/SF0022",
+  "legiscan_url": "https://legiscan.com/WY/bill/SF0022/2026",
+  "last_action": "Assigned Chapter Number 25",
+  "last_action_date": "2026-03-03",
+  "session_id": 2213,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:06:30.863738+00:00",
+  "updated_at": "2026-03-25T02:05:04.316435+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "37ebc118-e57e-4427-924d-8307357254e2",
+      "legiscan_people_id": null,
+      "name": "Blockchain, Financial Technology and Digital Innovation Technology",
+      "party": "",
+      "role": "Jnt",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT"
+  ],
+  "category_slugs": [
+    "blockchain-dlt"
+  ],
+  "primary_sponsor": "Blockchain, Financial Technology and Digital Innovation Technology",
+  "sponsor_names": [
+    "Blockchain, Financial Technology and Digital Innovation Technology"
+  ]
+}

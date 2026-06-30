@@ -1,0 +1,180 @@
+{
+  "table_summary": {
+    "id": 392,
+    "name": "Japan",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Only licensed Banks, Trust Companies or registered Fund Transfer Service Providers (Money Remittance Companies) may issue JPY-pegged stablecoins, which must be fully backed by reserves, audit-verified, and redeemable at face value.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are not addressed in the stablecoin-specific PSA framework; they fall under general crypto-asset rules.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not addressed in Japan's Payment Services Act stablecoin or crypto-asset framework.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are effectively prohibited as the PSA requires full reserve backing for all Electronic Payment Instruments.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 392,
+  "url": "https://tracker.stride.sc/country.html?id=392",
+  "detail": {
+    "id": 392,
+    "name": "Japan",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Only licensed Banks, Trust Companies or registered Fund Transfer Service Providers (Money Remittance Companies) may issue JPY-pegged stablecoins, which must be fully backed by reserves, audit-verified, and redeemable at face value.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are not addressed in the stablecoin-specific PSA framework; they fall under general crypto-asset rules.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not addressed in Japan's Payment Services Act stablecoin or crypto-asset framework.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are effectively prohibited as the PSA requires full reserve backing for all Electronic Payment Instruments.",
+    "description": "Japan established the world's first comprehensive legal framework for fiat-backed stablecoins when its amended Payment Services Act (PSA) came into force on 1 June 2023. The framework represents a deliberate policy choice to regulate stablecoins as payment infrastructure under a new category called \"Electronic Payment Instruments\" (EPIs), positioning Japan ahead of both the EU and United States in stablecoin regulatory clarity.\n\nAfter a regulatory overhaul via amendments to the Payment Services Act in June 2023, Japan launched formal stablecoin regulation: Only JPY-pegged stablecoins allowed, issuers must be licensed, reserves must be segregated and audited monthly, provide no yield, and redemption rights are guaranteed. The PSA was updated in March 2025, allowing 50% bonds/deposits in their reserves. The FSA has since approved the issuance of JPYC, the first yen-pegged stablecoin, by a licensed money transfer operator. ",
+    "regulator_name": "Financial Services Agency (FSA)",
+    "regulator_description": "The Financial Services Agency (FSA) is Japan's primary financial regulator responsible for supervising banks, securities firms, insurance companies,stablecoin issuers and crypto-asset service providers, requiring registration and compliance under the Payment Services Act and FIEA.\n\nThe FSA serves as the primary regulator of Japan's stablecoin market:​\n* Licensing and Registration: Approves bank affiliates, fund transfer service providers, and trust companies as stablecoin issuers\n* EPISP Oversight: Registers and supervises Electronic Payment Instrument Service Providers\n* Rulemaking: Issues implementing ordinances and FSA guidelines specifying technical requirements\n* Examination and Supervision: Conducts on-site examinations, requests information, and monitors compliance\n* Enforcement: Issues administrative guidance, suspends licenses, revokes registrations, and refers matters for criminal prosecution",
+    "sponsor_issuer_id": null,
+    "currency": "JPY",
+    "l_classification_name": "Electronic Payment Instruments",
+    "l_issuer_entity_type": "Banks, trust companies and fund transfer service providers with FSA's permission",
+    "l_capital_requirements": "Minimum capital at JPY 10 million. ",
+    "l_backing_reserve": "- EPIs require full 1:1 backing by fiat or high-quality liquid assets (Bank deposits and Japanese Government Bonds)\n- Reserves must be segregated via trust structures\n- Up to 50% of reserves can be in low-risk assets like bonds or term deposits\n- Rest in cash equivalents for liquidity and principal protection",
+    "l_report_whitepaper": "- Issuers need monthly independent audits, verified statements and FSA disclosures on reserves\n- No formal whitepaper is required",
+    "l_redemption_speed": "- Full redemption at par is ensured\n- No explicit speed is defined\n- Bank issue as immediate deposits while trust companies hold segregated assets for prompt payout",
+    "l_foreign_issuers": "Foreign stablecoin issuers cannot directly issue yen-pegged EPIs, only licensed Japanese banks, fund transfer providers or trust companies qualify. ",
+    "l_requirements": "- Up to 50% in specificed government bonds\n- Issuers must add trust funds if bond values drop, ensuring full redemption\n- Electronic Payment Instrument Services requiring registration",
+    "s_issuer_entity_type": "Licensed Banks+",
+    "s_minimum_capital": "JPY 10 million or about $65,000",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes (Bank deposits and Japanese Government Bonds)",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Monthly",
+    "s_whitepaper_reportreport_plan": "No",
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": "Yes",
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 1,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 30,
+      "country_id": 392,
+      "title": "First domestic yen-pegged stablecoin approvals (JPYC, RLUSD)",
+      "enacted_date": "2025-08-19",
+      "description": "FSA approved JPYC and others; JPYC got license; Ripple's RLUSD also cleared via institutional compliance.",
+      "citation": "https://cointelegraph.com/news/japan-approves-first-yen-stablecoin-jpyc"
+    },
+    {
+      "id": 29,
+      "country_id": 392,
+      "title": "Amendment to Payment Services Act: Stablecoin Legal Framework",
+      "enacted_date": "2023-06-01",
+      "description": "Stablecoins treated as electronic payment instruments; only licensed banks/trust/money-transfer agents may issue fully reserved, audited, and redeemable tokens.",
+      "citation": "https://practiceguides.chambers.com/practice-guides/fintech-2025/japan/trends-and-developments"
+    }
+  ],
+  "events": [
+    {
+      "id": 42,
+      "timeline_id": 5,
+      "date": "7/3/2025",
+      "type": 2,
+      "title": "Amendment Bill Submitted",
+      "details": "Government submits bill to National Diet with proposed amendments to reserve composition requirements",
+      "citation": "https://www.digital.go.jp/en/laws"
+    },
+    {
+      "id": 39,
+      "timeline_id": 5,
+      "date": "4/3/2024",
+      "type": 1,
+      "title": "Electronic Payment Instrument Service Provider (EPISP) Registration Opened",
+      "details": "EPISP registration opens; CAESP registers as first EPISP handling USDC",
+      "citation": "https://www.sbigroup.co.jp/english/news/pdf/2025/0304_a_en.pdf"
+    },
+    {
+      "id": 36,
+      "timeline_id": 5,
+      "date": "3/6/2022",
+      "type": 2,
+      "title": "Parliamentary Approval",
+      "details": "Payment Services Act Amendment passes both chambers of National Diet",
+      "citation": "Clifford Chance Report"
+    },
+    {
+      "id": 40,
+      "timeline_id": 5,
+      "date": "25/10/2024",
+      "type": 2,
+      "title": "JVCEA Certified as Self-Regulatory Organization",
+      "details": "Japan Virtual and Crypto Assets Exchange Association (JVCEA) approved as certified self-regulatory organization for EPISP activities",
+      "citation": "https://www.noandt.com/wp-content/uploads/2025/04/cp_gpg_fintech_2025.pdf"
+    },
+    {
+      "id": 41,
+      "timeline_id": 5,
+      "date": "22/1/2025",
+      "type": 2,
+      "title": "Financial System Council Report",
+      "details": "Working Group on Payment Services System publishes recommendations for PSA amendments",
+      "citation": "https://www.fsa.go.jp/en/newsletter/weekly2025/621.html"
+    },
+    {
+      "id": 107,
+      "timeline_id": 5,
+      "date": "19/8/2025",
+      "type": 3,
+      "title": "First domestic yen-pegged stablecoin approval",
+      "details": "FSA approved JPYC and gets license.",
+      "citation": "https://cointelegraph.com/news/japan-approves-first-yen-stablecoin-jpyc"
+    },
+    {
+      "id": 37,
+      "timeline_id": 5,
+      "date": "1/9/2022",
+      "type": 1,
+      "title": "FSA Framework Publication",
+      "details": "FSA publishes Regulatory Framework for Crypto-assets and Stablecoins",
+      "citation": "https://www.fsa.go.jp/inter/etc/20220914-2/02.pdf"
+    },
+    {
+      "id": 38,
+      "timeline_id": 5,
+      "date": "1/6/2023",
+      "type": 3,
+      "title": "Full Implementation",
+      "details": "Payment Services Act Amendment (stablecoin provisions) becomes fully effective",
+      "citation": "https://practiceguides.chambers.com/practice-guides/fintech-2025/japan/trends-and-developments"
+    },
+    {
+      "id": 43,
+      "timeline_id": 5,
+      "date": "1/12/2025",
+      "type": 3,
+      "title": "Expected Amendment Enactment",
+      "details": "Amended PSA provisions expected to take effect, relaxing reserve composition rules",
+      "citation": "https://www.fsa.go.jp/en/newsletter/weekly2025/628.html"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 18,
+      "name": "JPYC Inc.",
+      "official_name": "JPYC K.K.",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

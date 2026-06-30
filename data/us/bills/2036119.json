@@ -1,0 +1,79 @@
+{
+  "id": "c7bf6446-d237-4435-9e61-fdcc557cb09b",
+  "legiscan_id": 2036119,
+  "state": "US",
+  "bill_number": "HB3798",
+  "title": "Executive Order 14233 Act of 2025",
+  "description": "To codify Executive Order 14233 relating to establishment of the strategic Bitcoin reserve and United States digital asset stockpile.",
+  "summary": "This bill converts Executive Order 14233 into law by establishing a strategic Bitcoin reserve and a United States digital asset stockpile. The legislation would direct federal agencies to implement and maintain these digital asset holdings as part of national economic policy. The bill affects federal government operations and treasury functions related to cryptocurrency acquisitions and management.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:07.796+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:59:07.61+00:00",
+  "note": null,
+  "change_hash": "9696516df497b7fc73372dd778030061",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3798/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3798/2025",
+  "last_action": "Referred to the House Committee on Financial Services.",
+  "last_action_date": "2025-06-06",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:10.889995+00:00",
+  "updated_at": "2026-03-25T02:03:11.271346+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c7bf6446-d237-4435-9e61-fdcc557cb09b",
+      "legiscan_people_id": null,
+      "name": "Tim Burchett",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "strategic-bitcoin-reserve",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Tim Burchett",
+  "sponsor_names": [
+    "Tim Burchett"
+  ]
+}

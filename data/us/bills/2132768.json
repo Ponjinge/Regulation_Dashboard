@@ -1,0 +1,129 @@
+{
+  "id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+  "legiscan_id": 2132768,
+  "state": "US",
+  "bill_number": "SB4064",
+  "title": "Digital Commodity Intermediaries Act",
+  "description": "A bill to provide for a system of regulation of the offer and sale of digital commodities by the Commodity Futures Trading Commission, and for other purposes.",
+  "summary": "This bill establishes a regulatory framework for digital commodities under the authority of the Commodity Futures Trading Commission (CFTC). It sets requirements for intermediaries who offer and sell digital commodities, bringing these transactions under federal commodity regulation. The bill affects digital commodity trading platforms and companies engaged in this market, as well as the CFTC, which would oversee compliance with the new rules.",
+  "status": 1,
+  "stage": "Introduced",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-30T14:37:46.244+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:50:09.237+00:00",
+  "note": null,
+  "change_hash": "60f7f440c47906392eb61a580413287c",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/4064/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB4064/2025",
+  "last_action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 355.",
+  "last_action_date": "2026-03-12",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:36.637297+00:00",
+  "updated_at": "2026-03-30T14:37:59.794988+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "John Boozman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "Dan Sullivan",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "Thomas Tuberville",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "James Justice",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "Jon Husted",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "7231ae78-0afe-422f-915d-da4ed4e764f2",
+      "legiscan_people_id": null,
+      "name": "Bernie Moreno",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Payments & Commerce",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "payments-commerce",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "John Boozman",
+  "sponsor_names": [
+    "John Boozman",
+    "Dan Sullivan",
+    "Thomas Tuberville",
+    "James Justice",
+    "Jon Husted",
+    "Bernie Moreno"
+  ]
+}

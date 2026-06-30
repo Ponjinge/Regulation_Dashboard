@@ -1,0 +1,207 @@
+{
+  "table_summary": {
+    "id": 826,
+    "name": "United Kingdom of Great Britain and Northern Ireland (the)",
+    "stage": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Permitted for Qualifying Stablecoins (QS) with FCA reserve/redemption rules; Systemic Stablecoins require 40%+ BoE deposits.",
+    "crypto_backed": 2,
+    "crypto_alert": "Not specified in QS regime (optional assets); prohibited for systemic (sterling HQLA only, no crypto collateral).",
+    "commodity_backed": 2,
+    "commodity_alert": "Not addressed; optional under QS but unlikely for systemic HQLA rules.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Excluded from QS definition (requires held assets for stability); prohibited for systemic.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Proposed",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 826,
+  "url": "https://tracker.stride.sc/country.html?id=826",
+  "detail": {
+    "id": 826,
+    "name": "United Kingdom of Great Britain and Northern Ireland (the)",
+    "stage": 2,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Permitted for Qualifying Stablecoins (QS) with FCA reserve/redemption rules; Systemic Stablecoins require 40%+ BoE deposits.",
+    "crypto_backed": 2,
+    "crypto_alert": "Not specified in QS regime (optional assets); prohibited for systemic (sterling HQLA only, no crypto collateral).",
+    "commodity_backed": 2,
+    "commodity_alert": "Not addressed; optional under QS but unlikely for systemic HQLA rules.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Excluded from QS definition (requires held assets for stability); prohibited for systemic.",
+    "description": "UK stablecoin regime in implementation via Cryptoasset Regulations 2026 (made Feb 2026, live Oct 2027), defining qualifying stablecoins (QS) backed by fiat/other assets and making issuance a FSMA regulated activity under FCA. FCA supervises non-systemic QS issuance/custody with flexible reserves; BoE proposes strict 40/60 sterling backing for systemic payment systems (post-2026 codes). No live stablecoin issuer regulation today (MLR baseline); yield unspecified. Crypto-backed not banned for QS but precluded for systemic; algorithmic outside QS scope.",
+    "regulator_name": "Financial Conduct Authority (FCA); Bank of England (BoE)",
+    "regulator_description": "The Bank of England acts as the designated prudential authority under the Financial Services and Markets Act 2023 regime for systemic payment systems and stablecoin arrangements. It exercises supervisory powers for risk management, resolution, capital adequacy, and liquidity standards. \nThe Financial Conduct Authority authorises/supervises non-systemic QS issuance, custody and trading under FSMA.",
+    "sponsor_issuer_id": null,
+    "currency": "GBP",
+    "l_classification_name": "Digital Settlement Asset",
+    "l_issuer_entity_type": "FCA-authorized firms",
+    "l_capital_requirements": "- £350,000 for permenant minimum requirement\n- Issuers must hold capital for general business risk, set as the higher of six months' operating expenses or the cost of recovery from the largest plausible loss event\n- Separate reserve of liquid assets required covering backing asset shortfalls and insolvency",
+    "l_backing_reserve": "- Full reserve (secondary law pending)\n- At least 40% of backing assets must be unremunerated sterling deposits at BoE\n- Up to 60% can be short-term, sterling-denominated UK government debt securities\n- Reserves must be in segregated accounts\n- Regular audits and attestations required by third-party",
+    "l_report_whitepaper": "No specific whitepaper is required.",
+    "l_redemption_speed": "Stablecoins must be redeemable at par value into fiat currency by the end of business day. ",
+    "l_foreign_issuers": "Regulations target UK-authorized systems, foreign issuers can apply for authorization if recognition is equivalent to UK standards. ",
+    "l_requirements": "- Redemption at par\n- Asset segregation\n- Backing assets require at least 40% renumerated sterling deposits at the BoE and up to 60% in short-term UK government securities to comply with liquidity mandates",
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": "£350,000 or about $480,000",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Regular",
+    "s_whitepaper_reportreport_plan": "No",
+    "s_redemption_speed": "T+1",
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": "Yes",
+    "s_local_subsidiary_needed": "No",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 0,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Proposed",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 134,
+      "country_id": 826,
+      "title": "BoE Proposed Regime for Sterling-demoninated Systemic Stablecoins (Digital Settlement Assets Payment Systems)",
+      "enacted_date": "Consultation Paper Nov 2025; codes late 2026",
+      "description": "Strict oversight for HM Treasury‑designated systemic payment systems; 40%+ BoE deposits/≤60% gilts backing, par redemption, resilience standards. Crypto/algorithmic prohibited; for large‑scale GBP coins only.",
+      "citation": "https://www.bankofengland.co.uk/paper/2025/cp/proposed-regulatory-regime-for-sterling-denominated-systemic-stablecoins"
+    },
+    {
+      "id": 135,
+      "country_id": 826,
+      "title": "Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026",
+      "enacted_date": "2026-02-04 (live 2027-10-25)",
+      "description": "Core regime defining qualifying stablecoins (Qualifying Stablecoins: fiat‑backed/other assets for stability) and making issuance/custody/trading FSMA regulated activities under FCA; flexible reserves via Handbook rules. Covers most issuers.",
+      "citation": "https://www.legislation.gov.uk/uksi/2026/102/contents/made"
+    },
+    {
+      "id": 60,
+      "country_id": 826,
+      "title": "Financial Services and Markets Act 2023",
+      "enacted_date": "2023-06-29",
+      "description": "Grants powers to regulate stablecoin issuers and payment systems. Brings fiat-backed stablecoins into scope of the Bank of England and FCA supervision.",
+      "citation": "https://www.legislation.gov.uk/ukpga/2023/29/contents"
+    }
+  ],
+  "events": [
+    {
+      "id": 111,
+      "timeline_id": 16,
+      "date": "9/11/2025",
+      "type": 2,
+      "title": "Bank of England Systemic Stablecoins Consultation Paper",
+      "details": "Proposes Codes of Practice: at least 40% unremunerated Bank of England deposits and up to 60% short gilts for systemic stablecoins; consultation closes February 2026.",
+      "citation": "https://www.bankofengland.co.uk/paper/2025/cp/proposed-regulatory-regime-for-sterling-denominated-systemic-stablecoins"
+    },
+    {
+      "id": 113,
+      "timeline_id": 16,
+      "date": "5/1/2026",
+      "type": 2,
+      "title": "Financial Conduct Authority New Crypto Regime Webpage and Timeline",
+      "details": "Confirms full regime live 25 October 2027; authorisation applications from 30 September 2026 to 28 February 2027.",
+      "citation": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": 114,
+      "timeline_id": 16,
+      "date": "4/2/2026",
+      "type": 2,
+      "title": "Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 Made",
+      "details": "Statutory Instrument amends Regulated Activities Order for qualifying stablecoin issuance as FSMA regulated activity; future commencement date.",
+      "citation": "https://www.legislation.gov.uk/uksi/2026/102/contents/made"
+    },
+    {
+      "id": 117,
+      "timeline_id": 16,
+      "date": "30/9/2026",
+      "type": 3,
+      "title": "Financial Conduct Authority Authorisation Applications Open",
+      "details": "Application window opens for qualifying stablecoin and cryptoasset firms seeking FSMA permissions.",
+      "citation": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": 105,
+      "timeline_id": 16,
+      "date": "30/7/2024",
+      "type": 1,
+      "title": "Law Commission publishes supplemental report and draft Bill on digital assets",
+      "details": "The Law Commission of England and Wales issues a supplemental report and draft Property (Digital Assets etc) Bill proposing statutory recognition of a third category of personal property for certain digital assets, forming the basis for the Act later adopted by Parliament.",
+      "citation": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    },
+    {
+      "id": 109,
+      "timeline_id": 16,
+      "date": "29/6/2023",
+      "type": 3,
+      "title": "Financial Services and Markets Act 2023 Royal Assent",
+      "details": "Primary legislation enabling HM Treasury Digital Settlement Asset (DSA) and crypto powers, Bank of England systemic stablecoin oversight, and new regulated activities for stablecoins.",
+      "citation": "https://www.legislation.gov.uk/ukpga/2023/29"
+    },
+    {
+      "id": 106,
+      "timeline_id": 16,
+      "date": "28/6/2023",
+      "type": 1,
+      "title": "Law Commission final report on digital assets as personal property",
+      "details": "The Law Commission’s final report concludes that certain digital assets, including crypto-tokens and NFTs, should be treated as property and recommends legislation to clarify a third category of personal property, paving the way for the future Property (Digital Assets etc) Act 2025.",
+      "citation": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    },
+    {
+      "id": 110,
+      "timeline_id": 16,
+      "date": "28/4/2025",
+      "type": 2,
+      "title": "HM Treasury Cryptoasset Regulated Activities Draft Statutory Instrument",
+      "details": "Consultation on designating stablecoin issuance and custody as Financial Services and Markets Act (FSMA) regulated activities; policy note for qualifying stablecoins.",
+      "citation": "https://www.gov.uk/government/publications/regulatory-regime-for-cryptoassets-regulated-activities-draft-si-and-policy-note"
+    },
+    {
+      "id": 112,
+      "timeline_id": 16,
+      "date": "26/11/2025",
+      "type": 1,
+      "title": "Financial Conduct Authority Stablecoin Sandbox Applications Open",
+      "details": "Call for stablecoin issuers to test issuance models; 20 applications received.",
+      "citation": "https://www.fca.org.uk/firms/innovation/regulatory-sandbox/stablecoins-cohort"
+    },
+    {
+      "id": 118,
+      "timeline_id": 16,
+      "date": "25/10/2027",
+      "type": 3,
+      "title": "Full Stablecoin Regime Goes Live",
+      "details": "Cryptoasset activities including qualifying stablecoin issuance become enforceable under FSMA perimeter.",
+      "citation": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": 115,
+      "timeline_id": 16,
+      "date": "23/02/2026",
+      "type": 1,
+      "title": "Financial Conduct Authority Selects 4 Stablecoin Sandbox Issuers",
+      "details": "Monee Financial Technologies, ReStabilise, Revolut, and VVTX selected to test stablecoin issuance for payments/settlement/trading in Q1 2026 sandbox cohort.",
+      "citation": "https://www.fca.org.uk/news/press-releases/4-firms-selected-test-stablecoin-regulatory-sandbox"
+    },
+    {
+      "id": 104,
+      "timeline_id": 16,
+      "date": "2/12/2025",
+      "type": 3,
+      "title": "Property (Digital Assets etc) Act 2025 receives Royal Assent",
+      "details": "The UK enacts the Property (Digital Assets etc) Act 2025, confirming that a thing, including digital or electronic assets such as crypto-tokens and NFTs, can be the object of personal property rights even if it is neither a thing in possession nor a thing in action, and bringing the new third-category property framework into force in England, Wales and Northern Ireland.",
+      "citation": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    }
+  ],
+  "issuers": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "91b8cb6a-ac6c-4a9b-bf08-64d5f57ed271",
+  "legiscan_id": 2084164,
+  "state": "NE",
+  "bill_number": "LB1111",
+  "title": "Require an annual data center load report to the Nebraska Power Review Board, provide powers and duties for public power suppliers, allow and require regulation of data centers, and change provisions relating to regulation of cryptocurrency mining operations",
+  "description": "Require an annual data center load report to the Nebraska Power Review Board, provide powers and duties for public power suppliers, allow and require regulation of data centers, and change provisions relating to regulation of cryptocurrency mining operations",
+  "summary": "This Nebraska bill requires data center operators to submit annual load reports to the Nebraska Power Review Board and grants public power suppliers regulatory authority over data centers within their service areas. The legislation establishes new powers and duties for public power suppliers to regulate data center operations and modifies existing regulations for cryptocurrency mining operations. The bill affects data center companies, public power suppliers, and the Nebraska Power Review Board.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:53:48.631+00:00",
+  "note": null,
+  "change_hash": "bf4da4088ab7f51cdbb4557e06713ce8",
+  "state_link": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63375",
+  "legiscan_url": "https://legiscan.com/NE/bill/LB1111/2025",
+  "last_action": "Provisions/portions of LB1111 amended into LB1010 by AM2422",
+  "last_action_date": "2026-04-17",
+  "session_id": 2185,
+  "bill_type": "B",
+  "body": "L",
+  "created_at": "2026-03-24T20:58:41.198419+00:00",
+  "updated_at": "2026-05-07T16:49:04.51579+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "91b8cb6a-ac6c-4a9b-bf08-64d5f57ed271",
+      "legiscan_people_id": null,
+      "name": "Machaela Cavanaugh",
+      "party": "N",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Machaela Cavanaugh",
+  "sponsor_names": [
+    "Machaela Cavanaugh"
+  ]
+}

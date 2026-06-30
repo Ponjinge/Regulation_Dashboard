@@ -1,0 +1,99 @@
+{
+  "id": "ef5cd280-f068-4782-98ef-a39f6721fbba",
+  "legiscan_id": 2096559,
+  "state": "NJ",
+  "bill_number": "A3063",
+  "title": "Establishes Blockchain Promotion and Integration Program.",
+  "description": "Establishes Blockchain Promotion and Integration Program.",
+  "summary": "This bill establishes a Blockchain Promotion and Integration Program to be run by the New Jersey Commission on Science, Innovation and Technology in partnership with the Economic Development Authority. The program will work to increase public awareness of blockchain technology, assist businesses in adopting it, provide technical and financial support to blockchain companies, and recruit investment in the sector, with particular focus on helping small businesses integrate the technology. The commission is required to analyze the blockchain sector in New Jersey and submit reports to the Governor and Legislature every three years with recommendations on how the state can better support the industry.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:26.85+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:40.964+00:00",
+  "note": null,
+  "change_hash": "2eb5e2751ba407cb592c2d64bc9d2897",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/A3063",
+  "legiscan_url": "https://legiscan.com/NJ/bill/A3063/2026",
+  "last_action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T21:03:41.938459+00:00",
+  "updated_at": "2026-03-25T02:02:55.151461+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ef5cd280-f068-4782-98ef-a39f6721fbba",
+      "legiscan_people_id": null,
+      "name": "Christopher Tully",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "ef5cd280-f068-4782-98ef-a39f6721fbba",
+      "legiscan_people_id": null,
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ef5cd280-f068-4782-98ef-a39f6721fbba",
+      "legiscan_people_id": null,
+      "name": "Clinton Calabrese",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Christopher Tully",
+  "sponsor_names": [
+    "Christopher Tully",
+    "William Sampson",
+    "Clinton Calabrese"
+  ]
+}

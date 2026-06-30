@@ -1,0 +1,71 @@
+{
+  "id": "62fbe098-7eeb-4ae0-b714-ea2658eaa68d",
+  "legiscan_id": 2036446,
+  "state": "US",
+  "bill_number": "HB3849",
+  "title": "STABLE GENIUS Act Stop Trading Assets Benefitting Lawmakers' Earnings while Governing Exotic and Novel Investments in the United States Act",
+  "description": "To prohibit certain individuals from engaging in prohibited financial transactions, and for other purposes.",
+  "summary": "This bill prohibits certain individuals from engaging in specific financial transactions while serving in government. Based on the title's reference to \"lawmakers' earnings while governing,\" the legislation appears designed to restrict trading activities by elected or appointed officials to prevent conflicts of interest. The bill aims to address concerns about government officials trading in exotic or novel investments while making policy decisions that could affect those same financial assets.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:07.324+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:59:06.524+00:00",
+  "note": null,
+  "change_hash": "e7774d845f809330a84ebef5e176c2fa",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3849/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3849/2025",
+  "last_action": "Referred to the Committee on Financial Services, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "last_action_date": "2025-06-09",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:54.724785+00:00",
+  "updated_at": "2026-03-25T02:04:39.735197+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "62fbe098-7eeb-4ae0-b714-ea2658eaa68d",
+      "legiscan_people_id": null,
+      "name": "Joseph Neguse",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Joseph Neguse",
+  "sponsor_names": [
+    "Joseph Neguse"
+  ]
+}

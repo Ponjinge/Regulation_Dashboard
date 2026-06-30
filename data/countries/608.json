@@ -1,0 +1,170 @@
+{
+  "table_summary": {
+    "id": 608,
+    "name": "Philippines (the)",
+    "stage": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins (PHP- and USD-pegged tokens) exist and fall under BSP e-money/VA frameworks.",
+    "crypto_backed": 2,
+    "crypto_alert": "The regulatory framework does not explicitly address crypto-backed stablecoins. ",
+    "commodity_backed": 2,
+    "commodity_alert": "The regulatory framework does not explicitly address commodity-backed stablecoins. ",
+    "algorithm_backed": 2,
+    "algorithm_alert": "The regulatory framework does not explicitly address algorithmic stablecoins.",
+    "is_stablecoin_specific": 0,
+    "stage_label": "Proposed",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 608,
+  "url": "https://tracker.stride.sc/country.html?id=608",
+  "detail": {
+    "id": 608,
+    "name": "Philippines (the)",
+    "stage": 2,
+    "is_stablecoin_specific": 0,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins (PHP- and USD-pegged tokens) exist and fall under BSP e-money/VA frameworks.",
+    "crypto_backed": 2,
+    "crypto_alert": "The regulatory framework does not explicitly address crypto-backed stablecoins. ",
+    "commodity_backed": 2,
+    "commodity_alert": "The regulatory framework does not explicitly address commodity-backed stablecoins. ",
+    "algorithm_backed": 2,
+    "algorithm_alert": "The regulatory framework does not explicitly address algorithmic stablecoins.",
+    "description": "The Philippines has one of the most comprehensive crypto regulatory frameworks in Asia. Since 2017, BSP requires crypto exchanges and custodians to register as VASPs. Stablecoin issuers that operate like e-money must also obtain EMI licenses. The BSP monitors reserve backing, AML/CFT, and consumer protection. Stablecoins like USDT/USDC are heavily used for remittances (a critical part of the Philippine economy). BSP is also exploring a CBDC pilot (Project Agila), complementing its oversight of stablecoins.",
+    "regulator_name": "Bangko Sentral ng Pilipinas (BSP); Securities and Exchange Commission (SEC)",
+    "regulator_description": "BSP: licenses and supervises banks, payment providers, and VASPs. It regulates stablecoin issuers indirectly through the VASP registration and e-money licensing frameworks.\nSEC: national regulatory body that regulates the offering and sale of cryptoassets that are considered securities. ",
+    "sponsor_issuer_id": null,
+    "currency": "PHP",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 0,
+    "stablecoins_currency_count": 0,
+    "stage_label": "Proposed",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 73,
+      "country_id": 608,
+      "title": "E-Governance Act - Senate Bill No. 2781 (Enacting)",
+      "enacted_date": "2025-06-09",
+      "description": "Mandates the establishment of Government Digital Payment Systems",
+      "citation": "https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/philippines/"
+    },
+    {
+      "id": 74,
+      "country_id": 608,
+      "title": "SEC MC No. 9, Series of 2024",
+      "enacted_date": "2024-04-25",
+      "description": "This is targeted towards its Strategic Sandbox Framework to create a more digital inclusive economy in the Philippines. \nEnabling Firms to explore innovation in the Fintech sector.",
+      "citation": "https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/philippines/"
+    },
+    {
+      "id": 72,
+      "country_id": 608,
+      "title": "Circular No. 1108 (In Force)",
+      "enacted_date": "2021-01-21",
+      "description": "Provides the guidelines for VASPs\nEnforces stricter internal control (Operational) requirements.\n",
+      "citation": "https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/philippines/"
+    },
+    {
+      "id": 71,
+      "country_id": 608,
+      "title": "Circular No. 944 (In Force)",
+      "enacted_date": "2017-02-06",
+      "description": "Guidelines for Virtual Currencies Exchange \nGeneral anti-money laundering practices and reporting and registration requirements",
+      "citation": "https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/VC.pdf"
+    }
+  ],
+  "events": [
+    {
+      "id": 69,
+      "timeline_id": 9,
+      "date": "9/6/2025",
+      "type": 2,
+      "title": "The Senate approves Bill No. 2781",
+      "details": "The Bill mandates the establishment of Government Digital Payment Systems to modernise public financial transactions",
+      "citation": "https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/philippines/"
+    },
+    {
+      "id": 68,
+      "timeline_id": 9,
+      "date": "6/3/2024",
+      "type": 2,
+      "title": "SEC publishes SEC MC No. 9, Series of 2024",
+      "details": "Targets its Strategic Sandbox Framework to create a more digital inclusive economy in the Philippines.",
+      "citation": "https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/philippines/"
+    },
+    {
+      "id": 63,
+      "timeline_id": 9,
+      "date": "6/3/2014",
+      "type": 0,
+      "title": "BSP issues a warning advisory on Virtual Currencies",
+      "details": "The warning informs the public about the risks, benefits and the BSP's approach the VCs.",
+      "citation": "https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/VC.pdf"
+    },
+    {
+      "id": 64,
+      "timeline_id": 9,
+      "date": "6/2/2017",
+      "type": 0,
+      "title": "BSP publishes BSP Circular No. 944",
+      "details": "BSP establishing a formal regulatory framework on the exchange of Virtual Currencies.",
+      "citation": "https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/VC.pdf"
+    },
+    {
+      "id": 65,
+      "timeline_id": 9,
+      "date": "29/12/2017",
+      "type": 2,
+      "title": "BSP releases advisory on the Use of Virtual Currencies",
+      "details": "General warning about fraud and strong encouragement to use BSP-registered virtual currencies.",
+      "citation": "https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/VC.pdf"
+    },
+    {
+      "id": 66,
+      "timeline_id": 9,
+      "date": "21/1/2021",
+      "type": 2,
+      "title": "BSP publishes BSP Circular No. 1108",
+      "details": "Implementing stricter operational requirements for Virtual Assets Service Providers",
+      "citation": "https://www.sanctionscanner.com/blog/cryptocurrency-regulations-in-the-philippines-1140"
+    },
+    {
+      "id": 67,
+      "timeline_id": 9,
+      "date": "18/8/2022",
+      "type": 2,
+      "title": "BSP Circular No. 1153 approves Resolution 1217",
+      "details": "BSP approves the institutionalisation of the regulatory sandbox framework",
+      "citation": "https://www.bsp.gov.ph/Regulations/Issuances/2022/1153.pdf"
+    }
+  ],
+  "issuers": []
+}

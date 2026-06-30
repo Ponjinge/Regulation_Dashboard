@@ -1,0 +1,161 @@
+{
+  "id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+  "legiscan_id": 2087587,
+  "state": "HI",
+  "bill_number": "HB1647",
+  "title": "Relating To Consumer Protection.",
+  "description": "Subjects hosts of digital financial asset transaction kiosks to civil penalties for acts of fraud committed through the use of the digital financial asset transaction kiosk located on the host's premises. Applies to contracts to host digital financial asset transaction kiosks that are entered into on or after the effective date of this Act. Beginning 7/1/2027, applies to contracts to host digital financial asset transaction kiosks that are in effect as of the day before the effective date of this Act.",
+  "summary": "This Hawaii bill makes businesses that host digital financial asset transaction kiosks (such as cryptocurrency ATMs) liable for civil penalties if fraud occurs through those kiosks on their premises. The requirements apply to new hosting contracts immediately upon enactment and to existing contracts starting July 1, 2027. The legislation aims to protect consumers by holding property owners and operators responsible for fraudulent transactions facilitated by these machines on their property.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:10.925+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:53.139+00:00",
+  "note": null,
+  "change_hash": "ff299f118f4bc92bdb2f4e1f52742fd0",
+  "state_link": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1647&year=2026",
+  "legiscan_url": "https://legiscan.com/HI/bill/HB1647/2026",
+  "last_action": "The committee(s) on CPC recommend(s) that the measure be deferred.",
+  "last_action_date": "2026-02-05",
+  "session_id": 2245,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:05:37.044648+00:00",
+  "updated_at": "2026-03-25T02:04:57.47287+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Scot Matayoshi",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Luke Evslin",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Tina Grandinetti",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Greggor Ilagan",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Michael Lee",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Lisa Marten",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Tyson Miyake",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Ikaika Olds",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "Gregg Takayama",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "57a8a6ed-c830-491a-9e50-c2b0e4af2b93",
+      "legiscan_people_id": null,
+      "name": "David Tarnas",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Scot Matayoshi",
+  "sponsor_names": [
+    "Scot Matayoshi",
+    "Luke Evslin",
+    "Tina Grandinetti",
+    "Greggor Ilagan",
+    "Michael Lee",
+    "Lisa Marten",
+    "Tyson Miyake",
+    "Ikaika Olds",
+    "Gregg Takayama",
+    "David Tarnas"
+  ]
+}

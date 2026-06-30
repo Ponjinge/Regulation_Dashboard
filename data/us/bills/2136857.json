@@ -1,0 +1,109 @@
+{
+  "id": "0ca6cab0-c290-405b-a584-3cf6cd7e7c09",
+  "legiscan_id": 2136857,
+  "state": "DE",
+  "bill_number": "SB16",
+  "title": "An Act To Amend Title 5 Of The Delaware Code Relating To Delaware Banks And Trust Companies.",
+  "description": "An Act To Amend Title 5 Of The Delaware Code Relating To Delaware Banks And Trust Companies.",
+  "summary": "This bill modernizes Delaware's banking laws by clarifying definitions related to digital assets and virtual currency, expanding the State Bank Commissioner's authority to approve banks with limited powers based on risk profiles, and facilitating interstate operations for trust companies and out-of-state banks relocating to Delaware. The bill also makes technical updates to requirements for bank directors, officer information, and fiduciary succession during mergers and conversions. These changes affect Delaware-chartered banks, trust companies, and the State Bank Commissioner's regulatory authority.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-11T16:28:08.689+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:47:47.73+00:00",
+  "note": null,
+  "change_hash": "387751fe82b3762340d9167cf69cfc62",
+  "state_link": "https://legis.delaware.gov/BillDetail?LegislationId=143126",
+  "legiscan_url": "https://legiscan.com/DE/bill/SB16/2025",
+  "last_action": "Assigned to Appropriations Committee in House",
+  "last_action_date": "2026-05-05",
+  "session_id": 2163,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:20.804212+00:00",
+  "updated_at": "2026-05-11T16:28:08.70656+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0ca6cab0-c290-405b-a584-3cf6cd7e7c09",
+      "legiscan_people_id": null,
+      "name": "Spiros Mantzavinos",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "0ca6cab0-c290-405b-a584-3cf6cd7e7c09",
+      "legiscan_people_id": null,
+      "name": "Brian Pettyjohn",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0ca6cab0-c290-405b-a584-3cf6cd7e7c09",
+      "legiscan_people_id": null,
+      "name": "William Bush",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0ca6cab0-c290-405b-a584-3cf6cd7e7c09",
+      "legiscan_people_id": null,
+      "name": "Jeffrey Spiegelman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Spiros Mantzavinos",
+  "sponsor_names": [
+    "Spiros Mantzavinos",
+    "Brian Pettyjohn",
+    "William Bush",
+    "Jeffrey Spiegelman"
+  ]
+}

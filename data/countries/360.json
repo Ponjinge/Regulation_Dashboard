@@ -1,0 +1,201 @@
+{
+  "table_summary": {
+    "id": 360,
+    "name": "Indonesia",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins (currency-backed crypto assets) are permitted under the draft OJK regulation on digital financial asset offerings (Draft Regulation released September 19, 2025 for public consultation). Fiat-backed assets like USDT are traded on licensed exchanges and fall under OJK Regulation No. 27 of 2024. Bank Indonesia is developing its own rupiah-backed CBDC model backed by government bonds.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-collateralised stablecoins are not specifically addressed and must qualify as approved crypto assets under general trading rules.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not explicitly regulated and fall within broad digital financial asset and tokenised asset concepts.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not mentioned and therefore fall into a general crypto-asset legal grey area under existing rules.",
+    "is_stablecoin_specific": 0,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 360,
+  "url": "https://tracker.stride.sc/country.html?id=360",
+  "detail": {
+    "id": 360,
+    "name": "Indonesia",
+    "stage": 3,
+    "is_stablecoin_specific": 0,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins (currency-backed crypto assets) are permitted under the draft OJK regulation on digital financial asset offerings (Draft Regulation released September 19, 2025 for public consultation). Fiat-backed assets like USDT are traded on licensed exchanges and fall under OJK Regulation No. 27 of 2024. Bank Indonesia is developing its own rupiah-backed CBDC model backed by government bonds.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-collateralised stablecoins are not specifically addressed and must qualify as approved crypto assets under general trading rules.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not explicitly regulated and fall within broad digital financial asset and tokenised asset concepts.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not mentioned and therefore fall into a general crypto-asset legal grey area under existing rules.",
+    "description": "Indonesia is transitioning from a commodity-focused regulatory approach (previously BAPPEBTI) to a financial services framework under OJK. As of January 10, 2025, OJK Regulation No. 27 of 2024 transfers oversight of digital financial assets/crypto assets from BAPPEBTI to OJK. A draft OJK regulation on digital financial asset (AKD) offerings was published on 19 September 2025 for public consultation. It introduces differentiated approval and notification requirements for offerings of tokenised assets and crypto assets, including currency‑backed and other backed crypto assets, and imposes custody and governance obligations on issuers of backed assets. Bank Indonesia is exploring, as part of Project Garuda, a state‑issued ‘national stablecoin’ concept involving digital government‑bond‑backed instruments linked to the digital rupiah, but this remains in the design and study phase. The draft regulation classifies assets into backed and unbacked categories; however, it does not yet create an explicit, binding permission/ban regime for particular stablecoin types such as algorithmic stablecoins. Existing businesses have a compliance deadline of July 2025 for full adherence to OJK Regulation 27/2024.",
+    "regulator_name": "Otoritas Jasa Keuangan (OJK) / Financial Services Authority (primary); Bank Indonesia (BI) (central bank authority for monetary policy and CBDC)",
+    "regulator_description": "OJK is Indonesia's primary financial services regulator responsible for supervising digital financial assets, crypto-assets, and stablecoin offerings as of January 10, 2025. OJK Regulation No. 27 of 2024 consolidates crypto asset trading, settlement, and custody under OJK's Technology Innovation in Financial Sector (ITSK) unit. OJK has broad supervisory powers including licensing, inspection, reporting requirements, and enforcement. \nBank Indonesia, the central bank, enforces the Currency Law establishing the rupiah as sole legal tender, prohibits cryptocurrency use as payment, and is developing the digital rupiah CBDC. OJK issues licenses to trading platforms, custodians, and clearing institutions; compliance deadline for existing businesses was July 2025.",
+    "sponsor_issuer_id": null,
+    "currency": "IDR",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 1,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 154,
+      "country_id": 360,
+      "title": "Draft OJK Regulation on Digital Financial Asset (AKD) Offerings",
+      "enacted_date": "Draft",
+      "description": "Establishes a proposed framework for public offerings of digital financial assets, including tokenised assets and backed crypto assets, with issuer, custody, and disclosure requirements; currently under consultation.",
+      "citation": "https://www.ssek.com/blog/indonesia-issues-draft-ojk-regulation-on-digital-financial-asset-offerings/"
+    },
+    {
+      "id": 153,
+      "country_id": 360,
+      "title": "Minister of Finance crypto tax and reporting regulations (including PMK on crypto trading income tax and reporting for e-wallet and crypto providers)",
+      "enacted_date": "Date unknown",
+      "description": "Set income tax treatment for crypto trading and extend financial information reporting obligations to e-wallet and crypto-asset service providers, applying equally to stablecoin transactions.",
+      "citation": "https://www.legal500.com/guides/chapter/indonesia-fintech/"
+    },
+    {
+      "id": 155,
+      "country_id": 360,
+      "title": "OJK Regulation Number 23/2025 concerning Amendment to POJK 27/2024 concerning Provision of Trading of Digital Financial Assets Including Crypto Assets",
+      "enacted_date": "2025-11-10",
+      "description": "Amends POJK 27/2024 to broaden the definition of digital financial assets, introduce a framework for crypto derivatives trading, and strengthen whitelist, custody, and customer protection rules.",
+      "citation": "https://iru.ojk.go.id/iru/FW/Attachment/PreviewFile?file=MvH658jmCj2X47%2FkfAHnQAp%2FPJ7dfgOABqd3c2Mocmmn%2BPl%2BXHl5j3m3PfAsMWQU_162616ajSH_Eng_OJK%20Regulation%2023%202025_Amendment%20to%20POJK%2027%20Of%202024%20concerning%20Provision%20of%20Trading%20of%20Digital%20Financial%20Assets%20Including%20Crypto%20Assets.pdf"
+    },
+    {
+      "id": 156,
+      "country_id": 360,
+      "title": "Government Regulation No. 49 of 2024 on Transfer of Regulation and Supervision of Digital Financial Assets, including Crypto Assets",
+      "enacted_date": "2024-12-31",
+      "description": "Implements the P2SK Law’s transfer of supervision over digital financial assets, including crypto assets and derivatives, from Bappebti to OJK.",
+      "citation": "https://www.hsfkramer.com/notes/fintech/2025-posts/ojk-assumes-regulatory-oversight-of-digital-financial-assets"
+    },
+    {
+      "id": 76,
+      "country_id": 360,
+      "title": "OJK Regulation Number 27/2024 Concerning The Operation of Digital Financial Asset Trading, Including Crypto Assets",
+      "enacted_date": "2024-12-12",
+      "description": "Establishes OJK’s licensing and supervisory regime for digital financial asset trading, reclassifying crypto as digital financial assets and setting requirements for exchanges, custodians, and traders.\n",
+      "citation": "https://iru.ojk.go.id/IRU/Image/Migrasi/uploads/regulation/files/file_dbcb2814-e863-4332-80c4-f311a33c9e5f-17042025221106.pdf"
+    },
+    {
+      "id": 75,
+      "country_id": 360,
+      "title": "Law No. 4 of 2023 (P2SK Law)",
+      "enacted_date": "2023-01-12",
+      "description": "Updates Indonesia’s payment systems framework and supports Bank Indonesia’s strict prohibition on using cryptocurrencies as payment instruments.",
+      "citation": "https://www.bi.go.id/en/tentang-bi/profil/uu-bi/UndangUndang%20BI/The-Consolidation-of-Law-on-Bank-Indonesia.pdf"
+    }
+  ],
+  "events": [
+    {
+      "id": 71,
+      "timeline_id": 10,
+      "date": "7/11/2025",
+      "type": 1,
+      "title": "Bank Indonesia announces their initiative to develop a national stablecoin backed by digital rupiah and government securities",
+      "details": null,
+      "citation": "https://www.idnfinancials.com/news/58561/bank-indonesia-develops-stablecoin-based-on-digital-rupiah"
+    },
+    {
+      "id": 75,
+      "timeline_id": 10,
+      "date": "31/12/2024",
+      "type": 2,
+      "title": "The transfer of supervisory authority from Commodity Futures Trading Regulatory Agency to Financial Services Authority (OJK)",
+      "details": "Government Regulation No. 49 of 2024 (31 December 2024) governs the transfer of power between the two regulatory authorities.",
+      "citation": "https://www.hbtlaw.com/insights/2025-05/ojk-assumes-regulatory-oversight-digital-financial-assets"
+    },
+    {
+      "id": 72,
+      "timeline_id": 10,
+      "date": "30/11/2022",
+      "type": 1,
+      "title": "Bank Indonesia publishes first whitepaper for Project Garuda (digital rupiah).",
+      "details": null,
+      "citation": "https://www.bi.go.id/en/rupiah/digital-rupiah/default.aspx"
+    },
+    {
+      "id": 70,
+      "timeline_id": 10,
+      "date": "29/10/2021",
+      "type": 1,
+      "title": "Bappebti Regulation No. 8 of 2021 comes into force",
+      "details": "Bappebti defines cryptoassets as an intangible commodity in digital form. Additionally, it permits crypto trading with the approval of the head of Bappebti (Commodity Futures Trading Regulatory Agency)",
+      "citation": "https://ssek.com/blog/regulating-the-promotion-or-use-of-cryptoassets-in-indonesia/"
+    },
+    {
+      "id": 74,
+      "timeline_id": 10,
+      "date": "12/12/2024",
+      "type": 2,
+      "title": "OJK publishes the implementation of Digital Financial Assets Trading (Cryptoassets included)",
+      "details": null,
+      "citation": "https://mkklaw.net/static/mediamkk/newsletters/OJK_Issues_Regulation_on_The_Implementation_of_Digital_Financial_Assets_Trad_C032cRK.pdf"
+    },
+    {
+      "id": 73,
+      "timeline_id": 10,
+      "date": "12/1/2023",
+      "type": 2,
+      "title": "Law No. 4 (PPSK Law) comes into force",
+      "details": "Reclassifies cryptoassets as “digital financial assets”. Law No. 4 establishes a new legal framework for regulating cryptoassets activities.",
+      "citation": "https://mkklaw.net/static/mediamkk/newsletters/OJK_Issues_Regulation_on_The_Implementation_of_Digital_Financial_Assets_Trad_C032cRK.pdf"
+    },
+    {
+      "id": 76,
+      "timeline_id": 10,
+      "date": "10/1/2025",
+      "type": 2,
+      "title": "Government Regulation No. 27 of 2024 comes into effect.",
+      "details": "Implementation of Digital Financial Assets Trading (Cryptoassets included)",
+      "citation": "https://mkklaw.net/static/mediamkk/newsletters/OJK_Issues_Regulation_on_The_Implementation_of_Digital_Financial_Assets_Trad_C032cRK.pdf"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 56,
+      "name": "Rupiah Token",
+      "official_name": "PT Rupiah Token Indonesia",
+      "is_verified": 0,
+      "priority": null
+    },
+    {
+      "id": 20,
+      "name": "StraitsX",
+      "official_name": "Xfers Pte. Ltd. (and StraitsX Payment Services Pte. Ltd.)",
+      "is_verified": 0,
+      "priority": null
+    }
+  ]
+}

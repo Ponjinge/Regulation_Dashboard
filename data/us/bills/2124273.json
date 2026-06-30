@@ -1,0 +1,119 @@
+{
+  "id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+  "legiscan_id": 2124273,
+  "state": "MN",
+  "bill_number": "SF3868",
+  "title": "Virtual currency kiosks prohibition provision",
+  "description": "Virtual currency kiosks prohibition provision",
+  "summary": "This Minnesota bill prohibits the operation of virtual currency kiosks within the state. The provision affects businesses and operators that would otherwise install or maintain these machines for cryptocurrency transactions. The bill establishes a ban on this type of financial technology infrastructure without specifying exemptions or enforcement mechanisms in the provided description.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-07T17:04:58.638+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:54.935+00:00",
+  "note": null,
+  "change_hash": "13d39835e58d94794c6760ac0d5ac105",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3868/",
+  "legiscan_url": "https://legiscan.com/MN/bill/SF3868/2025",
+  "last_action": "Secretary of State, Filed ",
+  "last_action_date": "2026-05-05",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:30.614045+00:00",
+  "updated_at": "2026-05-07T17:04:58.658623+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+      "legiscan_people_id": null,
+      "name": "Amanda Hemmingsen-Jaeger",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+      "legiscan_people_id": null,
+      "name": "Jen McEwen",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+      "legiscan_people_id": null,
+      "name": "Liz Boldon",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+      "legiscan_people_id": null,
+      "name": "Matt Klein",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "df99c00c-c5cc-4e02-96ae-bdb118fbae10",
+      "legiscan_people_id": null,
+      "name": "Karin Housley",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Amanda Hemmingsen-Jaeger",
+  "sponsor_names": [
+    "Amanda Hemmingsen-Jaeger",
+    "Jen McEwen",
+    "Liz Boldon",
+    "Matt Klein",
+    "Karin Housley"
+  ]
+}

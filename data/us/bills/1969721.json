@@ -1,0 +1,89 @@
+{
+  "id": "b0428a57-9209-485f-abc8-b2c91c5f3891",
+  "legiscan_id": 1969721,
+  "state": "MI",
+  "bill_number": "HB4087",
+  "title": "State finance: other; strategic bitcoin reserve; establish. Amends sec. 351 of 1984 PA 431 (MCL 18.1351) by adding sec. 351a.",
+  "description": "State finance: other; strategic bitcoin reserve; establish. Amends sec. 351 of 1984 PA 431 (MCL 18.1351) by adding sec. 351a.",
+  "summary": "This bill authorizes Michigan's state treasurer to invest up to 10% of available funds from the general fund and the countercyclical budget stabilization fund into cryptocurrency, subject to strict security requirements including direct custody through secure solutions, qualified custodians, or exchange-traded products. The bill permits the state treasurer to loan cryptocurrency holdings to generate additional returns if it does not increase financial risk, and requires any cryptocurrency received as tax payments or fees to be transferred to the general fund with reimbursement to affected funds. The legislation establishes detailed definitions and security standards for cryptocurrency holdings, including requirements for encrypted private keys, geographically diversified data centers, and regular security audits.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-21T16:35:57.831+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:21.257+00:00",
+  "note": null,
+  "change_hash": "ff0d36772e1b9ef67e5232f44b973661",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4087",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB4087/2025",
+  "last_action": "Re-referred To Committee On Communications And Technology",
+  "last_action_date": "2026-03-19",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:24.309765+00:00",
+  "updated_at": "2026-04-21T16:35:57.858285+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b0428a57-9209-485f-abc8-b2c91c5f3891",
+      "legiscan_people_id": null,
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "b0428a57-9209-485f-abc8-b2c91c5f3891",
+      "legiscan_people_id": null,
+      "name": "Ron Robinson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Strategic Bitcoin Reserve",
+    "Government Use & Oversight",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "strategic-bitcoin-reserve",
+    "government-use-oversight",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Bryan Posthumus",
+  "sponsor_names": [
+    "Bryan Posthumus",
+    "Ron Robinson"
+  ]
+}

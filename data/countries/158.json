@@ -1,0 +1,198 @@
+{
+  "table_summary": {
+    "id": 158,
+    "name": "Taiwan",
+    "stage": 3,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat-backed stablecoins are not specifically regulated under the live MLCA; reserve rules exist only in the unenacted draft VASP Act.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are not addressed in any currently enacted Taiwanese regulation.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not addressed in any currently enacted Taiwanese regulation.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not explicitly addressed or banned under any currently enacted Taiwanese regulation.",
+    "is_stablecoin_specific": 0,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 158,
+  "url": "https://tracker.stride.sc/country.html?id=158",
+  "detail": {
+    "id": 158,
+    "name": "Taiwan",
+    "stage": 3,
+    "is_stablecoin_specific": 0,
+    "yield_allowed": 2,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat-backed stablecoins are not specifically regulated under the live MLCA; reserve rules exist only in the unenacted draft VASP Act.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are not addressed in any currently enacted Taiwanese regulation.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not addressed in any currently enacted Taiwanese regulation.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are not explicitly addressed or banned under any currently enacted Taiwanese regulation.",
+    "description": "Taiwan's amended MLCA (eff. Nov 30, 2024) mandates AML registration for all VASPs but contains no stablecoin-specific rules. A draft VASP Act with explicit stablecoin issuance rules passed cabinet review in late 2025 and is pending legislative enactment. Taiwan's first regulated stablecoin is targeted for late 2026.\n",
+    "regulator_name": "Financial Supervisory Commission (FSC) of Taiwan",
+    "regulator_description": "The FSC regulates banking, securities, insurance, and financial markets in Taiwan. Since 2023 it also administers VASP AML registration and will oversee stablecoin issuer approval under the proposed VASP Act. The Central Bank plays a co-regulatory advisory role on monetary stability and reserves.",
+    "sponsor_issuer_id": null,
+    "currency": "TWD",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 0,
+    "stablecoins_currency_count": 0,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 138,
+      "country_id": 158,
+      "title": "Draft Virtual Asset Service Provider Act",
+      "enacted_date": "Proposed (Expected H2 2026)",
+      "description": "Comprehensive proposed law governing VASP licensing and stablecoin issuance. Explicitly requires FSC approval for domestic stablecoin issuers; mandates reserve assets, audits, and disclosure. Passed cabinet review late 2025; pending legislative third reading.",
+      "citation": "https://www.leeandli.com/EN/Newsletters/7439.htm"
+    },
+    {
+      "id": 137,
+      "country_id": 158,
+      "title": "Anti-Money Laundering Registration Regulations for Virtual Asset Service Providers",
+      "enacted_date": "2024-11-30",
+      "description": "Implementing regulations under the MLCA establishing the VASP registration system. Categorizes VASPs into five types and sets AML compliance requirements. Operative from November 30, 2024.",
+      "citation": "https://law.fsc.gov.tw/EngLawContent.aspx?lan=E&id=2734"
+    },
+    {
+      "id": 136,
+      "country_id": 158,
+      "title": "Money Laundering Control Act Amendment",
+      "enacted_date": "2024-07-31",
+      "description": "Amended Taiwan's MLCA to add Article 6 requiring all VASPs to complete AML prevention and service capacity registration with the FSC. Non-compliant VASPs face criminal penalties. Effective from November 30, 2024.",
+      "citation": "https://mojlaw.moj.gov.tw/ENG/LawContentE.aspx?LSID=FL006664"
+    }
+  ],
+  "events": [
+    {
+      "id": 129,
+      "timeline_id": 18,
+      "date": "2026-H2",
+      "type": 2,
+      "title": "(Projected) First Taiwan-Issued Regulated Stablecoin Launch",
+      "details": "FSC Chair confirmed H2 2026 as the earliest possible launch window, contingent on VASP Act enactment plus a mandatory six-month buffer for subordinate regulations. Stablecoin could be pegged to USD or TWD; initial issuers limited to financial institutions.",
+      "citation": "https://www.ocac.gov.tw/OCAC/Pages/Detail.aspx?nodeid=329&pid=81955558"
+    },
+    {
+      "id": 128,
+      "timeline_id": 18,
+      "date": "2026-03-09",
+      "type": 1,
+      "title": "AmCham Reports Continued Stablecoin Market Preparations",
+      "details": "AmCham Taiwan reported that policymakers see strategic advantages in a Taiwan-issued stablecoin, with the VASP Act still advancing through the legislature and H2 2026 remaining the earliest feasible commercial launch.",
+      "citation": "https://topics.amcham.com.tw/2026/03/setting-sights-on-a-stablecoin-market/"
+    },
+    {
+      "id": 127,
+      "timeline_id": 18,
+      "date": "2025-12-03",
+      "type": 2,
+      "title": "VASP Act Clears Cabinet Review; Advances to Legislative Yuan",
+      "details": "The VASP Act passed Executive Yuan review and was formally submitted to the Legislative Yuan. FSC Chair Peng Jin-lung stated it could pass its third reading in the following session, with stablecoin-specific subordinate regulations to follow within six months.",
+      "citation": "https://finance.yahoo.com/news/taiwan-authorities-islands-first-regulated-090925544.html"
+    },
+    {
+      "id": 126,
+      "timeline_id": 18,
+      "date": "2025-06-01",
+      "type": 2,
+      "title": "Draft VASP Act Submitted to Executive Yuan (Cabinet)",
+      "details": "Following the consultation period, FSC submitted the draft VASP Act to the Executive Yuan for inter-ministerial cabinet review. Stablecoin-specific provisions, including fiat reserve and audit rules, are included in the draft.",
+      "citation": "https://stellexlaw.com/en/taiwan-drafts-vasp-act-for-crypto-regulation-and-stablecoins/"
+    },
+    {
+      "id": 125,
+      "timeline_id": 18,
+      "date": "2025-03-25",
+      "type": 2,
+      "title": "Draft VASP Act Published for Public Consultation",
+      "details": "FSC released the draft Virtual Asset Service Provider Act (虛擬資產服務事業管理法) for public comment (open through May 2025). Draft explicitly governs stablecoin issuance, FSC approval process, reserve requirements, and draws on EU MiCA principles.",
+      "citation": "https://www.leeandli.com/EN/Newsletters/7439.htm"
+    },
+    {
+      "id": 124,
+      "timeline_id": 18,
+      "date": "2025-01-23",
+      "type": 2,
+      "title": "FSC Publicly Outlines Pathway for Bank-Issued Stablecoins",
+      "details": "FSC outlined that in the initial stage, only licensed financial institutions would be permitted to issue stablecoins, with mandatory reserves, audits, and disclosure obligations.",
+      "citation": "https://cryptoslate.com/taiwans-fsc-outlines-regulatory-path-for-bank-issued-stablecoins/"
+    },
+    {
+      "id": 123,
+      "timeline_id": 18,
+      "date": "2024-11-30",
+      "type": 3,
+      "title": "VASP AML Registration Regime Goes Live",
+      "details": "MLCA VASP Registration Regime became operative. Unregistered operation of a VASP became a criminal offence from this date. FSC's Securities and Futures Bureau (SFB) assumed operational oversight.",
+      "citation": "https://www.sfb.gov.tw/en/home.jsp?id=286&parentpath=0%2C117"
+    },
+    {
+      "id": 122,
+      "timeline_id": 18,
+      "date": "2024-11-28",
+      "type": 2,
+      "title": "FSC Announces Digital Asset Custody Trial for Banks",
+      "details": "FSC opened applications for licensed financial institutions to participate in a virtual asset custody business trial from January–April 2025, directly enabling banks to engage with digital assets ahead of new legislation.",
+      "citation": "https://globallawexperts.com/fintech-taiwan-2/"
+    },
+    {
+      "id": 121,
+      "timeline_id": 18,
+      "date": "2024-11-26",
+      "type": 3,
+      "title": "FSC Issues VASP AML Registration Implementing Regulations",
+      "details": "FSC promulgated the Regulations Governing Anti-Money Laundering Registration of Enterprises or Persons Providing Virtual Asset Services, standardising VASP categories, registration conditions, procedures, and transitional provisions.",
+      "citation": "https://law.fsc.gov.tw/EngLawContent.aspx?lan=E&id=2734"
+    },
+    {
+      "id": 120,
+      "timeline_id": 18,
+      "date": "2024-07-31",
+      "type": 3,
+      "title": "Money Laundering Control Act (MLCA) Amendment Enacted",
+      "details": "Legislative Yuan passed the MLCA amendment (Article 6) mandating FSC registration for all VASPs. Criminal penalties for non-compliance: up to 2 years imprisonment for individuals; fines up to NT$50M for entities.",
+      "citation": "https://mojlaw.moj.gov.tw/ENG/LawContentE.aspx?LSID=FL006664"
+    },
+    {
+      "id": 119,
+      "timeline_id": 18,
+      "date": "2014-01-01",
+      "type": 1,
+      "title": "FSC Restricts Banks from Crypto Services",
+      "details": "FSC prohibited banks and financial institutions from accepting Bitcoin or providing crypto-related services, establishing an early cautionary regulatory posture toward digital assets.",
+      "citation": "https://www.legal500.com/guides/chapter/taiwan-blockchain-crypto-assets/"
+    }
+  ],
+  "issuers": []
+}

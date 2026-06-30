@@ -1,0 +1,71 @@
+{
+  "id": "0cc1ec86-6f66-48eb-8f3d-3181d71ea00a",
+  "legiscan_id": 2128388,
+  "state": "KY",
+  "bill_number": "HB823",
+  "title": "AN ACT relating to digital asset wallets.",
+  "description": "Create a new section of KRS 369.130 to 369.139 to define \"wallet provider\"; require wallet providers to provide live customer service during operating hours and to provide a mechanism for, and assistance with, resetting any password, pin, seed phrase, or other similar information necessary to access the contents of a wallet; provide that a violation of the section is an unfair, false, misleading, or deceptive trade practices in violation of KRS 367.170; provide that the remedies and penalties are cumulative; authorize the Attorney General to promulgate administrative regulations for the proper enforcement of the section.",
+  "summary": "This Kentucky bill establishes new requirements for digital asset wallet providers, requiring them to offer live customer service during business hours and assist customers with resetting passwords, PINs, seed phrases, and other access credentials. Violations of these requirements are classified as unfair or deceptive trade practices under Kentucky consumer protection law, with remedies and penalties enforced by the state Attorney General.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:31.003+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:41.75+00:00",
+  "note": null,
+  "change_hash": "6830fcd0f03aa6e9545ed838b8744eeb",
+  "state_link": "https://apps.legislature.ky.gov/record/26RS/hb823.html",
+  "legiscan_url": "https://legiscan.com/KY/bill/HB823/2026",
+  "last_action": "to Banking & Insurance (H)",
+  "last_action_date": "2026-03-10",
+  "session_id": 2247,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:02:25.197505+00:00",
+  "updated_at": "2026-03-25T02:05:03.037447+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0cc1ec86-6f66-48eb-8f3d-3181d71ea00a",
+      "legiscan_people_id": null,
+      "name": "Tom Smith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Tom Smith",
+  "sponsor_names": [
+    "Tom Smith"
+  ]
+}

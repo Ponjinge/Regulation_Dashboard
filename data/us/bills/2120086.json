@@ -1,0 +1,63 @@
+{
+  "id": "b29a89ad-de44-4d23-b892-79b0f4e54345",
+  "legiscan_id": 2120086,
+  "state": "AL",
+  "bill_number": "HB483",
+  "title": "Unincorporated nonprofit associations; decentralized associations provided for",
+  "description": "Unincorporated nonprofit associations; decentralized associations provided for",
+  "summary": "This Alabama bill establishes legal provisions for unincorporated nonprofit associations and creates a new framework for decentralized associations. It affects nonprofits and organizations seeking to operate without formal incorporation by providing them with defined legal structures and recognition. The bill allows these organizations to operate under state law with specified rights and responsibilities for their members and operations.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:50.993+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:18.729+00:00",
+  "note": null,
+  "change_hash": "828933ae08d186eda1528750c6320671",
+  "state_link": "https://alison.legislature.state.al.us/bill-search",
+  "legiscan_url": "https://legiscan.com/AL/bill/HB483/2026",
+  "last_action": "Read for the Second Time and placed on the Calendar",
+  "last_action_date": "2026-02-25",
+  "session_id": 2218,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:44.138921+00:00",
+  "updated_at": "2026-03-25T02:03:03.815568+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b29a89ad-de44-4d23-b892-79b0f4e54345",
+      "legiscan_people_id": null,
+      "name": "Bryan Brinyark",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT"
+  ],
+  "category_slugs": [
+    "blockchain-dlt"
+  ],
+  "primary_sponsor": "Bryan Brinyark",
+  "sponsor_names": [
+    "Bryan Brinyark"
+  ]
+}

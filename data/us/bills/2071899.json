@@ -1,0 +1,79 @@
+{
+  "id": "8dabd179-2a78-46b7-8c1d-dff7f5304439",
+  "legiscan_id": 2071899,
+  "state": "AZ",
+  "bill_number": "HB2232",
+  "title": "DIFI; cryptocurrency kiosk operator; license",
+  "description": "DIFI; cryptocurrency kiosk operator; license",
+  "summary": "This Arizona bill establishes a licensing requirement for cryptocurrency kiosk operators, effective January 1, 2027, administered by the Department of Insurance and Financial Institutions. Operators must meet stringent requirements including criminal background checks, identity verification procedures for customers, continuous video and audio surveillance, transaction limits of $2,000 per customer per day, mandatory fraud reporting within 15 minutes, and prominent scam warnings on all kiosks. The bill imposes civil penalties up to $100,000 and criminal penalties including felony charges for violations such as operating without a license, failing to report fraud, disabling surveillance equipment, or knowingly assisting in fraud, with civil penalties funding a new Digital Asset Oversight Fund.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:25.029+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:01.259+00:00",
+  "note": null,
+  "change_hash": "35fd18c833fbb111458fed15e06a2df8",
+  "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/83962",
+  "legiscan_url": "https://legiscan.com/AZ/bill/HB2232/2026",
+  "last_action": "House read second time",
+  "last_action_date": "2026-01-20",
+  "session_id": 2235,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:57.576176+00:00",
+  "updated_at": "2026-03-25T02:04:40.090798+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8dabd179-2a78-46b7-8c1d-dff7f5304439",
+      "legiscan_people_id": null,
+      "name": "Walter Blackman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Walter Blackman",
+  "sponsor_names": [
+    "Walter Blackman"
+  ]
+}

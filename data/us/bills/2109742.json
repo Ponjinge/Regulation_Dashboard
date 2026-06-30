@@ -1,0 +1,79 @@
+{
+  "id": "3820a5ae-82de-4535-a5b4-a55e0ebcd3ea",
+  "legiscan_id": 2109742,
+  "state": "IL",
+  "bill_number": "HB5303",
+  "title": "DIGITAL ASSETS-VARIOUS",
+  "description": "Amends the Digital Assets and Consumer Protection Act. Makes changes to defined terms. Provides that the Act does not apply to a person whose digital financial asset business activity with, or on behalf of, residents is reasonably expected to be valued, in the aggregate, on an annual basis at $5,000,000 or less, measured by the United States dollar equivalent of digital financial assets. Requires the Department of Financial and Professional Regulation to approve, conditionally approve, or deny any license application within 120 days after receipt of a completed application. Replaces provisions concerning renewal applications with annual reporting requirement provisions. Provides that the transition period under which covered persons and covered exchanges are not considered in violation of certain provisions ends January 1, 2028 (instead of January 1, 2027). Provides that rules adopted under the Act do not take effect earlier than January 1, 2027 (instead of January 1, 2026). Effective immediately.",
+  "summary": "This Illinois bill modifies the Digital Assets and Consumer Protection Act by raising the threshold for regulatory compliance to $5 million in annual digital financial asset activity, streamlining the licensing process with a 120-day approval timeline, and extending transition periods for covered entities to January 1, 2028. The changes affect digital asset businesses operating in Illinois and the Department of Financial and Professional Regulation, which will oversee license applications and rule implementation that now take effect no earlier than January 1, 2027. The bill replaces license renewal requirements with annual reporting and becomes effective immediately.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-30T14:37:44.658+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:51:33.779+00:00",
+  "note": null,
+  "change_hash": "f7f275d82d36634a564edd12339d3294",
+  "state_link": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5303&GAID=18&DocTypeID=HB&SessionID=114&GA=104",
+  "legiscan_url": "https://legiscan.com/IL/bill/HB5303/2025",
+  "last_action": "Rule 19(a) / Re-referred to Rules Committee",
+  "last_action_date": "2026-03-27",
+  "session_id": 2176,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:43.024495+00:00",
+  "updated_at": "2026-03-30T14:37:44.690978+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3820a5ae-82de-4535-a5b4-a55e0ebcd3ea",
+      "legiscan_people_id": null,
+      "name": "Natalie Manley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Natalie Manley",
+  "sponsor_names": [
+    "Natalie Manley"
+  ]
+}

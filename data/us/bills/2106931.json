@@ -1,0 +1,79 @@
+{
+  "id": "04f5eba6-87f4-4f66-88f7-b0130b38bb63",
+  "legiscan_id": 2106931,
+  "state": "MD",
+  "bill_number": "HB823",
+  "title": "State Department of Assessments and Taxation - Blockchain-Based Real Property Title Pilot Program - Establishment",
+  "description": "Establishing the Blockchain-Based Real Property Title Pilot Program in the State Department of Assessments and Taxation to explore the use of blockchain technology for securely recording and verifying real property ownership and to assess its potential for use by law enforcement and courts in resolving real property disputes involving squatting.",
+  "summary": "This bill establishes a pilot program within Maryland's State Department of Assessments and Taxation to test blockchain technology for recording and verifying real property ownership. The program will evaluate how blockchain could help law enforcement and courts resolve property disputes related to squatting. The initiative aims to assess whether this technology can provide secure and reliable property title documentation.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:00.221+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:06.546+00:00",
+  "note": null,
+  "change_hash": "c79e8dc67f0ebce633dafcfc0557a287",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0823?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/HB823/2026",
+  "last_action": "Hearing canceled",
+  "last_action_date": "2026-02-17",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:03:32.302997+00:00",
+  "updated_at": "2026-03-25T02:03:54.189058+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "04f5eba6-87f4-4f66-88f7-b0130b38bb63",
+      "legiscan_people_id": null,
+      "name": "Michael Griffith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Michael Griffith",
+  "sponsor_names": [
+    "Michael Griffith"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+  "legiscan_id": 1984037,
+  "state": "US",
+  "bill_number": "SB710",
+  "title": "Crypto ATM Fraud Prevention Act of 2025",
+  "description": "A bill to amend title 31, United States Code, to prevent fraudulent transactions at virtual currency kiosks, and for other purposes.",
+  "summary": "This bill amends federal law to prevent fraudulent transactions at cryptocurrency ATMs and kiosks. It establishes requirements to address fraudulent activities at virtual currency machines, likely affecting cryptocurrency ATM operators and financial institutions that provide these services. The legislation aims to protect consumers from scams and illegal transactions involving digital currencies at physical kiosk locations.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:39.692+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:01:42.94+00:00",
+  "note": null,
+  "change_hash": "1d420aed1a0ebc0d9665078f0e728560",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/710/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB710/2025",
+  "last_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S1347-1348; text: CR S1348-1350)",
+  "last_action_date": "2025-02-25",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:23.80502+00:00",
+  "updated_at": "2026-03-25T02:03:10.798956+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+      "legiscan_people_id": null,
+      "name": "Richard Durbin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+      "legiscan_people_id": null,
+      "name": "Richard Blumenthal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+      "legiscan_people_id": null,
+      "name": "Jack Reed",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+      "legiscan_people_id": null,
+      "name": "Peter Welch",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cf5c6332-2acc-4a54-9c30-b22d7f6f2200",
+      "legiscan_people_id": null,
+      "name": "Jeanne Shaheen",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Richard Durbin",
+  "sponsor_names": [
+    "Richard Durbin",
+    "Richard Blumenthal",
+    "Jack Reed",
+    "Peter Welch",
+    "Jeanne Shaheen"
+  ]
+}

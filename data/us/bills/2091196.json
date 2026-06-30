@@ -1,0 +1,173 @@
+{
+  "id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+  "legiscan_id": 2091196,
+  "state": "AZ",
+  "bill_number": "SB1380",
+  "title": "Large load customers; energy costs",
+  "description": "Large load customers; energy costs",
+  "summary": "This bill requires large load customers—defined as those using at least 50 megawatts of electricity at a single site during peak demand, including data centers, cryptocurrency mining centers, industrial facilities, and hydrogen production facilities—to pay the full energy costs they incur, including fuel, generation, transmission, and distribution costs. The bill applies to both public power entities and regulated public service corporations, and prohibits these energy costs from being passed on to other customers. The Arizona Corporation Commission and public power entities are tasked with enforcing these cost allocation requirements.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:21.258+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:44.338+00:00",
+  "note": null,
+  "change_hash": "34461c671dd09f1e88d2c27214ccdbe5",
+  "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/84933",
+  "legiscan_url": "https://legiscan.com/AZ/bill/SB1380/2026",
+  "last_action": "Senate read second time",
+  "last_action_date": "2026-01-27",
+  "session_id": 2235,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:03:38.74045+00:00",
+  "updated_at": "2026-03-25T02:04:38.054723+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Priya Sundareshan",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Lela Alston",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Flavio Bravo",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Eva Diaz",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Denise Epstein",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Brian Fernandez",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Sally Gonzales",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Theresa Hatathlie",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Lauren Kuby",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Catherine Miranda",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Analise Ortiz",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "64fee9a3-d083-4f3a-ba8e-77718e896ee1",
+      "legiscan_people_id": null,
+      "name": "Kiana Sears",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy"
+  ],
+  "category_slugs": [
+    "mining-energy"
+  ],
+  "primary_sponsor": "Priya Sundareshan",
+  "sponsor_names": [
+    "Priya Sundareshan",
+    "Lela Alston",
+    "Flavio Bravo",
+    "Eva Diaz",
+    "Denise Epstein",
+    "Brian Fernandez",
+    "Sally Gonzales",
+    "Theresa Hatathlie",
+    "Lauren Kuby",
+    "Catherine Miranda",
+    "Analise Ortiz",
+    "Kiana Sears"
+  ]
+}

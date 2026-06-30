@@ -1,0 +1,89 @@
+{
+  "id": "8bd6801c-420b-4ed7-91e0-575ad0ea35b0",
+  "legiscan_id": 2002918,
+  "state": "MA",
+  "bill_number": "H1247",
+  "title": "Relative to preventing fraud and establishing regulations on certain virtual currencies",
+  "description": "Relative to regulations on certain virtual currencies. Financial Services.",
+  "summary": "This Massachusetts bill establishes regulations on certain virtual currencies to prevent fraud and protect consumers. The legislation falls under the state's Financial Services jurisdiction and sets requirements for how virtual currency transactions and providers are monitored and controlled. The bill aims to create a regulatory framework that applies to companies and individuals involved in virtual currency activities within the state.",
+  "status": 1,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:07.512+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:53:39.441+00:00",
+  "note": null,
+  "change_hash": "87e7bcad9dad3686a3e8d8b0b9c32cf2",
+  "state_link": "https://malegislature.gov/Bills/194/H1247",
+  "legiscan_url": "https://legiscan.com/MA/bill/H1247/2025",
+  "last_action": "Committee recommended ought to pass and referred to the committee on House Ways and Means",
+  "last_action_date": "2026-02-09",
+  "session_id": 2182,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:47.616415+00:00",
+  "updated_at": "2026-03-25T02:04:56.529744+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8bd6801c-420b-4ed7-91e0-575ad0ea35b0",
+      "legiscan_people_id": null,
+      "name": "Kate Lipper-Garabedian",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8bd6801c-420b-4ed7-91e0-575ad0ea35b0",
+      "legiscan_people_id": null,
+      "name": "Thomas Stanley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Kate Lipper-Garabedian",
+  "sponsor_names": [
+    "Kate Lipper-Garabedian",
+    "Thomas Stanley"
+  ]
+}

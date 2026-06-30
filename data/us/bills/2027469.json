@@ -1,0 +1,71 @@
+{
+  "id": "92d85c61-ff3d-4df2-91fb-08baf08c9716",
+  "legiscan_id": 2027469,
+  "state": "NY",
+  "bill_number": "A08104",
+  "title": "Establishes a task force to study the potential designation of economic empowerment zones for the mining of cryptocurrencies in the state of New York.",
+  "description": "Establishes a task force to study the potential designation of economic empowerment zones for the mining of cryptocurrencies in the state of New York.",
+  "summary": "This bill establishes a task force in New York to study whether certain areas of the state should be designated as economic empowerment zones specifically for cryptocurrency mining operations. The task force will evaluate the potential benefits and impacts of creating these specialized zones to support cryptocurrency mining activities. The bill aims to explore how such zones might contribute to economic development in New York.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:38.971+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:24.683+00:00",
+  "note": null,
+  "change_hash": "bccb550c49a37611336fa4b39725550a",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A8104",
+  "legiscan_url": "https://legiscan.com/NY/bill/A08104/2025",
+  "last_action": "referred to economic development",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:58:52.738985+00:00",
+  "updated_at": "2026-03-25T02:03:27.597363+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "92d85c61-ff3d-4df2-91fb-08baf08c9716",
+      "legiscan_people_id": null,
+      "name": "Clyde Vanel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Clyde Vanel",
+  "sponsor_names": [
+    "Clyde Vanel"
+  ]
+}

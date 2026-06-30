@@ -1,0 +1,71 @@
+{
+  "id": "7c1b9acb-e4ef-4173-bf33-75a308419e4f",
+  "legiscan_id": 2126404,
+  "state": "RI",
+  "bill_number": "H7957",
+  "title": "Prohibits the compelled production of a private key as it relates to a digital asset, digital identity or other interest or right.",
+  "description": "STATE AFFAIRS AND GOVERNMENT -- DIGITAL ASSET KEYS -- PROHIBITION OF PRODUCTION OF PRIVATE KEYS - Prohibits the compelled production of a private key as it relates to a digital asset, digital identity or other interest or right.",
+  "summary": "This Rhode Island bill prohibits the government or other authorities from forcing individuals or entities to turn over private cryptographic keys related to digital assets, digital identities, or other rights or interests. The measure aims to protect the privacy and security of individuals who hold digital assets by preventing compelled disclosure of the keys needed to access them. The prohibition applies to any situation where someone might otherwise be required by law or court order to produce such private keys.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:36.982+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:51:21.505+00:00",
+  "note": null,
+  "change_hash": "0f9f1a275f81777cefa23e567c6e319b",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/H7957/2026",
+  "last_action": "Committee recommended measure be held for further study",
+  "last_action_date": "2026-03-05",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:30.972044+00:00",
+  "updated_at": "2026-03-25T02:03:04.842628+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "7c1b9acb-e4ef-4173-bf33-75a308419e4f",
+      "legiscan_people_id": null,
+      "name": "Stephen Casey",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Stephen Casey",
+  "sponsor_names": [
+    "Stephen Casey"
+  ]
+}

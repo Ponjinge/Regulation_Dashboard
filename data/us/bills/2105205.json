@@ -1,0 +1,71 @@
+{
+  "id": "0885fd8b-864e-4181-8fa5-057a35817e29",
+  "legiscan_id": 2105205,
+  "state": "TN",
+  "bill_number": "SB2522",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 45, relative to digital currencies.",
+  "description": "As introduced, prohibits a bank from digitizing or otherwise converting money held by the bank on behalf of a consumer into a digital currency, digital medium of exchange, or digital monetary unit of account, including cryptocurrency, without express, written authorization from the consumer for whom the money is held. - Amends TCA Title 45.",
+  "summary": "This bill prohibits banks from converting consumer money into digital currencies, digital mediums of exchange, or cryptocurrency without first obtaining the consumer's express, written authorization. The requirement applies to all banks holding money on behalf of consumers in Tennessee. The bill amends Tennessee Code Annotated Title 45 to establish this consumer protection measure.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-08T17:06:04.786+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:33.626+00:00",
+  "note": null,
+  "change_hash": "cda8b1ea3353b42af01a5ec5b43d51bf",
+  "state_link": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2522&ga=114",
+  "legiscan_url": "https://legiscan.com/TN/bill/SB2522/2025",
+  "last_action": "Assigned to General Subcommittee of Senate Commerce and Labor Committee",
+  "last_action_date": "2026-04-07",
+  "session_id": 2161,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:04:22.596201+00:00",
+  "updated_at": "2026-04-08T17:06:04.828177+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0885fd8b-864e-4181-8fa5-057a35817e29",
+      "legiscan_people_id": null,
+      "name": "Jeff Yarbro",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Jeff Yarbro",
+  "sponsor_names": [
+    "Jeff Yarbro"
+  ]
+}

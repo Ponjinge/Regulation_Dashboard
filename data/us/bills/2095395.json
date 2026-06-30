@@ -1,0 +1,71 @@
+{
+  "id": "28cf4e1d-0ae7-4af6-86e9-636d3bd47868",
+  "legiscan_id": 2095395,
+  "state": "MD",
+  "bill_number": "SB376",
+  "title": "Digital Asset and Blockchain Technology Task Force - Establishment",
+  "description": "Establishing the Digital Asset and Blockchain Technology Task Force to study and make recommendations regarding the use and regulation of blockchain technology and cryptocurrency in the State; and requiring the Task Force to report its findings and recommendations on or before October 1, 2027, to the Governor, the General Assembly, the Senate Finance Committee, and the House Economic Matters Committee.",
+  "summary": "This bill establishes a Digital Asset and Blockchain Technology Task Force in Maryland to study how blockchain technology and cryptocurrency should be used and regulated within the state. The Task Force is required to submit a comprehensive report with findings and recommendations to the Governor, General Assembly, Senate Finance Committee, and House Economic Matters Committee by October 1, 2027. The bill affects state policymakers and regulatory bodies by providing them with expert analysis to inform future legislation and regulation of digital assets and blockchain technology in Maryland.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-13T18:47:22.086+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:49:29.325+00:00",
+  "note": null,
+  "change_hash": "66615f18dd6835e1bb45b55b13bb33ea",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0376?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/SB376/2026",
+  "last_action": "Approved by the Governor - Chapter 549",
+  "last_action_date": "2026-05-12",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:54:31.738511+00:00",
+  "updated_at": "2026-05-13T18:47:22.10563+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "28cf4e1d-0ae7-4af6-86e9-636d3bd47868",
+      "legiscan_people_id": null,
+      "name": "Ronald Watson",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ronald Watson",
+  "sponsor_names": [
+    "Ronald Watson"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "92b4e84f-0206-414f-8147-2f8e22ed7d84",
+  "legiscan_id": 2089209,
+  "state": "MS",
+  "bill_number": "HB1596",
+  "title": "Money transmitters; require to implement certain data security measures and customer protections.",
+  "description": "$16",
+  "summary": "This Mississippi bill requires money transmitters and virtual currency kiosk operators to implement robust data security measures, including designating a qualified individual to oversee information security programs and conducting risk assessments, while mandating notification to state banking regulators when customer data is breached. The bill also establishes consumer protections by requiring money transmitters to train staff on recognizing financial abuse of elderly customers, provide transaction disclosures to customers, and maintain safeguards for customer information. Additionally, the legislation streamlines banking regulations by reducing certain approval requirements for state banks and authorizes community development investments by state-chartered financial institutions.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-14T15:42:26.991+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:47:52.788+00:00",
+  "note": null,
+  "change_hash": "d7ad4cc48610cf2ccf03999585a9f0b2",
+  "state_link": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1596.xml",
+  "legiscan_url": "https://legiscan.com/MS/bill/HB1596/2026",
+  "last_action": "Approved by Governor",
+  "last_action_date": "2026-04-08",
+  "session_id": 2249,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:00:23.143251+00:00",
+  "updated_at": "2026-04-14T15:42:27.005313+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "92b4e84f-0206-414f-8147-2f8e22ed7d84",
+      "legiscan_people_id": null,
+      "name": "Shane Aguirre",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Shane Aguirre",
+  "sponsor_names": [
+    "Shane Aguirre"
+  ]
+}

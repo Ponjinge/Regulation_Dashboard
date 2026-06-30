@@ -1,0 +1,63 @@
+{
+  "id": "83703203-fc62-4bf9-91eb-8da32e746d69",
+  "legiscan_id": 2137885,
+  "state": "US",
+  "bill_number": "SB4171",
+  "title": "Virtual Currency Tax Fairness Act",
+  "description": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income de minimis gains or losses from certain sales or exchanges of virtual currency, and for other purposes.",
+  "summary": "This bill would modify federal tax law to allow individuals to exclude small gains or losses from selling or exchanging virtual currency from their taxable income. The provision applies only to de minimis (very small) transactions, meaning taxpayers would not have to report minimal profits or losses on their taxes when trading virtual currencies like cryptocurrency. The change would affect individual taxpayers and potentially simplify tax reporting for routine virtual currency transactions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-03T16:35:38.945+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-04-03T16:35:30.863+00:00",
+  "note": null,
+  "change_hash": "282dd43937a0a1ff2f25c5b1ff1875c5",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/4171/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB4171/2025",
+  "last_action": "Read twice and referred to the Committee on Finance.",
+  "last_action_date": "2026-03-24",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-04-03T16:33:45.07117+00:00",
+  "updated_at": "2026-04-03T16:35:38.960069+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "83703203-fc62-4bf9-91eb-8da32e746d69",
+      "legiscan_people_id": null,
+      "name": "Ted Budd",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Ted Budd",
+  "sponsor_names": [
+    "Ted Budd"
+  ]
+}

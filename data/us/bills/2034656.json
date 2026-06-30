@@ -1,0 +1,289 @@
+{
+  "id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+  "legiscan_id": 2034656,
+  "state": "US",
+  "bill_number": "HB3633",
+  "title": "Digital Asset Market Clarity Act of 2025 CLARITY Act of 2025 Anti-CBDC Surveillance State Act",
+  "description": "To provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.",
+  "summary": "This bill establishes a regulatory framework for digital commodities, dividing oversight between the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) to clarify which agency regulates different types of digital asset offerings and sales. The legislation affects companies and individuals involved in offering or selling digital commodities, as well as the two federal agencies responsible for implementing and enforcing these new regulations. The bill also includes provisions related to central bank digital currencies, though the specific requirements and restrictions are not detailed in the provided text.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:55+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:58:00.131+00:00",
+  "note": null,
+  "change_hash": "1a8ec0cc7eeb0552740c9c4b0c22a143",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3633/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3633/2025",
+  "last_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "last_action_date": "2025-09-18",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:05.192902+00:00",
+  "updated_at": "2026-03-25T02:02:59.420232+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "French Hill",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Glenn Thompson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Angela Craig",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Tom Emmer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Dusty Johnson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Donald Davis",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Bryan Steil",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Ritchie Torres",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Warren Davidson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Josh Gottheimer",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Bill Huizenga",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Zachary Nunn",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Michael Lawler",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Dan Meuser",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Earl Carter",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Riley Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Nicholas Begich",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Kristen McDonald Rivet",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Shri Thanedar",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Mark Messmer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Robert Bresnahan",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4a8b47ad-0f0f-49c7-9c04-13f97f7cda9b",
+      "legiscan_people_id": null,
+      "name": "Haley Stevens",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Securities & Tokens",
+    "Government Use & Oversight",
+    "CBDC"
+  ],
+  "category_slugs": [
+    "securities-tokens",
+    "government-use-oversight",
+    "cbdc"
+  ],
+  "primary_sponsor": "French Hill",
+  "sponsor_names": [
+    "French Hill",
+    "Glenn Thompson",
+    "Angela Craig",
+    "Tom Emmer",
+    "Dusty Johnson",
+    "Donald Davis",
+    "Bryan Steil",
+    "Ritchie Torres",
+    "Warren Davidson",
+    "Josh Gottheimer",
+    "Bill Huizenga",
+    "Zachary Nunn",
+    "Michael Lawler",
+    "Dan Meuser",
+    "Earl Carter",
+    "Riley Moore",
+    "Nicholas Begich",
+    "Kristen McDonald Rivet",
+    "Shri Thanedar",
+    "Mark Messmer",
+    "Robert Bresnahan",
+    "Haley Stevens"
+  ]
+}

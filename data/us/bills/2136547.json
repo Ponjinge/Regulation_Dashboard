@@ -1,0 +1,131 @@
+{
+  "id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+  "legiscan_id": 2136547,
+  "state": "US",
+  "bill_number": "SB4157",
+  "title": "A bill to prohibit bailouts of digital asset market participants, and for other purposes.",
+  "description": "A bill to prohibit bailouts of digital asset market participants, and for other purposes.",
+  "summary": "This bill prohibits federal government bailouts of digital asset market participants, preventing the use of taxpayer funds to rescue cryptocurrency exchanges, trading platforms, and other entities in the digital asset industry during financial crises. The legislation would restrict federal agencies and the government from providing financial assistance, loans, or other forms of aid to companies operating in the digital asset sector. The bill aims to ensure that digital asset market participants bear the financial risks of their operations without government intervention.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-27T22:33:57.664+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:31.092+00:00",
+  "note": null,
+  "change_hash": "d03a8fc32f247dd4047a77875b2f73c8",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/4157/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB4157/2025",
+  "last_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S1380)",
+  "last_action_date": "2026-03-19",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:04:14.991697+00:00",
+  "updated_at": "2026-03-27T22:33:57.707206+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Richard Durbin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Peter Welch",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Bernard Sanders",
+      "party": "I",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Tina Smith",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Mazie Hirono",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c51cbc5a-58a0-42da-8dd9-7bf529b8c697",
+      "legiscan_people_id": null,
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Richard Durbin",
+  "sponsor_names": [
+    "Richard Durbin",
+    "Elizabeth Warren",
+    "Peter Welch",
+    "Bernard Sanders",
+    "Tina Smith",
+    "Mazie Hirono",
+    "Jeff Merkley"
+  ]
+}

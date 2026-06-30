@@ -1,0 +1,89 @@
+{
+  "id": "cecd8a91-6025-4b54-b0cf-c45267320d44",
+  "legiscan_id": 2109032,
+  "state": "IL",
+  "bill_number": "SB3672",
+  "title": "LOCAL DIGITAL ASSET INVEST ACT",
+  "description": "$17",
+  "summary": "This Illinois law allows public agencies to invest up to 5% of their public funds in Bitcoin-related investments, including Bitcoin exchange-traded funds, stocks of companies holding significant digital assets, and Bitcoin bonds. Public agencies making these investments must report details about their digital asset holdings, including performance and allocation, in their annual financial reports to the Illinois Comptroller. The law amends the state's Public Funds Investment Act to establish these new investment options for government entities.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-27T22:33:51.844+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:26.294+00:00",
+  "note": null,
+  "change_hash": "a6e5ed4a6273804b19133b61bc084d68",
+  "state_link": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3672&GAID=18&DocTypeID=SB&SessionID=114&GA=104",
+  "legiscan_url": "https://legiscan.com/IL/bill/SB3672/2025",
+  "last_action": "Added as Chief Co-Sponsor Sen. Jason Plummer",
+  "last_action_date": "2026-03-26",
+  "session_id": 2176,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:44.541688+00:00",
+  "updated_at": "2026-03-27T22:48:29.357042+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cecd8a91-6025-4b54-b0cf-c45267320d44",
+      "legiscan_people_id": null,
+      "name": "Steve McClure",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "cecd8a91-6025-4b54-b0cf-c45267320d44",
+      "legiscan_people_id": null,
+      "name": "Neil Anderson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Securities & Tokens",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "securities-tokens",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Steve McClure",
+  "sponsor_names": [
+    "Steve McClure",
+    "Neil Anderson"
+  ]
+}

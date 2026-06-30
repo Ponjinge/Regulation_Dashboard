@@ -1,0 +1,81 @@
+{
+  "id": "64e4f733-8b5f-43ff-b756-2dfe7ec7230e",
+  "legiscan_id": 2036439,
+  "state": "US",
+  "bill_number": "HB3838",
+  "title": "Coast Guard Authorization Act of 2025 SAFE Research Act Securing American Funding and Expertise from Adversarial Research Exploitation Act of 2025 Anti-CBDC Surveillance State Act",
+  "description": "To authorize appropriations for fiscal year 2026 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",
+  "summary": "This legislation authorizes federal spending for the Department of Defense's military activities, military construction projects, and the Department of Energy's defense activities for fiscal year 2026, while also establishing military personnel strength levels for that period. The bill includes provisions addressing research security (the SAFE Research Act), aimed at protecting American research funding and expertise from exploitation by adversarial nations, as well as provisions related to central bank digital currencies (the Anti-CBDC Surveillance State Act). These measures affect the Department of Defense, Department of Energy, military personnel, research institutions, and potentially financial institutions involved in digital currency development.",
+  "status": 2,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:54.529+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:57:53.265+00:00",
+  "note": null,
+  "change_hash": "dfba4d488cfe1d50257bcb545e804da7",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3838/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3838/2025",
+  "last_action": "Received in the Senate.",
+  "last_action_date": "2025-09-30",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:58:57.369646+00:00",
+  "updated_at": "2026-03-25T02:03:26.621748+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "64e4f733-8b5f-43ff-b756-2dfe7ec7230e",
+      "legiscan_people_id": null,
+      "name": "Mike Rogers",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "64e4f733-8b5f-43ff-b756-2dfe7ec7230e",
+      "legiscan_people_id": null,
+      "name": "Adam Smith",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Mike Rogers",
+  "sponsor_names": [
+    "Mike Rogers",
+    "Adam Smith"
+  ]
+}

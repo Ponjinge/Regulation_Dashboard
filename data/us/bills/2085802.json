@@ -1,0 +1,71 @@
+{
+  "id": "3dac6ba1-ce32-4d27-801c-efd0648bf170",
+  "legiscan_id": 2085802,
+  "state": "VA",
+  "bill_number": "SB557",
+  "title": "Commonwealth Strategic Cryptocurrency Reserve Fund; established, report.",
+  "description": "Commonwealth Strategic Cryptocurrency Reserve Fund established; report. Establishes the Commonwealth Strategic Cryptocurrency Reserve Fund (the Reserve Fund) in the Department of the Treasury for the purpose of investing in bitcoin or other cryptocurrency. The bill also establishes the Commonwealth Strategic Cryptocurrency Reserve Fund Advisory Committee for the purpose of advising the State Treasurer regarding the administration and management of the Reserve Fund. Finally, the bill specifies that the State Treasurer shall submit to the General Assembly a biennial report on the content, administration, and management of the Reserve Fund.",
+  "summary": "This Virginia bill establishes a Commonwealth Strategic Cryptocurrency Reserve Fund within the Department of the Treasury to invest in bitcoin and other cryptocurrencies. The legislation creates an advisory committee to help the State Treasurer manage the fund and requires the State Treasurer to report to the General Assembly every two years on the fund's contents, administration, and performance.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:11.449+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:54.201+00:00",
+  "note": null,
+  "change_hash": "1dd9dba65a13a692ecb970d77aea92a6",
+  "state_link": "https://lis.virginia.gov/bill-details/20261/SB557",
+  "legiscan_url": "https://legiscan.com/VA/bill/SB557/2026",
+  "last_action": "Passed by indefinitely in General Laws and Technology (13-Y 2-N)",
+  "last_action_date": "2026-02-04",
+  "session_id": 2237,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:53.232882+00:00",
+  "updated_at": "2026-03-25T02:02:57.696699+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3dac6ba1-ce32-4d27-801c-efd0648bf170",
+      "legiscan_people_id": null,
+      "name": "Bryce Reeves",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Bryce Reeves",
+  "sponsor_names": [
+    "Bryce Reeves"
+  ]
+}

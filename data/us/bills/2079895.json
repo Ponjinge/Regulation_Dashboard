@@ -1,0 +1,71 @@
+{
+  "id": "5f1ed8bf-1d13-4481-a4ba-d7b8b12a6c68",
+  "legiscan_id": 2079895,
+  "state": "OK",
+  "bill_number": "HB3518",
+  "title": "Cryptocurrency mining; Cryptocurrency Mining Act of 2026; effective date.",
+  "description": "Cryptocurrency mining; Cryptocurrency Mining Act of 2026; effective date.",
+  "summary": "Based on the limited information provided, this Oklahoma bill addresses cryptocurrency mining regulations and establishes the Cryptocurrency Mining Act of 2026. The bill sets an effective date for these new mining-related provisions, though the specific requirements, prohibitions, or regulations are not detailed in the available text.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:15.902+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:15.461+00:00",
+  "note": null,
+  "change_hash": "2f88bb0f7e318c8c8f499162b7c4e6d1",
+  "state_link": "http://www.oklegislature.gov/BillInfo.aspx?Bill=hb3518&Session=2600",
+  "legiscan_url": "https://legiscan.com/OK/bill/HB3518/2026",
+  "last_action": "Second Reading referred to Rules",
+  "last_action_date": "2026-02-03",
+  "session_id": 2219,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:03:36.47952+00:00",
+  "updated_at": "2026-03-25T02:03:53.462448+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "5f1ed8bf-1d13-4481-a4ba-d7b8b12a6c68",
+      "legiscan_people_id": null,
+      "name": "Ryan Eaves",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ryan Eaves",
+  "sponsor_names": [
+    "Ryan Eaves"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "b31188c2-cbb4-4bcf-9b7a-ad60d3cf3076",
+  "legiscan_id": 1957305,
+  "state": "AK",
+  "bill_number": "SB86",
+  "title": "Money Transmission; Virtual Currency",
+  "description": "An Act relating to the business of money transmission; relating to licenses for money transmission, licensure requirements, and registration through a nationwide multistate licensing system; relating to the use of virtual currency for money transmission; relating to authorized delegates of a licensee; relating to acquisition of control of a license; relating to record retention and reporting requirements; authorizing the Department of Commerce, Community, and Economic Development to cooperate with other states in the regulation of money transmission; relating to permissible investments; relating to violations and enforcement of money transmission laws; relating to exemptions to money transmission licensure requirements; relating to payroll processing services; relating to currency exchange licenses; amending Rules 79 and 82, Alaska Rules of Civil Procedure; and providing for an effective date.",
+  "summary": "This Alaska law updates regulations for money transmission businesses, including licensing requirements, use of virtual currency, authorized delegates, and record-keeping standards. It grants the Department of Commerce, Community, and Economic Development authority to cooperate with other states on money transmission regulation and establishes exemptions from licensure requirements for certain services like payroll processing. The law also addresses currency exchange licenses, permissible investments, and enforcement mechanisms for violations, while amending civil procedure rules related to these regulations.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-14T23:04:14.823+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T22:00:13.862+00:00",
+  "note": null,
+  "change_hash": "b8f299d58705a1b11d06be9f25d725e0",
+  "state_link": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB86",
+  "legiscan_url": "https://legiscan.com/AK/bill/SB86/2025",
+  "last_action": "CONCUR MESSAGE READ",
+  "last_action_date": "2026-05-14",
+  "session_id": 2171,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:59:10.312688+00:00",
+  "updated_at": "2026-05-14T23:04:14.840299+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b31188c2-cbb4-4bcf-9b7a-ad60d3cf3076",
+      "legiscan_people_id": null,
+      "name": "Jesse Kiehl",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Jesse Kiehl",
+  "sponsor_names": [
+    "Jesse Kiehl"
+  ]
+}

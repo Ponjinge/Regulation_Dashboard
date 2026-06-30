@@ -1,0 +1,79 @@
+{
+  "id": "0d030aba-8fc3-4345-a405-b6c63627515f",
+  "legiscan_id": 2103368,
+  "state": "AZ",
+  "bill_number": "SB1649",
+  "title": "Digital assets strategic reserve fund",
+  "description": "Digital assets strategic reserve fund",
+  "summary": "This bill establishes a digital assets strategic reserve fund administered by the state treasurer to hold cryptocurrencies and digital assets seized, confiscated, or surrendered to Arizona, as well as monies appropriated by the legislature. The state treasurer is authorized to invest fund monies, loan digital assets to generate returns without increasing financial risk, and store assets through qualified custodians or exchange-traded products meeting specified security and governance standards. The bill defines eligible digital assets based on a \"cryptocurrency fair value\" metric that evaluates coins meeting at least one percent of a \"digital gold standard benchmark\" set at $100,000 per coin.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-16T14:00:57.74+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:43.479+00:00",
+  "note": null,
+  "change_hash": "cbe1152620bf0f425571b3f4a381dd4b",
+  "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/85288",
+  "legiscan_url": "https://legiscan.com/AZ/bill/SB1649/2026",
+  "last_action": "House Committee of the Whole action: Do Pass",
+  "last_action_date": "2026-04-15",
+  "session_id": 2235,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:25.737207+00:00",
+  "updated_at": "2026-04-16T14:00:57.766238+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0d030aba-8fc3-4345-a405-b6c63627515f",
+      "legiscan_people_id": null,
+      "name": "Mark Finchem",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Mark Finchem",
+  "sponsor_names": [
+    "Mark Finchem"
+  ]
+}

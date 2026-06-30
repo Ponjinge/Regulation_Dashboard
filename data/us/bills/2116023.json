@@ -1,0 +1,87 @@
+{
+  "id": "bd9a7749-3c7c-4f0f-b364-f8a2d3877d78",
+  "legiscan_id": 2116023,
+  "state": "NJ",
+  "bill_number": "S3626",
+  "title": "Requires Department of Treasury to review and approve digital payment platform.",
+  "description": "Requires Department of Treasury to review and approve digital payment platform.",
+  "summary": "This New Jersey bill requires the Department of the Treasury to review and approve a blockchain-based digital payment platform designed to serve legal businesses that lack access to traditional banking services and operate primarily in cash. The platform would allow these businesses to conduct cashless transactions with virtual currency converted to U.S. dollars on a one-to-one basis, with all transactions recorded on an immutable blockchain ledger to facilitate state audits, regulatory compliance, and local tax payments. Access to the platform would require state approval, and businesses would gain the ability to manage expenditures and maintain secure, compliant financial records.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:57.802+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:51.524+00:00",
+  "note": null,
+  "change_hash": "a2427d3a609abf1b8abde692096b29e9",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/S3626",
+  "legiscan_url": "https://legiscan.com/NJ/bill/S3626/2026",
+  "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "last_action_date": "2026-02-19",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:46.6832+00:00",
+  "updated_at": "2026-03-25T02:04:25.882495+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bd9a7749-3c7c-4f0f-b364-f8a2d3877d78",
+      "legiscan_people_id": null,
+      "name": "Andrew Zwicker",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Money Transmission",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "money-transmission",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Andrew Zwicker",
+  "sponsor_names": [
+    "Andrew Zwicker"
+  ]
+}

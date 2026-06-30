@@ -1,0 +1,73 @@
+{
+  "id": "76d2ce65-5891-46c1-8ed4-a758dbe8eb5e",
+  "legiscan_id": 2118944,
+  "state": "MN",
+  "bill_number": "SF3644",
+  "title": "Statement of economic interest requirement to include disclosures relating to stock and virtual currency",
+  "description": "Statement of economic interest requirement to include disclosures relating to stock and virtual currency",
+  "summary": "This bill expands Minnesota's statement of economic interest requirements to include mandatory disclosures of stock holdings and virtual currency assets. The expanded disclosure requirement applies to public officials and employees who must file statements of economic interest. The bill aims to increase financial transparency by requiring these individuals to report their investments in stocks and virtual currencies alongside existing economic interest disclosures.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:46.53+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:51:56.718+00:00",
+  "note": null,
+  "change_hash": "99ad86b8206fc421071f8166f9b5ec74",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3644/",
+  "legiscan_url": "https://legiscan.com/MN/bill/SF3644/2025",
+  "last_action": "Second reading",
+  "last_action_date": "2026-03-02",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:41.830035+00:00",
+  "updated_at": "2026-03-25T02:03:06.753673+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "76d2ce65-5891-46c1-8ed4-a758dbe8eb5e",
+      "legiscan_people_id": null,
+      "name": "Rich Draheim",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "76d2ce65-5891-46c1-8ed4-a758dbe8eb5e",
+      "legiscan_people_id": null,
+      "name": "Bonnie Westlin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Rich Draheim",
+  "sponsor_names": [
+    "Rich Draheim",
+    "Bonnie Westlin"
+  ]
+}

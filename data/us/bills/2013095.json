@@ -1,0 +1,137 @@
+{
+  "id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+  "legiscan_id": 2013095,
+  "state": "ME",
+  "bill_number": "LD1286",
+  "title": "Resolve, to Establish the Commission to Study the Impact of Blockchain Technology and Cryptocurrency on Maine's Economy and the Risks of Fraud and Theft to Maine Consumers",
+  "description": "Resolve, to Establish the Commission to Study the Impact of Blockchain Technology and Cryptocurrency on Maine's Economy and the Risks of Fraud and Theft to Maine Consumers",
+  "summary": "This resolve establishes a commission tasked with studying how blockchain technology and cryptocurrency affect Maine's economy and examining the risks these technologies pose to Maine consumers regarding fraud and theft. The commission will evaluate the potential impacts and risks associated with these emerging technologies in the state.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:58:50.049+00:00",
+  "note": null,
+  "change_hash": "30813482a290ddc95713993e28582bca",
+  "state_link": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1286&snum=132",
+  "legiscan_url": "https://legiscan.com/ME/bill/LD1286/2025",
+  "last_action": "Died in Possession of the Senate when the Legislature adjourned Sine Die and was PLACED IN THE LEGISLATIVE FILES. (DEAD)",
+  "last_action_date": "2026-04-29",
+  "session_id": 2181,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:08.928691+00:00",
+  "updated_at": "2026-05-06T19:23:19.65922+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "Richard Bradstreet",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "Marshall Archer",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "Alicia Collins",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "Paul Flynn",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "Robert Foley",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "6b0ceebe-d0e8-4bb0-9f43-ba9368637bdf",
+      "legiscan_people_id": null,
+      "name": "David Haggan",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "consumer-protection",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Richard Bradstreet",
+  "sponsor_names": [
+    "Richard Bradstreet",
+    "Marshall Archer",
+    "Alicia Collins",
+    "Paul Flynn",
+    "Robert Foley",
+    "David Haggan"
+  ]
+}

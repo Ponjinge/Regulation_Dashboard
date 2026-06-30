@@ -1,0 +1,176 @@
+{
+  "table_summary": {
+    "id": 76,
+    "name": "Brazil",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Law 14,478/2022 effective June 20, 2023; Resolutions 519/520/521 published November 10, 2025; framework effective February 2, 2026; fiat-backed stablecoins (referenced in fiat currency) permitted and treated as foreign exchange operations; 1:1 reserve backing with fiat currency and government securities required; transactions with unlicensed foreign entities capped at $100,000; reporting begins May 4, 2026.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-collateralized stablecoins are not explicitly permitted under the regulatory framework. Resolution 521 defines only \"fiat-referenced virtual assets\" as the regulated category.",
+    "commodity_backed": 1,
+    "commodity_alert": "Commodity-backed stablecoins are not explicitly addressed or permitted under the current regulatory framework.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins officially banned. BCB Director Gilneu Vivan stated November 2025: \"algorithm-based stablecoins have been banned, and the buying and selling of these assets is currently prohibited.\" No algorithmic stablecoins permitted under any circumstance.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Allowed",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 76,
+  "url": "https://tracker.stride.sc/country.html?id=76",
+  "detail": {
+    "id": 76,
+    "name": "Brazil",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Law 14,478/2022 effective June 20, 2023; Resolutions 519/520/521 published November 10, 2025; framework effective February 2, 2026; fiat-backed stablecoins (referenced in fiat currency) permitted and treated as foreign exchange operations; 1:1 reserve backing with fiat currency and government securities required; transactions with unlicensed foreign entities capped at $100,000; reporting begins May 4, 2026.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-collateralized stablecoins are not explicitly permitted under the regulatory framework. Resolution 521 defines only \"fiat-referenced virtual assets\" as the regulated category.",
+    "commodity_backed": 1,
+    "commodity_alert": "Commodity-backed stablecoins are not explicitly addressed or permitted under the current regulatory framework.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins officially banned. BCB Director Gilneu Vivan stated November 2025: \"algorithm-based stablecoins have been banned, and the buying and selling of these assets is currently prohibited.\" No algorithmic stablecoins permitted under any circumstance.",
+    "description": "Law 14,478/2022 effective June 20, 2023; Public Consultations 109/110 issued November 8, 2024 (comment period ended February 7, 2025); Resolutions 519/520/521 published November 10, 2025; framework becomes live February 2, 2026 with reporting mandatory May 4, 2026; fiat-backed stablecoins classified as foreign exchange operations; 1:1 fiat reserve backing required; stablecoins treated same as FX under banking-grade oversight; SPSAVs (virtual asset service providers) must be BCB-authorized; transfers to unlicensed foreign entities limited to $100,000; self-custody wallet transfers to licensed providers subject to AML monitoring; stablecoin transactions must now appear in Brazil's official balance-of-payments data.",
+    "regulator_name": "Banco Central do Brasil (BACEN)",
+    "regulator_description": "Brazil's central bank designated by Law 14,478/2022 (effective June 2023) and Decree 11,563/2023 as primary regulator for virtual asset service providers; BCB oversees authorization, licensing, and supervision of SPSAVs; manages AML/CFT compliance, reserve requirements, asset segregation, and foreign exchange market integration of stablecoins; operates phased compliance approach with six-month transition periods for existing operators; focus on financial stability, consumer protection, and closing capital flow loopholes; under leadership of President Gabriel Galipolo and Director Gilneu Vivan.\nSingle regulatory umbrella with comprehensive authority over digital assets and payment systems.",
+    "sponsor_issuer_id": null,
+    "currency": "BRL",
+    "l_classification_name": "Fiat-referenced virtual assets",
+    "l_issuer_entity_type": "Brazil does not create a separate “stablecoin issuer” licence; entities that issue or intermediate stablecoins and fall within the scope of virtual‑asset services must be authorised as virtual‑asset service provider companies (VASP‑Cs) or as existing financial institutions (banks, broker‑dealers, FX brokers) operating under BCB rules. VASP‑Cs must be incorporated in Brazil, have management in Brazil, satisfy capital and governance requirements under Joint Resolution 14/2025 and Resolutions 519/520, and operate as intermediaries, custodians or brokers of virtual assets, including fiat‑referenced stablecoins.",
+    "l_capital_requirements": "- Issuers must meet BCB minimum capital (From ~R$10.8m to ~R$37.2m) and equity thresholds\n- Fully paid-up capital is verified during licensing",
+    "l_backing_reserve": "- Stablecoins must be backed by reserve assets sufficient to maintain the peg to the reference fiat currency\n- Held 1:1 or better in high-quality liquid assets\n- Client money must sit in segregated accounts at authorized depositaries\n- Regular audits/attestations required",
+    "l_report_whitepaper": "Detailed disclosures include reserve composition, valuation and risk management, submitted for BCB approval alongside operational policies. ",
+    "l_redemption_speed": "Regulations emphasize 1:1 redemption rights at par on demand, backed by liquid reserves to mitigate runs, but no explicit timelines. ",
+    "l_foreign_issuers": "Only BCB-authorized local institutions can offer services to Brazilian residents. Transactions with unlicensed foreign issuers capped at $100k per transaction. ",
+    "l_requirements": "- Backed by reserve assets sufficient to keep the peg to the reference fiat currency\n- Client money must be held in segregated accounts\n- Must follow foreign-exchange and capital-flow rules\n- Meet minimum capital/equity requirements",
+    "s_issuer_entity_type": "Licensed Banks & VASPs",
+    "s_minimum_capital": "Around R$10.8m to R$37.2m or about $2m to $7m",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Regular",
+    "s_whitepaper_reportreport_plan": "Report",
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": "Capped at $100,000 (Unlicensed)",
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 2,
+    "stablecoins_currency_count": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Allowed",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 161,
+      "country_id": 76,
+      "title": "BCB Resolution No. 561/2026",
+      "enacted_date": "2026-04-30",
+      "description": "Amends eFX rules to require settlement between eFX providers and foreign counterparties via FX operations or non‑resident BRL accounts and expressly forbids the use of virtual assets (ativos virtuais) in eFX settlement; effective 2026-10-01.",
+      "citation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=561"
+    },
+    {
+      "id": 128,
+      "country_id": 76,
+      "title": "BCB Resolution No. 521/2025",
+      "enacted_date": "2025-11-10",
+      "description": "Amends BCB Resolutions No. 277, 278 e 279/2022 (which implement Lei 14.286/2021 – FX law) to integrate virtual‑asset and stablecoin operations into the foreign‑exchange regime. It: (i) qualifies payments and international transfers using virtual assets, including purchase, sale or exchange of stablecoins (ativos virtuais referenciados em moeda fiduciária), as FX‑related operations; (ii) sets specific limits, including a US$100,000 cap per operation when the counterparty is not authorized to operate in the FX market; and (iii) creates granular data‑reporting duties on virtual‑asset FX flows and transfers to/from self‑custody wallets. This is effectively what classifies stablecoin movements as foreign‑exchange operations for Brazilian regulatory purposes.",
+      "citation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=521"
+    },
+    {
+      "id": 162,
+      "country_id": 76,
+      "title": "BCB Resolution No. 520/2025",
+      "enacted_date": "2025-11-10",
+      "description": "Details governance, prudential rules, asset segregation, proof‑of‑reserves and travel‑rule obligations for VASPs, and adopts restrictive rules for fiat‑referenced virtual assets, requiring full backing in fiat currency or public debt and prohibiting algorithmic stablecoins.",
+      "citation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=520"
+    },
+    {
+      "id": 163,
+      "country_id": 76,
+      "title": "BCB Resolution No. 519/2025",
+      "enacted_date": "2025-11-10",
+      "description": "Creates the VASP licensing regime (intermediary, custodian, broker), defines phased authorisation, and imposes integrity, capital and fitness requirements on VASP controllers.",
+      "citation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=519"
+    },
+    {
+      "id": 127,
+      "country_id": 76,
+      "title": "Decree No. 11.563/2023 (Regulation of the Virtual Assets Law)",
+      "enacted_date": "2023-06-13",
+      "description": "Presidential decree that regulates Lei 14.478/2022 for institutional competence. It formally designates the Banco Central do Brasil (BCB) as the authority to regulate, authorize, and supervise virtual asset service providers (PSAVs), except where tokens qualify as securities (CVM competence). This is what legally anchors BCB’s later stablecoin/PSAV resolutions. Enters into force 2023‑06‑20.",
+      "citation": "https://www.lexml.gov.br/urn/urn:lex:br:federal:decreto:2023-06-13;11563"
+    },
+    {
+      "id": 82,
+      "country_id": 76,
+      "title": "Law No. 14.478/2022 (Law of Virtual Assets and VASPs)",
+      "enacted_date": "2022-12-21",
+      "description": "The Virtual Assets Act is a guideline for providing services with virtual assets. Under Law 14,478, there are 3 key resolutions (Collectively, it’s recognised as the “new rules”): \n* BCB Resolution 519: Addresses the authorisation process for SPSVAs (Also known as VASPs). \n* BCB Resolution 520: Addresses the key regulation that governs the operations of SPSVAs and other authorised institutions in handling Brazil's virtual-asset market. \n* BCB Resolution 521: Addresses the integration of virtual asset activities into Brazil’s foreign exchange regime; Resolution 521 amends resolutions 277, 278 and 279 of 31 December 2022\n",
+      "citation": "https://www.demarest.com.br/wp-content/uploads/2025/11/Demarest_BC_regulamenta_a_prestacao_de_servicos_de_ativos_virtuais_EN.pdf"
+    }
+  ],
+  "events": [
+    {
+      "id": 95,
+      "timeline_id": 14,
+      "date": "21/12/2022",
+      "type": 3,
+      "title": "Law No 14,478 - ‘Virtual Asset Act’ enactment",
+      "details": "Progressed to live",
+      "citation": "https://www.demarest.com.br/en/law-no-14478-2022-that-establishes-the-guidelines-of-the-cryptoasset-sector-in-brazil-is-published-in-the-official-gazette/"
+    },
+    {
+      "id": 97,
+      "timeline_id": 14,
+      "date": "20/10/2023",
+      "type": 3,
+      "title": "Law No 14,478 takes effect",
+      "details": null,
+      "citation": "https://www.demarest.com.br/en/law-no-14478-2022-that-establishes-the-guidelines-of-the-cryptoasset-sector-in-brazil-is-published-in-the-official-gazette/"
+    },
+    {
+      "id": 99,
+      "timeline_id": 14,
+      "date": "2/2/2026",
+      "type": 3,
+      "title": "Brazilian Central Bank (BCB) issued Resolutions BCB No. 519, 520 and 521 take effect",
+      "details": null,
+      "citation": "https://www.chainalysis.com/blog/brazil-crypto-asset-regulatory-framework-2025/#:~:text=In%20early%20November%202025%2C%20Banco,framework%2C%20with%20key%20elements%20including"
+    },
+    {
+      "id": 96,
+      "timeline_id": 14,
+      "date": "13/6/2023",
+      "type": 3,
+      "title": "Presidential Decree No 11,563 appointing the Central Bank of Brazil as the primary authority to regulate provisions of virtual assets services.",
+      "details": null,
+      "citation": "https://www.trenchrossi.com/en/legal-alerts/brazil-presidential-decree-establishes-the-brazilian-central-bank-as-the-regulatory-authority-of-virtual-assets/"
+    },
+    {
+      "id": 98,
+      "timeline_id": 14,
+      "date": "10/11/2025",
+      "type": 3,
+      "title": "Central Bank publishes Resolutions BCB No. 519, 520 and 521",
+      "details": "New rules under Law No 14,478",
+      "citation": "https://www.chainalysis.com/blog/brazil-crypto-asset-regulatory-framework-2025/#:~:text=In%20early%20November%202025%2C%20Banco,framework%2C%20with%20key%20elements%20including"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 48,
+      "name": "Transfero",
+      "official_name": "Transfero Swiss AG",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

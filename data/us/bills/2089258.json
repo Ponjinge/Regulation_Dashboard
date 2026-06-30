@@ -1,0 +1,71 @@
+{
+  "id": "cf7c29e4-97ef-4877-b745-8e7d17744796",
+  "legiscan_id": 2089258,
+  "state": "AL",
+  "bill_number": "HB303",
+  "title": "Cryptocurrency; measures to prevent fraud by cryptocurrency kiosk operators imposed, penalties established, Alabama Securities Commission authorized to enforce",
+  "description": "Cryptocurrency; measures to prevent fraud by cryptocurrency kiosk operators imposed, penalties established, Alabama Securities Commission authorized to enforce",
+  "summary": "This bill establishes fraud prevention measures for cryptocurrency kiosk operators in Alabama and authorizes the Alabama Securities Commission to enforce these regulations. The legislation imposes specific requirements on kiosk operators and establishes penalties for those who violate the fraud prevention rules. The bill aims to protect consumers using cryptocurrency kiosks from fraudulent practices by requiring compliance with state securities oversight.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-09T15:18:38.493+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:48:58.174+00:00",
+  "note": null,
+  "change_hash": "23330379b1b0dad6f74973c5f6681013",
+  "state_link": "https://alison.legislature.state.al.us/bill-search",
+  "legiscan_url": "https://legiscan.com/AL/bill/HB303/2026",
+  "last_action": "Enacted",
+  "last_action_date": "2026-04-08",
+  "session_id": 2218,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:29.04435+00:00",
+  "updated_at": "2026-04-09T15:18:38.539815+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cf7c29e4-97ef-4877-b745-8e7d17744796",
+      "legiscan_people_id": null,
+      "name": "Russell Bedsole",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Russell Bedsole",
+  "sponsor_names": [
+    "Russell Bedsole"
+  ]
+}

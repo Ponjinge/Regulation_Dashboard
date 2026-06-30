@@ -1,0 +1,71 @@
+{
+  "id": "b3375c85-0acf-4338-9449-c5b6f406fda2",
+  "legiscan_id": 2125969,
+  "state": "LA",
+  "bill_number": "HB619",
+  "title": "Authorizes the state treasurer to invest monies deposited into the Budget Stabilization Fund in certain metals and certain digital assets",
+  "description": "Authorizes the state treasurer to invest monies deposited into the Budget Stabilization Fund in certain metals and certain digital assets",
+  "summary": "This Louisiana bill authorizes the state treasurer to expand the types of investments allowed for the Budget Stabilization Fund to include certain metals and digital assets, beyond traditional investment options. The change affects how Louisiana manages its budget reserve funds by permitting investments in these alternative asset classes. The bill grants the state treasurer discretion to make these investments as part of the state's financial management strategy.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-11T16:28:10.335+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:42.98+00:00",
+  "note": null,
+  "change_hash": "e21da67d8c3853ae5fbdc593fc5bfddd",
+  "state_link": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26rs&b=HB619&sbi=y",
+  "legiscan_url": "https://legiscan.com/LA/bill/HB619/2026",
+  "last_action": "Read by title, under the rules, referred to the Committee on Appropriations.",
+  "last_action_date": "2026-03-09",
+  "session_id": 2248,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:41.723764+00:00",
+  "updated_at": "2026-05-11T16:28:10.351322+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b3375c85-0acf-4338-9449-c5b6f406fda2",
+      "legiscan_people_id": null,
+      "name": "Mark Wright",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Mark Wright",
+  "sponsor_names": [
+    "Mark Wright"
+  ]
+}

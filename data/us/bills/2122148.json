@@ -1,0 +1,71 @@
+{
+  "id": "c12156ce-d007-4c85-9550-8e8406f85faa",
+  "legiscan_id": 2122148,
+  "state": "WV",
+  "bill_number": "SB1069",
+  "title": "Aligning Uniform Unclaimed Property Act with modern practices",
+  "description": "The purpose of this bill is to provide a low-lift statutory modernization aligning the West Virginia Uniform Unclaimed Property Act with emerging custodial practices for digital financial assets while preserving administrative flexibility.",
+  "summary": "This bill updates West Virginia's Uniform Unclaimed Property Act to address modern digital financial assets and how they are held by custodians. The legislation modernizes statutory requirements while maintaining flexibility for state administrators in managing unclaimed property. The bill affects financial institutions, digital asset custodians, and the state agency responsible for administering unclaimed property laws.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:54.423+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:52:36.676+00:00",
+  "note": null,
+  "change_hash": "175e21bfbf7927a7b0855b6973386eea",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1069&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB1069/2026",
+  "last_action": "To Government Organization",
+  "last_action_date": "2026-02-23",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:47.309154+00:00",
+  "updated_at": "2026-03-25T02:02:58.020367+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c12156ce-d007-4c85-9550-8e8406f85faa",
+      "legiscan_people_id": null,
+      "name": "Mike Oliverio",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Mike Oliverio",
+  "sponsor_names": [
+    "Mike Oliverio"
+  ]
+}

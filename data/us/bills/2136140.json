@@ -1,0 +1,111 @@
+{
+  "id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+  "legiscan_id": 2136140,
+  "state": "OH",
+  "bill_number": "SB381",
+  "title": "Require PUCO approval to connect data centers to electrical grid",
+  "description": "To enact sections 4908.01, 4908.02, 4908.021, 4908.022, 4908.023, 4908.03, 4908.031, 4908.032, 4908.033, 4908.034, 4908.04, 4908.041, 4908.042, 4908.05, 4908.051, 4908.052, 4908.053, and 4908.06 of the Revised Code to require the Public Utility Commission's approval of agreements to interconnect data centers to the electrical grid.",
+  "summary": "This Ohio bill would require data centers seeking to connect to the state's electrical grid to obtain approval from the Public Utility Commission (PUCO) before proceeding. The legislation establishes a regulatory framework through multiple new code sections that grant PUCO authority to review and approve interconnection agreements between data centers and electric utilities. This requirement would affect data center operators and companies planning to build or expand facilities in Ohio that depend on grid electricity.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-27T22:33:56.552+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:32.42+00:00",
+  "note": null,
+  "change_hash": "ce882a6af7b15a9895a07e8ba5d42d55",
+  "state_link": "https://www.legislature.ohio.gov/legislation/136/sb381",
+  "legiscan_url": "https://legiscan.com/OH/bill/SB381/2025",
+  "last_action": "Referred to committee: Public Utilities",
+  "last_action_date": "2026-03-25",
+  "session_id": 2190,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:05:11.673651+00:00",
+  "updated_at": "2026-03-27T22:33:56.593554+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+      "legiscan_people_id": null,
+      "name": "Casey Weinstein",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+      "legiscan_people_id": null,
+      "name": "Willis Blackshear",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+      "legiscan_people_id": null,
+      "name": "Hearcel Craig",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+      "legiscan_people_id": null,
+      "name": "William DeMora",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3b03d51e-2ec0-43fa-9675-1ad6abd27de0",
+      "legiscan_people_id": null,
+      "name": "Kent Smith",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Casey Weinstein",
+  "sponsor_names": [
+    "Casey Weinstein",
+    "Willis Blackshear",
+    "Hearcel Craig",
+    "William DeMora",
+    "Kent Smith"
+  ]
+}

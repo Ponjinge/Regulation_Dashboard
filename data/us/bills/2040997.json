@@ -1,0 +1,177 @@
+{
+  "id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+  "legiscan_id": 2040997,
+  "state": "US",
+  "bill_number": "SB2544",
+  "title": "GUARD Act Guarding Unprotected Aging Retirees from Deception Act",
+  "description": "A bill to permit State, local, and Tribal law enforcement agencies and grantees that receive eligible Federal grant funds to use such funds for investigating elder financial fraud, pig butchering, and general financial fraud, and to clarify that Federal law enforcement agencies may assist State, local, and Tribal law enforcement agencies in the use of tracing tools for blockchain and related technology, and for other purposes.",
+  "summary": "This bill allows state, local, and tribal law enforcement agencies to use federal grant funds to investigate elder financial fraud, including \"pig butchering\" scams and other financial fraud schemes targeting seniors. It also clarifies that federal law enforcement agencies can assist these local authorities in using blockchain tracing tools and related technology to pursue these investigations. The legislation aims to strengthen law enforcement's ability to combat financial crimes affecting elderly Americans.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:07.023+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:36.988+00:00",
+  "note": null,
+  "change_hash": "ca10f154572c34551f64ac8b7a8c5ecf",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/2544/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB2544/2025",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 317.",
+  "last_action_date": "2026-02-09",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:40.12387+00:00",
+  "updated_at": "2026-03-25T02:04:56.361495+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Katie Boyd Britt",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Kirsten Gillibrand",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Richard Scott",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "James Lankford",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Raphael Warnock",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Christopher Coons",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Amy Klobuchar",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Ashley Moody",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Chuck Grassley",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "62f9af1b-14fe-4cac-bb90-1f973a395e79",
+      "legiscan_people_id": null,
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "consumer-protection",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Katie Boyd Britt",
+  "sponsor_names": [
+    "Katie Boyd Britt",
+    "Kirsten Gillibrand",
+    "Richard Scott",
+    "James Lankford",
+    "Raphael Warnock",
+    "Christopher Coons",
+    "Amy Klobuchar",
+    "Ashley Moody",
+    "Chuck Grassley",
+    "Ted Cruz"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+  "legiscan_id": 2085402,
+  "state": "SD",
+  "bill_number": "SB98",
+  "title": "Prevent virtual currency kiosk fraud.",
+  "description": "Prevent virtual currency kiosk fraud.",
+  "summary": "This South Dakota bill addresses fraud prevention at virtual currency kiosks, which are machines that allow people to buy and sell cryptocurrencies and similar digital assets. The bill establishes requirements or restrictions to protect consumers from fraudulent activities related to these kiosks, though the specific regulatory measures would be detailed in the full legislative text.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:20.622+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:49:51.919+00:00",
+  "note": null,
+  "change_hash": "75f4bb513b2c5e40f27f7234559b0d8a",
+  "state_link": "https://sdlegislature.gov/#/Session/Bill/26656",
+  "legiscan_url": "https://legiscan.com/SD/bill/SB98/2026",
+  "last_action": "Signed by the Governor on March 12, 2026 S.J. 529",
+  "last_action_date": "2026-03-12",
+  "session_id": 2231,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:33.40998+00:00",
+  "updated_at": "2026-03-25T02:03:09.751854+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Steve Kolbeck",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Mike Weisgram",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Steve Duffy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Eric Emery",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Timothy Goodwin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Erin Healy",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Mellissa Heermann",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Elizabeth Larson",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Jim Mehlhaff",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Scott Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Erik Muckey",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Carl Perry",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Tom Pischke",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Matt Roby",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Michael Rohl",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Nicole Uhre-Balk",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Glen Vilhauer",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Tim Walburg",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bde1232d-085a-43c4-bcca-7d0cdc140247",
+      "legiscan_people_id": null,
+      "name": "Kadyn Wittman",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Steve Kolbeck",
+  "sponsor_names": [
+    "Steve Kolbeck",
+    "Mike Weisgram",
+    "Steve Duffy",
+    "Eric Emery",
+    "Timothy Goodwin",
+    "Erin Healy",
+    "Mellissa Heermann",
+    "Elizabeth Larson",
+    "Jim Mehlhaff",
+    "Scott Moore",
+    "Erik Muckey",
+    "Carl Perry",
+    "Tom Pischke",
+    "Matt Roby",
+    "Michael Rohl",
+    "Nicole Uhre-Balk",
+    "Glen Vilhauer",
+    "Tim Walburg",
+    "Kadyn Wittman"
+  ]
+}

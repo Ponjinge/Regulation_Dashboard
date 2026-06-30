@@ -1,0 +1,99 @@
+{
+  "id": "3477699d-16c0-47d5-be0d-5b8e3016edad",
+  "legiscan_id": 2068812,
+  "state": "FL",
+  "bill_number": "S1440",
+  "title": "Public Records/Office of Financial Regulation",
+  "description": "Providing an exemption from public records requirements for information received by the Office of Financial Regulation pursuant to certain cybersecurity event provisions relating to information systems and customer information of loan originators, mortgage brokers, and mortgage lenders and for information received by the office as a result of investigations and examinations of such cybersecurity events; providing a public records exemption for certain information in reports of financial exploitation; providing an exemption from public records requirements for information received by the office pursuant to certain cybersecurity events, documents relating to information systems, and customer information of money services businesses and for information received by the office as a result of investigations and examinations of such cybersecurity events; providing for future legislative review and repeal of the exemption; providing a statement of public necessity, etc.",
+  "summary": "This Florida bill exempts certain cybersecurity-related information from public records disclosure requirements, specifically protecting data that the Office of Financial Regulation receives regarding cybersecurity events, information systems, and customer information from loan originators, mortgage brokers, mortgage lenders, and money services businesses. The exemption also applies to information gathered during investigations and examinations of these cybersecurity incidents, as well as certain details in financial exploitation reports. The exemption is set to automatically expire unless the legislature votes to renew it.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:49:33.864+00:00",
+  "note": null,
+  "change_hash": "fbe8c770cbfe833d00d802258a48f182",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/1440",
+  "legiscan_url": "https://legiscan.com/FL/bill/S1440/2026",
+  "last_action": "Died in Messages",
+  "last_action_date": "2026-03-13",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:00:29.812586+00:00",
+  "updated_at": "2026-03-25T02:03:34.758635+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3477699d-16c0-47d5-be0d-5b8e3016edad",
+      "legiscan_people_id": null,
+      "name": "Rules",
+      "party": "",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "3477699d-16c0-47d5-be0d-5b8e3016edad",
+      "legiscan_people_id": null,
+      "name": "Banking and Insurance",
+      "party": "",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3477699d-16c0-47d5-be0d-5b8e3016edad",
+      "legiscan_people_id": null,
+      "name": "Jonathan Martin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Fraud & Enforcement",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "fraud-enforcement",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Rules",
+  "sponsor_names": [
+    "Rules",
+    "Banking and Insurance",
+    "Jonathan Martin"
+  ]
+}

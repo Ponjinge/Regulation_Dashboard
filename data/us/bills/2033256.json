@@ -1,0 +1,63 @@
+{
+  "id": "dedbe50a-0c5c-4941-8aa8-45e2dda23f5a",
+  "legiscan_id": 2033256,
+  "state": "US",
+  "bill_number": "SR243",
+  "title": "A resolution condemning the financial entanglements of World Liberty Financial, Inc. with President Donald J. Trump, the Trump family, and the Trump Administration.",
+  "description": "A resolution condemning the financial entanglements of World Liberty Financial, Inc. with President Donald J. Trump, the Trump family, and the Trump Administration.",
+  "summary": "This resolution expresses disapproval of the financial connections between World Liberty Financial, Inc. and President Donald J. Trump, his family members, and the Trump Administration. As a resolution, it does not create new legal requirements or prohibitions, but rather serves as a formal statement of congressional condemnation regarding these financial entanglements.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:12.594+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:59:34.387+00:00",
+  "note": null,
+  "change_hash": "44205685690855ab2e54a26413c3230d",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-resolution/243/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SR243/2025",
+  "last_action": "Referred to the Committee on Homeland Security and Governmental Affairs. (text: CR S3064-3065)",
+  "last_action_date": "2025-05-21",
+  "session_id": 2199,
+  "bill_type": "R",
+  "body": "S",
+  "created_at": "2026-03-24T20:54:04.637934+00:00",
+  "updated_at": "2026-03-25T02:03:18.539957+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "dedbe50a-0c5c-4941-8aa8-45e2dda23f5a",
+      "legiscan_people_id": null,
+      "name": "Richard Blumenthal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Richard Blumenthal",
+  "sponsor_names": [
+    "Richard Blumenthal"
+  ]
+}

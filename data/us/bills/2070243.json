@@ -1,0 +1,79 @@
+{
+  "id": "6faeab39-7929-482a-8e66-f6f1773d3c75",
+  "legiscan_id": 2070243,
+  "state": "MD",
+  "bill_number": "SB168",
+  "title": "Study to Evaluate Blockchain-Based Real Property Title Recordation and Verification",
+  "description": "Establishing the Blockchain-Based Real Property Title Pilot Program in the State Department of Assessments and Taxation to explore the use of blockchain technology for securely recording and verifying real property ownership and to assess its potential for use by law enforcement and courts in resolving real property disputes involving squatting.",
+  "summary": "This Maryland bill establishes a pilot program within the State Department of Assessments and Taxation to study how blockchain technology could be used to record and verify real property ownership more securely. The program will evaluate whether this technology could help law enforcement and courts resolve real property disputes, particularly those involving squatting. The bill affects the state tax assessment agency and potentially law enforcement and judicial systems dealing with property disputes.",
+  "status": 3,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-22T15:28:01.657+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:47:42.871+00:00",
+  "note": null,
+  "change_hash": "0e19e64ccc3bbdf895d60c601a7c9658",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0168?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/SB168/2026",
+  "last_action": "Passed Enrolled",
+  "last_action_date": "2026-04-10",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:17.225888+00:00",
+  "updated_at": "2026-04-22T15:28:01.700185+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "6faeab39-7929-482a-8e66-f6f1773d3c75",
+      "legiscan_people_id": null,
+      "name": "Ronald Watson",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Ronald Watson",
+  "sponsor_names": [
+    "Ronald Watson"
+  ]
+}

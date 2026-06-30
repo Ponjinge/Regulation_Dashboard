@@ -1,0 +1,91 @@
+{
+  "id": "45c91e57-4623-4110-9c53-7fdb491df8c9",
+  "legiscan_id": 2126042,
+  "state": "US",
+  "bill_number": "HB7737",
+  "title": "SEEDS Act of 2026 Savings and Early Exposure to Diversified Securities Act of 2026",
+  "description": "To amend the Internal Revenue Code of 1986 to treat digital asset indexes as eligible investments for purposes of Trump accounts.",
+  "summary": "This bill amends tax law to allow digital asset indexes to be treated as eligible investments for Trump accounts, a type of investment account. The change would affect individuals who use these accounts and want to invest in digital assets through indexes rather than individual securities. This provision expands the types of investments available within Trump accounts to include cryptocurrency and blockchain-based asset indexes.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:50.522+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:10.534+00:00",
+  "note": null,
+  "change_hash": "0ee747bb75edf0c8f94a208009d0eebe",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/7737/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB7737/2025",
+  "last_action": "Referred to the House Committee on Ways and Means.",
+  "last_action_date": "2026-02-26",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:35.399665+00:00",
+  "updated_at": "2026-03-25T02:04:49.575973+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "45c91e57-4623-4110-9c53-7fdb491df8c9",
+      "legiscan_people_id": null,
+      "name": "Young Kim",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "45c91e57-4623-4110-9c53-7fdb491df8c9",
+      "legiscan_people_id": null,
+      "name": "William Timmons",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "45c91e57-4623-4110-9c53-7fdb491df8c9",
+      "legiscan_people_id": null,
+      "name": "Maria Salazar",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "Young Kim",
+  "sponsor_names": [
+    "Young Kim",
+    "William Timmons",
+    "Maria Salazar"
+  ]
+}

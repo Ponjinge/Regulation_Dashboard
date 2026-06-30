@@ -1,0 +1,131 @@
+{
+  "id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+  "legiscan_id": 2033031,
+  "state": "MI",
+  "bill_number": "HB4513",
+  "title": "Individual income tax: deductions; deduction for income attributable to bitcoin mining under the bitcoin program; provide for. Amends secs. 30, 623 & 815 of 1967 PA 281 (MCL 206.30 et seq.). TIE BAR WITH: HB 4512'25",
+  "description": "Individual income tax: deductions; deduction for income attributable to bitcoin mining under the bitcoin program; provide for. Amends secs. 30, 623 & 815 of 1967 PA 281 (MCL 206.30 et seq.). TIE BAR WITH: HB 4512'25",
+  "summary": "This bill allows individuals to deduct income earned from bitcoin mining activities under a state bitcoin program when calculating their Michigan individual income tax. The legislation amends Michigan's tax code to create this specific deduction for taxpayers engaged in bitcoin mining operations. The bill is tied to another piece of legislation (HB 4512), meaning both bills must pass together to take effect.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-21T16:35:58.393+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:23.816+00:00",
+  "note": null,
+  "change_hash": "9cac4b5149b8cb922fff438a02d3ce98",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4513",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB4513/2025",
+  "last_action": "Re-referred To Committee On Communications And Technology",
+  "last_action_date": "2026-03-19",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:23.015356+00:00",
+  "updated_at": "2026-04-21T16:35:58.43067+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Alabas Farhat",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Tom Kunse",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Tyrone Carter",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "Jason Woolford",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4c8bf195-dac1-42a6-831d-c184bbde3e50",
+      "legiscan_people_id": null,
+      "name": "William Bruck",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Mining & Energy"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "mining-energy"
+  ],
+  "primary_sponsor": "Mike McFall",
+  "sponsor_names": [
+    "Mike McFall",
+    "Bryan Posthumus",
+    "Alabas Farhat",
+    "Tom Kunse",
+    "Tyrone Carter",
+    "Jason Woolford",
+    "William Bruck"
+  ]
+}

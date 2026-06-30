@@ -1,0 +1,129 @@
+{
+  "id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+  "legiscan_id": 2091590,
+  "state": "RI",
+  "bill_number": "S2196",
+  "title": "Prohibits the compelled production of a private key as it relates to a digital asset, digital identity or other interest or right.",
+  "description": "STATE AFFAIRS AND GOVERNMENT -- DIGITAL ASSET KEYS -- PROHIBITION OF PRODUCTION OF PRIVATE KEYS - Prohibits the compelled production of a private key as it relates to a digital asset, digital identity or other interest or right.",
+  "summary": "This Rhode Island bill prohibits the forced disclosure of private keys that control digital assets, digital identities, or other related interests or rights. The prohibition would apply to government agencies and other entities that might otherwise seek to compel individuals or organizations to produce these cryptographic keys. The bill protects the security and privacy of individuals' digital holdings and identities by preventing mandatory key surrender.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-08T17:06:06.153+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:48.638+00:00",
+  "note": null,
+  "change_hash": "4dcc87865f7c25a14e12380f2f609f99",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/S2196/2026",
+  "last_action": "Committee recommended measure be held for further study",
+  "last_action_date": "2026-04-07",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:01:44.27869+00:00",
+  "updated_at": "2026-04-08T17:06:06.182726+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "Louis Dipalma",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "Victoria Gu",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "John Burke",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "Lori Urso",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "Thomas Paolino",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "414adb69-6254-437d-bcf6-c6312c6eb0a3",
+      "legiscan_people_id": null,
+      "name": "Samuel Zurier",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Digital Asset Custody",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "digital-asset-custody",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Louis Dipalma",
+  "sponsor_names": [
+    "Louis Dipalma",
+    "Victoria Gu",
+    "John Burke",
+    "Lori Urso",
+    "Thomas Paolino",
+    "Samuel Zurier"
+  ]
+}

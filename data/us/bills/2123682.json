@@ -1,0 +1,71 @@
+{
+  "id": "36f9731a-05bb-4574-96a5-a5d999d17337",
+  "legiscan_id": 2123682,
+  "state": "LA",
+  "bill_number": "SB163",
+  "title": "Provides relative to the licensing and regulation of virtual currency businesses. (8/1/26)",
+  "description": "Provides relative to the licensing and regulation of virtual currency businesses. (8/1/26)",
+  "summary": "This Louisiana bill establishes a licensing and regulatory framework for businesses that operate with virtual currencies. The legislation creates requirements for virtual currency businesses to obtain proper licensing from the state, ensuring these companies meet specified standards and oversight. The bill affects virtual currency businesses operating in Louisiana and establishes the regulatory structure governing their operations.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-14T17:02:28.041+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:06.805+00:00",
+  "note": null,
+  "change_hash": "d6d8ed32c7def179728291b912f9b90a",
+  "state_link": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26rs&b=SB163&sbi=y",
+  "legiscan_url": "https://legiscan.com/LA/bill/SB163/2026",
+  "last_action": "Scheduled for floor debate on 05/18/2026.",
+  "last_action_date": "2026-05-18",
+  "session_id": 2248,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:59:21.76755+00:00",
+  "updated_at": "2026-05-14T17:02:28.133769+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "36f9731a-05bb-4574-96a5-a5d999d17337",
+      "legiscan_people_id": null,
+      "name": "Mike Reese",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Mike Reese",
+  "sponsor_names": [
+    "Mike Reese"
+  ]
+}

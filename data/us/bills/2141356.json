@@ -1,0 +1,71 @@
+{
+  "id": "f78f1d09-3b05-409b-b105-b40efb2e9911",
+  "legiscan_id": 2141356,
+  "state": "AR",
+  "bill_number": "SR10",
+  "title": "To Authorize The Introduction Of A Nonappropriation Bill To Amend The Arkansas Data Centers Act Of 2023 And To Amend The Uniform Money Services Act.",
+  "description": "To Authorize The Introduction Of A Nonappropriation Bill To Amend The Arkansas Data Centers Act Of 2023 And To Amend The Uniform Money Services Act.",
+  "summary": "This bill authorizes the introduction of legislation to modify the Arkansas Data Centers Act of 2023 and amend the Uniform Money Services Act. The proposed changes would affect data center operations and money services providers operating in Arkansas. The specific amendments to these laws are subject to future legislative introduction and consideration.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-04-08T17:05:21.879+00:00",
+  "note": null,
+  "change_hash": "55e24000bb3dc922c41059565edb4ef0",
+  "state_link": "https://arkleg.state.ar.us/Bills/Detail?id=sr10&ddBienniumSession=2025%2F2026F",
+  "legiscan_url": "https://legiscan.com/AR/bill/SR10/2026",
+  "last_action": "Died in Senate at Sine Die adjournment.",
+  "last_action_date": "2026-04-29",
+  "session_id": 2242,
+  "bill_type": "R",
+  "body": "S",
+  "created_at": "2026-04-08T17:03:01.081398+00:00",
+  "updated_at": "2026-05-01T14:42:30.819825+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f78f1d09-3b05-409b-b105-b40efb2e9911",
+      "legiscan_people_id": null,
+      "name": "Bryan King",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Bryan King",
+  "sponsor_names": [
+    "Bryan King"
+  ]
+}

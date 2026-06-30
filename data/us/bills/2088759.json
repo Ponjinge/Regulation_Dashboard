@@ -1,0 +1,71 @@
+{
+  "id": "3df87def-659c-4161-acfe-0bf472d78722",
+  "legiscan_id": 2088759,
+  "state": "NY",
+  "bill_number": "A10009",
+  "title": "$1b",
+  "description": "$1c",
+  "summary": "This comprehensive New York state budget bill implements the 2026-2027 fiscal plan through numerous tax changes affecting individuals, businesses, and energy consumers. Key provisions include a middle-class tax cut paired with increased taxes on high earners and New York City businesses, new tax credits for small businesses and food donations, sales tax exemptions for electric vehicle charging stations and energy storage equipment, an excise tax on digital asset mining energy use, and increased real estate transfer taxes in New York City. The bill also extends various existing tax credits and exemptions, repeals the medical cannabis excise tax, and allows cities to impose surcharges on vacant properties.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:33.787+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:51.4+00:00",
+  "note": null,
+  "change_hash": "9cd62fac617958162e1a26cb5d674566",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A10009",
+  "legiscan_url": "https://legiscan.com/NY/bill/A10009/2025",
+  "last_action": "print number 10009b",
+  "last_action_date": "2026-03-09",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T21:00:37.052696+00:00",
+  "updated_at": "2026-03-25T02:04:14.671302+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3df87def-659c-4161-acfe-0bf472d78722",
+      "legiscan_people_id": null,
+      "name": "Budget",
+      "party": "",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Mining & Energy"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "mining-energy"
+  ],
+  "primary_sponsor": "Budget",
+  "sponsor_names": [
+    "Budget"
+  ]
+}

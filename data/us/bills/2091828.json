@@ -1,0 +1,87 @@
+{
+  "id": "d0a11268-ed91-46de-a937-f989bc612f0f",
+  "legiscan_id": 2091828,
+  "state": "MS",
+  "bill_number": "SB2715",
+  "title": "Money Transmission Modernization Act; revise various provisions of and create new provisions related to.",
+  "description": "$24",
+  "summary": "This Mississippi bill modernizes money transmission regulations by requiring money transmitter licensees to report detailed information about virtual currency kiosks and business locations, submit quarterly reports to the state banking commissioner, and provide training to authorized delegates on recognizing elder financial abuse. The bill also establishes a new Data Security for Money Transmitters Act that sets standards for protecting customer information and requires licensees to notify the commissioner of certain security events. Additionally, it mandates that licensees provide their contact information to customers for each transaction and make their authorized delegate contracts available to the commissioner upon request.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:53:16.686+00:00",
+  "note": null,
+  "change_hash": "962bd315762a7c1a96fac354297e5b61",
+  "state_link": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2715.xml",
+  "legiscan_url": "https://legiscan.com/MS/bill/SB2715/2026",
+  "last_action": "Died On Calendar",
+  "last_action_date": "2026-02-12",
+  "session_id": 2249,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:59:47.032737+00:00",
+  "updated_at": "2026-03-25T02:03:32.780597+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d0a11268-ed91-46de-a937-f989bc612f0f",
+      "legiscan_people_id": null,
+      "name": "Chris Johnson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Chris Johnson",
+  "sponsor_names": [
+    "Chris Johnson"
+  ]
+}

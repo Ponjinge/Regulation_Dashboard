@@ -1,0 +1,79 @@
+{
+  "id": "eacffc00-2bf2-4943-8740-ad002ffb44a7",
+  "legiscan_id": 2060471,
+  "state": "AZ",
+  "bill_number": "SB1042",
+  "title": "Public monies; investment; virtual currency",
+  "description": "Public monies; investment; virtual currency",
+  "summary": "This bill allows Arizona public funds—including the state treasurer and retirement systems—to invest up to ten percent of their money in virtual currencies like Bitcoin. The bill also permits these public funds to store their virtual currency holdings in a secure, segregated account within a strategic bitcoin reserve if the U.S. Treasury establishes one for government bitcoin holdings.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-15T15:32:27.308+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:49:06.585+00:00",
+  "note": null,
+  "change_hash": "d5155b0d5a64b26c510091bdb10e16e8",
+  "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/83664",
+  "legiscan_url": "https://legiscan.com/AZ/bill/SB1042/2026",
+  "last_action": "House Committee of the Whole action: Do Pass",
+  "last_action_date": "2026-04-14",
+  "session_id": 2235,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:30.316855+00:00",
+  "updated_at": "2026-04-15T15:32:27.344627+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "eacffc00-2bf2-4943-8740-ad002ffb44a7",
+      "legiscan_people_id": null,
+      "name": "Wendy Rogers",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Digital Asset Custody",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "digital-asset-custody",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Wendy Rogers",
+  "sponsor_names": [
+    "Wendy Rogers"
+  ]
+}

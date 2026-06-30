@@ -1,0 +1,101 @@
+{
+  "id": "3368e45e-acec-4012-abd4-60327afb5559",
+  "legiscan_id": 2086699,
+  "state": "OH",
+  "bill_number": "HB648",
+  "title": "Regulate digital asset kiosks; register as money transmitters",
+  "description": "To amend sections 1315.05 and 1315.18 and to enact sections 1349.57, 1349.571, 1349.572, 1349.573, 1349.574, 1349.575, 1349.576, 1349.577, 1349.578, 1349.579, 1349.5710, 1349.5711, and 1349.5712 of the Revised Code to establish regulations for digital asset kiosks and require they be registered as money transmitters.",
+  "summary": "This bill establishes regulatory requirements for digital asset kiosks in Ohio by requiring them to register and operate as money transmitters under state law. The legislation amends existing financial regulations and creates new statutory provisions to govern how these kiosks function, affecting operators and users of digital asset exchange services. The bill aims to bring digital asset kiosks under Ohio's financial regulatory framework to protect consumers and ensure compliance with money transmission laws.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:11.947+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:57.851+00:00",
+  "note": null,
+  "change_hash": "935c7e5f187802b1c5ea02dc94562cd2",
+  "state_link": "https://www.legislature.ohio.gov/legislation/136/hb648",
+  "legiscan_url": "https://legiscan.com/OH/bill/HB648/2025",
+  "last_action": "Referred to committee: Financial Institutions",
+  "last_action_date": "2026-02-04",
+  "session_id": 2190,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:38.701963+00:00",
+  "updated_at": "2026-03-25T02:03:43.692117+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3368e45e-acec-4012-abd4-60327afb5559",
+      "legiscan_people_id": null,
+      "name": "Matthew Kishman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "3368e45e-acec-4012-abd4-60327afb5559",
+      "legiscan_people_id": null,
+      "name": "Melanie Miller",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3368e45e-acec-4012-abd4-60327afb5559",
+      "legiscan_people_id": null,
+      "name": "Sean Brennan",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3368e45e-acec-4012-abd4-60327afb5559",
+      "legiscan_people_id": null,
+      "name": "Jodi Salvo",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Matthew Kishman",
+  "sponsor_names": [
+    "Matthew Kishman",
+    "Melanie Miller",
+    "Sean Brennan",
+    "Jodi Salvo"
+  ]
+}

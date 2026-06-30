@@ -1,0 +1,97 @@
+{
+  "id": "bfba4bc2-403d-4ca6-96bd-eec35b3bd635",
+  "legiscan_id": 2079893,
+  "state": "KY",
+  "bill_number": "HB380",
+  "title": "AN ACT relating to the regulation of digital asset business.",
+  "description": "$18",
+  "summary": "This Kentucky bill establishes a regulatory framework for virtual currency kiosk businesses, requiring them to obtain licenses from the Department of Financial Institutions, maintain surety bonds, and comply with examination, recordkeeping, and fraud detection requirements. The bill applies various oversight and penalties to kiosk operators and grants the commissioner authority to order refunds and direct law enforcement to seize non-compliant kiosks. The bill also allows local governments to enact their own regulations on virtual currency kiosk businesses within their jurisdictions.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:10.844+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:49:12.9+00:00",
+  "note": null,
+  "change_hash": "53c93a7d5956addd3c876ad3f901549c",
+  "state_link": "https://apps.legislature.ky.gov/record/26RS/hb380.html",
+  "legiscan_url": "https://legiscan.com/KY/bill/HB380/2026",
+  "last_action": "to Committee on Committees (S)",
+  "last_action_date": "2026-03-16",
+  "session_id": 2247,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:29.446808+00:00",
+  "updated_at": "2026-03-25T02:05:02.472346+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bfba4bc2-403d-4ca6-96bd-eec35b3bd635",
+      "legiscan_people_id": null,
+      "name": "Tom Smith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "bfba4bc2-403d-4ca6-96bd-eec35b3bd635",
+      "legiscan_people_id": null,
+      "name": "Aaron Thompson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Tom Smith",
+  "sponsor_names": [
+    "Tom Smith",
+    "Aaron Thompson"
+  ]
+}

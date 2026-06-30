@@ -1,0 +1,63 @@
+{
+  "id": "e7c3d775-e9c2-45a8-b10e-96529a14f72e",
+  "legiscan_id": 2093230,
+  "state": "MD",
+  "bill_number": "HB549",
+  "title": "Maryland Public Ethics Law - Virtual Currency and Domestic Partners",
+  "description": "Altering the contents of a certain financial disclosure statement to include a schedule of certain interests in a virtual currency held by certain officials and candidates for office; and adding domestic partners and registered domestic partners to provisions of law regarding spouses under the Maryland Public Ethics Law.",
+  "summary": "This bill modifies Maryland's public ethics laws to require state officials and candidates for office to disclose their holdings in virtual currencies as part of their financial disclosure statements. The legislation also expands the definition of family relationships under the state's ethics law to include domestic partners and registered domestic partners alongside spouses, affecting conflict-of-interest and ethics provisions that previously applied only to married couples.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:08.523+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:44.363+00:00",
+  "note": null,
+  "change_hash": "4ad732a2684d605f9f93e95c28ef9d11",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0549?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/HB549/2026",
+  "last_action": "Hearing 2/24 at 1:00 p.m.",
+  "last_action_date": "2026-02-06",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:52.256096+00:00",
+  "updated_at": "2026-03-25T02:04:56.708878+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e7c3d775-e9c2-45a8-b10e-96529a14f72e",
+      "legiscan_people_id": null,
+      "name": "Julie Palakovich Carr",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Julie Palakovich Carr",
+  "sponsor_names": [
+    "Julie Palakovich Carr"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "f96d815e-f7f1-4c89-bc78-56bd17f7b697",
+  "legiscan_id": 2079268,
+  "state": "WV",
+  "bill_number": "SB143",
+  "title": "Inflation Protection Act of 2026",
+  "description": "The purpose of this bill is to empower the Treasurer to invest in gold, silver, and bitcoin.",
+  "summary": "This West Virginia bill authorizes the Board of Treasury Investments and state retirement funds to invest public funds in precious metals (gold, silver, platinum), digital assets with market capitalizations exceeding $750 billion, and stablecoins, with digital assets held through secure custody solutions, qualified custodians, or exchange-traded products. The bill caps these alternative investments at 10% of any individual fund's total assets and allows the state treasurer to engage in staking and lending of digital assets to generate additional returns. State retirement funds are also permitted to invest in exchange-traded products registered with federal or state securities regulators.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:25.955+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:55:12.805+00:00",
+  "note": null,
+  "change_hash": "8cb03124c54d33a8f8263c6521e829e4",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=143&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB143/2026",
+  "last_action": "To Banking and Insurance",
+  "last_action_date": "2026-01-14",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:54.367917+00:00",
+  "updated_at": "2026-03-25T02:03:44.624693+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f96d815e-f7f1-4c89-bc78-56bd17f7b697",
+      "legiscan_people_id": null,
+      "name": "Christopher Rose",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight",
+    "Stablecoins",
+    "Securities & Tokens",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight",
+    "stablecoins",
+    "securities-tokens",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Christopher Rose",
+  "sponsor_names": [
+    "Christopher Rose"
+  ]
+}

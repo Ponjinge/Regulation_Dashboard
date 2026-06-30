@@ -1,0 +1,71 @@
+{
+  "id": "0aea0e65-3857-4279-a6eb-66b355d9ebb2",
+  "legiscan_id": 1997630,
+  "state": "MA",
+  "bill_number": "S1110",
+  "title": "Clarifying the rights of fiduciaries to access digital assets",
+  "description": "For legislation relative to uniform fiduciary access to digital assets. The Judiciary.",
+  "summary": "This Massachusetts bill establishes uniform rules allowing fiduciaries—such as executors, trustees, and guardians—to access and manage the digital assets of individuals they represent. The legislation clarifies what rights these fiduciaries have when dealing with digital accounts and property held by financial institutions and online service providers. The bill affects both fiduciaries managing estates and digital asset holders, as well as the companies that control access to digital accounts.",
+  "status": 1,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:19.329+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:54:33.081+00:00",
+  "note": null,
+  "change_hash": "c9ab5240ea27b3f5fde76cb59c3de456",
+  "state_link": "https://malegislature.gov/Bills/194/S1110",
+  "legiscan_url": "https://legiscan.com/MA/bill/S1110/2025",
+  "last_action": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+  "last_action_date": "2026-01-29",
+  "session_id": 2182,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:01:41.969936+00:00",
+  "updated_at": "2026-03-25T02:03:42.766721+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0aea0e65-3857-4279-a6eb-66b355d9ebb2",
+      "legiscan_people_id": null,
+      "name": "Barry Finegold",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Barry Finegold",
+  "sponsor_names": [
+    "Barry Finegold"
+  ]
+}

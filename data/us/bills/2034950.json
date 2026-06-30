@@ -1,0 +1,71 @@
+{
+  "id": "e45e0add-9c66-4759-9a80-d71a6a24bf82",
+  "legiscan_id": 2034950,
+  "state": "NY",
+  "bill_number": "A08718",
+  "title": "Prohibits certain public officials and their families from engaging in unlawful virtual currency business activities.",
+  "description": "Prohibits certain public officials and their families from engaging in unlawful virtual currency business activities.",
+  "summary": "This New York bill prohibits certain high-ranking state officials (the governor, lieutenant governor, comptroller, and attorney general), the U.S. president, and their immediate family members from engaging in virtual currency business activities related to cryptocurrencies in which they have a financial interest. The bill defines \"covered interests\" to include ownership stakes of 5% or more in a virtual currency, receiving compensation for promoting a cryptocurrency, or profiting from its sale or exchange. Violations carry civil penalties of up to $5,000 per day, or $50,000 per day for willful violations, with the penalties accruing to the state of New York.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:39.881+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:28.169+00:00",
+  "note": null,
+  "change_hash": "dd443b983c86536d7ef50c1b4bc8c3e8",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A8718",
+  "legiscan_url": "https://legiscan.com/NY/bill/A08718/2025",
+  "last_action": "referred to governmental operations",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:58:55.100092+00:00",
+  "updated_at": "2026-03-25T02:03:29.224407+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e45e0add-9c66-4759-9a80-d71a6a24bf82",
+      "legiscan_people_id": null,
+      "name": "Jo Simon",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Jo Simon",
+  "sponsor_names": [
+    "Jo Simon"
+  ]
+}

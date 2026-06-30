@@ -1,0 +1,81 @@
+{
+  "id": "11ad2376-ab57-4a47-beec-fafaa69670ce",
+  "legiscan_id": 2110877,
+  "state": "WI",
+  "bill_number": "SB951",
+  "title": "Creating the Office of Financial Technology Innovation in the Department of Financial Institutions and a cryptocurrency pilot project, granting rule-making authority, and making an appropriation. (FE)",
+  "description": "An Act to renumber subchapter IV of chapter 224 [precedes 224.90]; to amend 15.01 (6), 15.02 (3) (c) 1., 186.235 (7) (b) 1m., 220.02 (2) (h), 220.06 (1m) and 551.608 (1); to create 15.185 (6), 20.144 (1) (c) and subchapter V of chapter 224 [precedes 224.881] of the statutes; Relating to: creating the Office of Financial Technology Innovation in the Department of Financial Institutions and a cryptocurrency pilot project, granting rule-making authority, and making an appropriation. (FE)",
+  "summary": "This Wisconsin bill establishes a new Office of Financial Technology Innovation within the Department of Financial Institutions and authorizes a cryptocurrency pilot project. The legislation grants rule-making authority to implement these programs and provides an appropriation of funds to support their operations. The bill affects the Department of Financial Institutions and entities participating in the cryptocurrency pilot program.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:52:24.994+00:00",
+  "note": null,
+  "change_hash": "7785c25caabea01fbf2d4eb5d5627b9a",
+  "state_link": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb951",
+  "legiscan_url": "https://legiscan.com/WI/bill/SB951/2025",
+  "last_action": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "last_action_date": "2026-03-23",
+  "session_id": 2197,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:41.593152+00:00",
+  "updated_at": "2026-03-27T22:29:15.230198+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "11ad2376-ab57-4a47-beec-fafaa69670ce",
+      "legiscan_people_id": null,
+      "name": "Dora Drake",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "11ad2376-ab57-4a47-beec-fafaa69670ce",
+      "legiscan_people_id": null,
+      "name": "Amaad Rivera-Wagner",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Dora Drake",
+  "sponsor_names": [
+    "Dora Drake",
+    "Amaad Rivera-Wagner"
+  ]
+}

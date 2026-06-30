@@ -1,0 +1,149 @@
+{
+  "id": "c23ccc23-0d67-4651-9540-590777dca879",
+  "legiscan_id": 2072934,
+  "state": "VA",
+  "bill_number": "HB665",
+  "title": "Financial institutions and services; virtual currency kiosk operators, license required, penalties.",
+  "description": "Financial institutions and services; virtual currency kiosk operators; license required; penalties. Establishes requirements for the operation of virtual currency kiosks, as defined in the bill, including a requirement that a virtual currency kiosk operator obtain licensure with the State Corporation Commission. The bill requires operators to file annual and quarterly reports, provide certain disclosures, and take reasonable steps to detect and prevent fraud and money laundering. The bill prohibits operators from accepting transactions above specified daily and monthly limits and establishes a maximum transaction charge of 18 percent of the value of such transaction. A person who violates the bill's provisions is subject to a fine of up to $1,000 per violation as well as the existing enforcement provisions of the Virginia Consumer Protection Act. This bill is identical to SB 489.",
+  "summary": "This Virginia bill requires virtual currency kiosk operators to obtain a license from the State Corporation Commission and comply with regulations including annual and quarterly reporting, fraud and money laundering prevention measures, and customer disclosures. The bill limits daily and monthly transaction amounts, caps transaction fees at 18 percent, and prohibits operators from exceeding these thresholds. Violations result in fines up to $1,000 per violation and enforcement under the Virginia Consumer Protection Act.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-22T15:28:01.345+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:49:25.587+00:00",
+  "note": null,
+  "change_hash": "6ab8154e22c5072e211099854a487f6d",
+  "state_link": "https://lis.virginia.gov/bill-details/20261/HB665",
+  "legiscan_url": "https://legiscan.com/VA/bill/HB665/2026",
+  "last_action": "Acts of Assembly Chapter text (CHAP0654)",
+  "last_action_date": "2026-04-13",
+  "session_id": 2237,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:29.914819+00:00",
+  "updated_at": "2026-04-22T15:28:01.381832+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Michelle Lopes-Maldonado",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Jackie Glass",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Irene Shin",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Jessica Anderson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Nicole Cole",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Michael Feggans",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Sam Rasoul",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c23ccc23-0d67-4651-9540-590777dca879",
+      "legiscan_people_id": null,
+      "name": "Shelly Simonds",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Michelle Lopes-Maldonado",
+  "sponsor_names": [
+    "Michelle Lopes-Maldonado",
+    "Jackie Glass",
+    "Irene Shin",
+    "Jessica Anderson",
+    "Nicole Cole",
+    "Michael Feggans",
+    "Sam Rasoul",
+    "Shelly Simonds"
+  ]
+}

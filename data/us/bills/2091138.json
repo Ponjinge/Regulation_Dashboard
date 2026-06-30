@@ -1,0 +1,129 @@
+{
+  "id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+  "legiscan_id": 2091138,
+  "state": "TN",
+  "bill_number": "HB2039",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 47, relative to programmable money.",
+  "description": "As introduced, prohibits a person from requiring another to use programmable money for a transaction; prohibits an issuer of programmable money from denying a transaction based upon certain factors; requires an issuer of programmable money that denies a transaction to provide reasons for the denial to the affected party upon request; designates violations to be violations of the Consumer Protection Act of 1977 and provides for other forms of relief and enforcement. - Amends TCA Title 47.",
+  "summary": "This bill prohibits requiring people to use programmable money for transactions and prevents issuers of programmable money from denying transactions based on certain unspecified factors. Issuers must provide reasons for any transaction denials upon request, with violations treated as breaches of Tennessee's Consumer Protection Act of 1977, subject to associated remedies and enforcement mechanisms.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:50:28.014+00:00",
+  "note": null,
+  "change_hash": "c712b271a2ba97d6aea8686131730141",
+  "state_link": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2039&ga=114",
+  "legiscan_url": "https://legiscan.com/TN/bill/HB2039/2025",
+  "last_action": "Failed in s/c Banking and Consumer Affairs Subcommittee of Commerce Committee",
+  "last_action_date": "2026-03-11",
+  "session_id": 2161,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:05:16.315527+00:00",
+  "updated_at": "2026-03-25T02:04:24.264297+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Bud Hulsey",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Michele Reneau",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Rick Eldridge",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Susan Lynn",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Jake McCalmon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2cfc8f74-6958-4134-97e8-b0584da0995a",
+      "legiscan_people_id": null,
+      "name": "Kelly Keisling",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Consumer Protection",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "consumer-protection",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Bud Hulsey",
+  "sponsor_names": [
+    "Bud Hulsey",
+    "Michele Reneau",
+    "Rick Eldridge",
+    "Susan Lynn",
+    "Jake McCalmon",
+    "Kelly Keisling"
+  ]
+}

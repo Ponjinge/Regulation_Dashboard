@@ -1,0 +1,79 @@
+{
+  "id": "836c4814-e5b2-4c32-86fc-7a99615c305c",
+  "legiscan_id": 2121145,
+  "state": "ID",
+  "bill_number": "S1333",
+  "title": "Adds to existing law to establish the Virtual Currency Kiosk Fraud Prevention Act.",
+  "description": "VIRTUAL CURRENCY KIOSK FRAUD PREVENTION ACT -- Adds to existing law to establish the Virtual Currency Kiosk Fraud Prevention Act.",
+  "summary": "This Idaho bill establishes the Virtual Currency Kiosk Fraud Prevention Act to address fraud risks associated with virtual currency kiosks. The legislation adds requirements to existing law governing how these kiosks operate and the protections they must provide. The bill likely affects kiosk operators, users of virtual currency services, and regulatory agencies responsible for oversight.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:54.985+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:38.386+00:00",
+  "note": null,
+  "change_hash": "6b825ca652772b5d7a724ff880c64e3b",
+  "state_link": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1333/",
+  "legiscan_url": "https://legiscan.com/ID/bill/S1333/2026",
+  "last_action": "Reported Printed; referred to State Affairs",
+  "last_action_date": "2026-02-23",
+  "session_id": 2246,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:54:46.382722+00:00",
+  "updated_at": "2026-03-25T02:05:03.382549+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "836c4814-e5b2-4c32-86fc-7a99615c305c",
+      "legiscan_people_id": null,
+      "name": "State Affairs Committee",
+      "party": "",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "State Affairs Committee",
+  "sponsor_names": [
+    "State Affairs Committee"
+  ]
+}

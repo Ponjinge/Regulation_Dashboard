@@ -1,0 +1,79 @@
+{
+  "id": "bb4cc993-1fba-49bf-a944-88f2a8270031",
+  "legiscan_id": 2030036,
+  "state": "US",
+  "bill_number": "HB3314",
+  "title": "Stop Presidential Profiteering from Digital Assets Act",
+  "description": "To prohibit the issuance, promotion, or sale of digital assets that use the name, likeness, or identifiable traits of certain Federal officials or their immediate family for financial gain, and to establish regulatory oversight under the Securities and Exchange Commission.",
+  "summary": "This bill prohibits the creation, promotion, or sale of digital assets (such as cryptocurrencies or tokens) that use the names, likenesses, or identifying characteristics of sitting federal officials or their immediate family members for profit. The Securities and Exchange Commission would gain regulatory authority to oversee and enforce these restrictions. The legislation aims to prevent federal officials and their families from being used to market digital assets without consent.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:15.085+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:00:01.3+00:00",
+  "note": null,
+  "change_hash": "5783df115e1ccaf9f739f58909f41902",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3314/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3314/2025",
+  "last_action": "Referred to the House Committee on Financial Services.",
+  "last_action_date": "2025-05-08",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:59.153911+00:00",
+  "updated_at": "2026-03-25T02:04:13.390223+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bb4cc993-1fba-49bf-a944-88f2a8270031",
+      "legiscan_people_id": null,
+      "name": "Ritchie Torres",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "Ritchie Torres",
+  "sponsor_names": [
+    "Ritchie Torres"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+  "legiscan_id": 1999424,
+  "state": "US",
+  "bill_number": "SB919",
+  "title": "GENIUS Act of 2025 Guiding and Establishing National Innovation for U.S. Stablecoins Act of 2025",
+  "description": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+  "summary": "This bill establishes federal regulations for payment stablecoins—digital currencies designed to maintain a stable value—by creating a framework for their oversight and use in the United States. The legislation affects cryptocurrency companies, financial institutions, and regulators by setting requirements for how stablecoins can be issued, operated, and used in payment systems. Key provisions would guide the development and establishment of national standards for stablecoin innovation while ensuring consumer protection and financial stability.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:32.04+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:01:06.938+00:00",
+  "note": null,
+  "change_hash": "f73e1fff9df80bff8a20c5b8e4f5e907",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/919/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB919/2025",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 33.",
+  "last_action_date": "2025-03-18",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:08.353511+00:00",
+  "updated_at": "2026-03-25T02:03:01.841504+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+      "legiscan_people_id": null,
+      "name": "William Hagerty",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+      "legiscan_people_id": null,
+      "name": "Tim Scott",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+      "legiscan_people_id": null,
+      "name": "Kirsten Gillibrand",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "50a5c427-57cf-4c0a-b6e2-930e1c6bb4d8",
+      "legiscan_people_id": null,
+      "name": "Angela Alsobrooks",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Payments & Commerce",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "payments-commerce",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "William Hagerty",
+  "sponsor_names": [
+    "William Hagerty",
+    "Tim Scott",
+    "Kirsten Gillibrand",
+    "Cynthia Lummis",
+    "Angela Alsobrooks"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "7c9054ed-4c4b-45d9-976b-39c365ddc444",
+  "legiscan_id": 2104525,
+  "state": "US",
+  "bill_number": "SB3755",
+  "title": "Digital Commodity Intermediaries Act",
+  "description": "An original bill to provide for a system of regulation of the offer and sale of digital commodities by the Commodity Futures Trading Commission, and for other purposes.",
+  "summary": "This bill establishes a regulatory framework for digital commodities under the oversight of the Commodity Futures Trading Commission (CFTC). It would authorize the CFTC to regulate the offer and sale of digital commodities, affecting businesses and intermediaries involved in trading these assets. The legislation aims to create a comprehensive system for supervising digital commodity markets and the entities that facilitate their exchange.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:17.439+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:27.032+00:00",
+  "note": null,
+  "change_hash": "80ca27ba4c57fd4d0073ec2431371205",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/3755/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB3755/2025",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 312.",
+  "last_action_date": "2026-02-02",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:53.222434+00:00",
+  "updated_at": "2026-03-25T02:04:38.283487+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "7c9054ed-4c4b-45d9-976b-39c365ddc444",
+      "legiscan_people_id": null,
+      "name": "John Boozman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "John Boozman",
+  "sponsor_names": [
+    "John Boozman"
+  ]
+}

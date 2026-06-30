@@ -1,0 +1,79 @@
+{
+  "id": "8f411b14-0ce6-4248-8d21-3ec2ab9383a3",
+  "legiscan_id": 2046541,
+  "state": "FL",
+  "bill_number": "H0183",
+  "title": "Investments and Deposits of Public Funds",
+  "description": "Provides option for public money to be invested in digital assets & exchange-traded products; authorizes CFO, in managing state funds, to include digital assets & exchange-traded products as stores of value & potential hedges against inflation; provides requirements for holding acquired digital assets; authorizes CFO & other parties to loan digital assets in state funds if such loans are collateralized & comply with fiduciary standards; requires taxes & fees paid in digital assets to be transferred to General Revenue Fund; requires General Revenue Fund to reimburse designated funds in United States currency for such payments; authorizes Board of Trustees of SBA to invest & reinvest available funds of System Trust Fund in digital assets; provides limits & custody requirements for such investments.",
+  "summary": "This Florida bill authorizes state officials to invest public funds in digital assets and exchange-traded products as alternative stores of value and potential inflation hedges. The bill establishes requirements for how the state's Chief Financial Officer and the Board of Trustees of the State Board of Administration may hold, loan, and manage these digital asset investments, including collateralization and fiduciary standards. The bill also requires that any taxes or fees paid in digital assets be converted to United States currency and transferred to the General Revenue Fund.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:49:42.814+00:00",
+  "note": null,
+  "change_hash": "f7048f7b16bc5c0110b18b64cc10ca8b",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/183",
+  "legiscan_url": "https://legiscan.com/FL/bill/H0183/2026",
+  "last_action": "Died in Insurance & Banking Subcommittee",
+  "last_action_date": "2026-03-13",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:34.756568+00:00",
+  "updated_at": "2026-03-25T02:03:11.105947+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8f411b14-0ce6-4248-8d21-3ec2ab9383a3",
+      "legiscan_people_id": null,
+      "name": "Webster Barnaby",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight",
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight",
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Webster Barnaby",
+  "sponsor_names": [
+    "Webster Barnaby"
+  ]
+}

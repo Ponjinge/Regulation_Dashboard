@@ -1,0 +1,199 @@
+{
+  "table_summary": {
+    "id": 124,
+    "name": "Canada",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins require 1:1 HQLA reserves in bankruptcy-remote accounts at a qualified custodian with at-par redemption under the Stablecoin Act.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are explicitly outside the federal Stablecoin Act and remain subject to provincial securities law only.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins fall outside the Stablecoin Act and are unaddressed at the federal level; provincial rules may apply.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are outside the Stablecoin Act scope; no explicit federal prohibition exists.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 124,
+  "url": "https://tracker.stride.sc/country.html?id=124",
+  "detail": {
+    "id": 124,
+    "name": "Canada",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 0,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins require 1:1 HQLA reserves in bankruptcy-remote accounts at a qualified custodian with at-par redemption under the Stablecoin Act.",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-backed stablecoins are explicitly outside the federal Stablecoin Act and remain subject to provincial securities law only.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins fall outside the Stablecoin Act and are unaddressed at the federal level; provincial rules may apply.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins are outside the Stablecoin Act scope; no explicit federal prohibition exists.",
+    "description": "Canada enacted the Stablecoin Act (Bill C-15) on March 26, 2026, the first federal framework for fiat-backed stablecoins supervised by the Bank of Canada. Issuers must register, hold 1:1 HQLA reserves, support at-par redemption, and cannot pay yield. Non-fiat stablecoins remain under provincial securities law. Implementing regulations are pending with full operationalization expected in 2027.",
+    "regulator_name": "Bank of Canada (Banque du Canada)",
+    "regulator_description": "The Bank of Canada is the primary registration and supervisory authority for stablecoin issuers under the Stablecoin Act. FINTRAC (transitioning to the Financial Crimes Agency) retains AML/CTF reporting jurisdiction over all stablecoin issuers under the PCMLTFA.",
+    "sponsor_issuer_id": null,
+    "currency": "CAD",
+    "l_classification_name": "Fiat-referenced crypto-asset (federal); Value-referenced crypto asset / VRCA (provincial CSA)",
+    "l_issuer_entity_type": "The Stablecoin Act requires issuers to register with the Bank of Canada and comply with ongoing supervisory obligations. The precise permitted entity forms (e.g., whether a non-bank corporation may register, or whether a bank/trust company license is mandatory) will be specified in Governor in Council regulations, which have not yet been published.",
+    "l_capital_requirements": "Minimum capital thresholds for stablecoin issuers are not specified in the currently enacted Stablecoin Act text or in any published guidance. Capital requirements are expected to be set by Governor in Council regulations and OSFI guidelines.",
+    "l_backing_reserve": "- Stablecoins must be fully backed 1:1 by high-quality liquid assets (Cash or government securities) matching the reference currency's value\n- Reserves are held in segregated accounts with qualified custodians",
+    "l_report_whitepaper": "The Stablecoin Act requires a lawyer's attestation confirming the issuer's compliance with the Act's requirements. Issuers are also subject to ongoing supervisory and disclosure obligations to the Bank of Canada, though the precise frequency and format of periodic reporting will be set by subordinate regulations. As FINTRAC-designated reporting entities, issuers must maintain AML/CTF compliance programs, submit large virtual currency transaction reports (≥CAD 10,000), and conduct transaction recordkeeping for a minimum of seven years. ",
+    "l_redemption_speed": "The Act mandates at-par redemption, meaning holders must be able to redeem stablecoins at face value in the referenced fiat currency. A specific fixed timeline (T+1, T+2, etc.) has not been specified in the enacted legislation; this is expected to be addressed in subordinate regulations. No stress-condition or emergency provisions have been publicly detailed yet.",
+    "l_foreign_issuers": "The Act applies to entities that \"make a stablecoin available for purchase in Canada\", which by its terms captures foreign issuers serving Canadian users. Whether foreign issuers must establish a local Canadian legal entity or may register directly with the Bank of Canada as a foreign entity will be determined by subordinate regulations. Separately, foreign entities are already required to register with FINTRAC as Foreign Money Services Businesses (FMSBs) if they serve Canadian customers.",
+    "l_requirements": "- Registration: Must register with the Bank of Canada as a stablecoin issuer; registration details and process pending subordinate regulations.\n- Fully backed 1:1 by high quality, liquid reserve assets of equal or greater value, held in segregated accounts\n- File periodic reports on financial condition and outstanding stablecoins\n- Issuers are prohibited from offering interest, yield, or rewards to stablecoin holders",
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes (Cash or government securities)",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": "Lawyer attestation of compliance",
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 2,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 148,
+      "country_id": 124,
+      "title": "PCMLTFA Amendment — March 2026 (Bill C-15)",
+      "enacted_date": "2026-03-26",
+      "description": "Amended the PCMLTFA to designate stablecoin issuers as FINTRAC reporting entities, extending AML/CTF obligations directly to issuers (not only dealers). Also created the Financial Crimes Agency to absorb FINTRAC's enforcement mandate.",
+      "citation": "https://www.prokopievlaw.com/post/canada-s-budget-implementation-act-creates-regulated-stablecoin-space-march-2026"
+    },
+    {
+      "id": 149,
+      "country_id": 124,
+      "title": "Budget Implementation Act, 2025, No. 1 (Bill C-15) — Division 45: Stablecoin Act",
+      "enacted_date": "2026-03-26",
+      "description": "Enacts Canada's first federal framework for fiat-referenced stablecoins. Establishes Bank of Canada as primary supervisor; requires issuer registration, 1:1 HQLA reserves, at-par redemption, and prohibits yield payment to holders. Amends Bank Act and Trust and Loan Companies Act. Full in-force date pending subordinate regulations; operationalization expected 2027.",
+      "citation": "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/canadas-stablecoin-framework.html"
+    },
+    {
+      "id": 151,
+      "country_id": 124,
+      "title": "Capital and Liquidity Treatment of Crypto-asset Exposures (Banking) – Guideline (OSFI)",
+      "enacted_date": "2025-01-14",
+      "description": "Final OSFI guideline replacing the 2022 Interim Arrangement for federally regulated banks, trust and loan companies, and credit unions. Classifies crypto-assets into Groups 1a-2b with risk-tiered capital and liquidity charges.",
+      "citation": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-liquidity-treatment-crypto-asset-exposures-banking-guideline"
+    },
+    {
+      "id": 152,
+      "country_id": 124,
+      "title": "Capital Treatment of Crypto-asset Exposures (Insurance) – Guideline (OSFI)",
+      "enacted_date": "2025-01-13",
+      "description": "Final OSFI guideline replacing the 2022 Interim Arrangement for federally regulated life and P&C insurers. Classifies crypto-asset exposures into Groups 1a-2b with corresponding capital charges; in force for fiscal years beginning on or after November 1, 2025.",
+      "citation": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-treatment-crypto-asset-exposures-insurance-guideline"
+    },
+    {
+      "id": 18,
+      "country_id": 124,
+      "title": "Stablecoin-Legislation Development",
+      "enacted_date": "2025-01-01",
+      "description": "Federal government and regulators are developing dedicated stablecoin legislation, influenced by U.S. GENIUS Act and industry input.",
+      "citation": "https://www.morningstar.com/news/dow-jones/202506265820/canada-working-on-regulations-for-stablecoins-bank-regulator-set-to-implement-guardrails"
+    },
+    {
+      "id": 16,
+      "country_id": 124,
+      "title": "CSA Staff Notice 21-333",
+      "enacted_date": "2023-10-01",
+      "description": "Conditions under which platforms can offer value-referenced crypto assets (i.e., stablecoins) in Canada, treats them as securities/derivatives.",
+      "citation": "https://stikeman.com/-/media/files/kh-general/stikeman-elliott_virtual_currency_-2024.ashx"
+    },
+    {
+      "id": 150,
+      "country_id": 124,
+      "title": "PCMLTFA Amendments — Enhanced Virtual Currency Obligations (FINTRAC)",
+      "enacted_date": "2022-06-01",
+      "description": "Introduced enhanced VC-specific obligations for registered MSBs: Travel Rule for transfers of CAD 1,000 or more, Large Virtual Currency Transaction Reports for transactions of CAD 10,000 or more, expanded KYC, and beneficial ownership requirements for VC dealing businesses.",
+      "citation": "https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng"
+    },
+    {
+      "id": 147,
+      "country_id": 124,
+      "title": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (PCMLTFA) — Virtual Currency Dealer Amendments",
+      "enacted_date": "2020-06-01",
+      "description": "Extended FINTRAC's AML/CTF oversight to virtual currency dealers and exchanges, requiring mandatory MSB registration, KYC, suspicious transaction reporting, and the Travel Rule for crypto transfers. Applies to all stablecoin dealers operating in or toward Canada.",
+      "citation": "https://fintrac-canafe.canada.ca/msb-esm/msb-eng"
+    }
+  ],
+  "events": [
+    {
+      "id": 82,
+      "timeline_id": 12,
+      "date": "29/10/2025",
+      "type": 2,
+      "title": "OSFI releases a letter to industry (revising both guidelines)",
+      "details": null,
+      "citation": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/letter-industry-changes-treatment-crypto-assets-exposures"
+    },
+    {
+      "id": 81,
+      "timeline_id": 12,
+      "date": "20/2/2025",
+      "type": 2,
+      "title": "OSFI releases a Capital and Liquidity Treatment of Crypto-asset Exposures (Banking) and (Insurance) Guideline",
+      "details": "These Guidelines set out how Federally Regulated Financial Institutions must treat cryptoassets and adhere to the capital and liquidity requirements. \nBoth guidelines will take effect early 2026.",
+      "citation": "https://www.nortonrosefulbright.com/en-au/knowledge/publications/5f8f0d9d/new-guidelines-from-the-office-of-the-superintendent-of-financial-institutions-on-crypto-asset-exposures"
+    },
+    {
+      "id": 83,
+      "timeline_id": 12,
+      "date": "18/11/2025",
+      "type": 2,
+      "title": "The Canadian Government, through the Budget 2025 Implementation Act, announces a proposed Stablecoins Act",
+      "details": "This is the first draft of the Stablecoins Act ",
+      "citation": "https://www.canada.ca/en/department-finance/news/2025/11/minister-champagne-introduces-legislation-to-implement-budget-2025-canada-strong.html"
+    },
+    {
+      "id": 79,
+      "timeline_id": 12,
+      "date": "17/4/2023",
+      "type": 1,
+      "title": "OSFI opens consultation on fiat-referenced cryptoasset arrangements and activities.",
+      "details": "Opens initial consultation on international recommendations related to fiat-referenced cryptoassets.",
+      "citation": "https://www.osfi-bsif.gc.ca/en/news/osfi-launches-consultation-fiat-referenced-crypto-asset-arrangements-activities"
+    },
+    {
+      "id": 80,
+      "timeline_id": 12,
+      "date": "16/6/2023",
+      "type": 1,
+      "title": "Initial Consultation Closes",
+      "details": null,
+      "citation": "https://www.osfi-bsif.gc.ca/en/news/osfi-launches-consultation-fiat-referenced-crypto-asset-arrangements-activities"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 54,
+      "name": "Tetra Trust",
+      "official_name": "Tetra Trust Company",
+      "is_verified": 0,
+      "priority": null
+    },
+    {
+      "id": 9,
+      "name": "Stablecorp",
+      "official_name": "Stablecorp Digital Currencies Inc.",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

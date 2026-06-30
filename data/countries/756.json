@@ -1,0 +1,171 @@
+{
+  "table_summary": {
+    "id": 756,
+    "name": "Switzerland",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins are permitted but require the issuer to hold a banking license or secure a default guarantee from a Swiss bank.",
+    "crypto_backed": 2,
+    "crypto_alert": "Not explicitly addressed in the stablecoin-specific framework, falling under general case-by-case token classification.",
+    "commodity_backed": 2,
+    "commodity_alert": "Not explicitly addressed in the stablecoin-specific framework, falling under general case-by-case token classification.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Not explicitly addressed in the current regulatory framework.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 756,
+  "url": "https://tracker.stride.sc/country.html?id=756",
+  "detail": {
+    "id": 756,
+    "name": "Switzerland",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-backed stablecoins are permitted but require the issuer to hold a banking license or secure a default guarantee from a Swiss bank.",
+    "crypto_backed": 2,
+    "crypto_alert": "Not explicitly addressed in the stablecoin-specific framework, falling under general case-by-case token classification.",
+    "commodity_backed": 2,
+    "commodity_alert": "Not explicitly addressed in the stablecoin-specific framework, falling under general case-by-case token classification.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Not explicitly addressed in the current regulatory framework.",
+    "description": "Switzerland currently regulates stablecoins through technology‑neutral application of existing banking, securities, CIS and AML laws, supplemented by FINMA Guidance 06/2024, which clarifies that most fiat‑pegged stablecoin claims are deposits or collective investment schemes and that issuers are financial intermediaries subject to strict AML/KYC and limitations on the use of bank default guarantees. The Federal Council has now launched a legislative project to introduce specific licence categories (notably “payment instrument institutions”) and an explicit regime for “value‑stable crypto‑based payment instruments”, tightening prudential oversight while aiming to keep Switzerland attractive for digital‑asset innovation.",
+    "regulator_name": "Swiss Financial Market Supervisory Authority (FINMA)",
+    "regulator_description": "FINMA is Switzerland’s integrated financial‑markets supervisor responsible for licensing and supervising banks, securities firms, collective investment schemes, insurers and a wide range of fintech and crypto‑asset service providers; it applies and interprets federal financial‑market legislation, issues guidance such as the 2019 ICO supplement and 2024 stablecoin guidance, and enforces AML/CFT standards in coordination with the Federal Council’s legislative policy.",
+    "sponsor_issuer_id": null,
+    "currency": "CHF",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 2,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 54,
+      "country_id": 756,
+      "title": "Swiss DLT Act (Distributed Ledger Technology Act)",
+      "enacted_date": "2021-08-01",
+      "description": "Provides a legal basis for distributed ledger technologies and tokenization, indirectly covering stablecoins through securities and settlement law.",
+      "citation": "https://www.sif.admin.ch/en/blockchain-dlt-en"
+    },
+    {
+      "id": 53,
+      "country_id": 756,
+      "title": "FINMA Guidelines on Stablecoins",
+      "enacted_date": "2019-09-11",
+      "description": "Clarifies how Swiss financial market law applies to stablecoins, with case-by-case assessment depending on whether they are securities, deposits, or collective investments.",
+      "citation": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/finma-aufsichtsmitteilungen/20240726-finma-aufsichtsmitteilung-06-2024.pdf?sc_lang=en&hash=03D675C1247EAFAE0C391"
+    }
+  ],
+  "events": [
+    {
+      "id": 51,
+      "timeline_id": 6,
+      "date": "26/7/2024",
+      "type": 3,
+      "title": "FINMA releases further information for Stablecoins Issuers and Guaranteeing Banks",
+      "details": "The guidance focuses on two points:\n1) Defines minimum requirements for default guarantees of banks: Guarantees are used to exempt Stablecoins Issuers from adhering to banking licenses requirements. \n2) Anti-Money Laundering guidance: Adequate identity verification to all Stablecoins holders (Directed to Stablecoins Issuers and Regulated Financial Intermediaries)",
+      "citation": "https://www.pwc.ch/en/insights/regulation/finma-stablecoin-guidance.html"
+    },
+    {
+      "id": 47,
+      "timeline_id": 6,
+      "date": "25/9/2020",
+      "type": 2,
+      "title": "Swiss Federal Council approves DLT Act",
+      "details": "The DLT Act constitutes an “Umbrella Legislation”, introducing new concepts of DLT securities, new licensing categories and more.",
+      "citation": "https://www.finma.ch/en/documentation/dossier/dossier-fintech/innovation-2021/"
+    },
+    {
+      "id": 45,
+      "timeline_id": 6,
+      "date": "22/3/2019",
+      "type": 2,
+      "title": "Draft law (‘Draft DLT Law’) in relation to blockchain and DLT published.",
+      "details": "The Draft DLT Law by the Swiss Federal Council proposes to amend Swiss Civil Securities Legislation within the Swiss Code of Obligations",
+      "citation": "https://www.news.admin.ch/en/nsb?id=74420"
+    },
+    {
+      "id": 49,
+      "timeline_id": 6,
+      "date": "18/6/2021",
+      "type": 3,
+      "title": "The Swiss Federal Council enacted the remaining provisions of the DLT Law",
+      "details": "These remaining provisions extended the scope of the DLT Law.",
+      "citation": "https://www.finma.ch/en/documentation/dossier/dossier-fintech/innovation-2021/"
+    },
+    {
+      "id": 44,
+      "timeline_id": 6,
+      "date": "14/12/2018",
+      "type": 2,
+      "title": "Federal Council Report publishes a report on the legal framework for Distributed Ledger Technology",
+      "details": "The report recognises Switzerland’s legal framework as adequate regulations to the rising development of new technologies, such as Distributed Ledger Technology.",
+      "citation": "https://www.newsd.admin.ch/newsd/message/attachments/55153.pdf"
+    },
+    {
+      "id": 46,
+      "timeline_id": 6,
+      "date": "11/9/2019",
+      "type": 2,
+      "title": "FINMA publishes supplement to its ICO Guidelines",
+      "details": "FINMA follows a principle-based and technology-neutral stance and will treat ‘Stablecoin’ with the existing approach taken to blockchain-based tokens under Swiss Supervisory Law. ",
+      "citation": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/8news/medienmitteilungen/2019/09/20190911-mm-stable-coins.pdf?sc_lang=en&hash=903A66AED2D59F217AC3EB1D6CB3BC97"
+    },
+    {
+      "id": 50,
+      "timeline_id": 6,
+      "date": "1/8/2021",
+      "type": 3,
+      "title": "Remaining Provisions entered into force.",
+      "details": null,
+      "citation": "https://www.finma.ch/en/documentation/dossier/dossier-fintech/innovation-2021/"
+    },
+    {
+      "id": 48,
+      "timeline_id": 6,
+      "date": "1/2/2021",
+      "type": 3,
+      "title": "The Swiss DLT Act entered into force",
+      "details": "Progressed to live.",
+      "citation": "https://www.finma.ch/en/documentation/dossier/dossier-fintech/innovation-2021/"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 35,
+      "name": "Sygnum Bank",
+      "official_name": "Sygnum Bank AG",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

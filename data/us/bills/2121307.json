@@ -1,0 +1,91 @@
+{
+  "id": "1e0cd62e-17df-4320-81a3-8fc98cb0908a",
+  "legiscan_id": 2121307,
+  "state": "MN",
+  "bill_number": "SF3794",
+  "title": "Certain virtual-currency custody services permission to be offered and performed",
+  "description": "Certain virtual-currency custody services permission to be offered and performed",
+  "summary": "This Minnesota bill permits certain entities to offer and provide virtual-currency custody services, allowing them to hold and manage digital assets on behalf of customers. The legislation establishes the legal framework for companies and financial institutions to operate as custodians for virtual currencies within the state. The bill defines which virtual-currency custody services are authorized and the conditions under which they may be performed.",
+  "status": 1,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-05T15:48:32.137+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Death signal detected in bill history",
+  "relevance_checked_at": "2026-03-24T21:52:08.076+00:00",
+  "note": null,
+  "change_hash": "3980f4a0ff51a3db2b5929867d063c25",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3794/",
+  "legiscan_url": "https://legiscan.com/MN/bill/SF3794/2025",
+  "last_action": "Rule 45; subst. General Orders HF3709, SF indefinitely postponed",
+  "last_action_date": "2026-05-05",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:35.545186+00:00",
+  "updated_at": "2026-05-05T15:48:32.171608+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "1e0cd62e-17df-4320-81a3-8fc98cb0908a",
+      "legiscan_people_id": null,
+      "name": "Judy Seeberger",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "1e0cd62e-17df-4320-81a3-8fc98cb0908a",
+      "legiscan_people_id": null,
+      "name": "Jeremy Miller",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "1e0cd62e-17df-4320-81a3-8fc98cb0908a",
+      "legiscan_people_id": null,
+      "name": "Ann Rest",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Judy Seeberger",
+  "sponsor_names": [
+    "Judy Seeberger",
+    "Jeremy Miller",
+    "Ann Rest"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "8673b8e4-b49f-441b-b343-d6f9d1beada9",
+  "legiscan_id": 2066383,
+  "state": "FL",
+  "bill_number": "H1087",
+  "title": "Pub. Rec./Office of Financial Regulation",
+  "description": "Expanding a public records exemption for certain information obtained by the Office of Financial Regulation concerning or during the course of an investigation or examination conducted by the office, including customer and consumer complaints, to incorporate the inclusion of documents relating to virtual currency businesses, qualified payment stablecoin issuers, and money transmitters acting as custodians of gold coin and silver coin; providing for future legislative review and repeal of the exemptions, etc.",
+  "summary": "This Florida bill expands privacy protections for sensitive information held by the Office of Financial Regulation, extending existing public records exemptions to cover documents related to virtual currency businesses, stablecoin issuers, and money transmitters that custody precious metals. The expanded exemptions apply to customer complaints, investigative findings, and examination records that the office obtains during its regulatory activities. The bill includes a provision requiring the legislature to review and potentially repeal these exemptions in the future.",
+  "status": 3,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:23.056+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:49:53.177+00:00",
+  "note": null,
+  "change_hash": "076f7be5e2e5738ff284745974713e30",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/1087",
+  "legiscan_url": "https://legiscan.com/FL/bill/H1087/2026",
+  "last_action": "Ordered engrossed, then enrolled",
+  "last_action_date": "2026-03-12",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:00:30.87985+00:00",
+  "updated_at": "2026-03-25T02:04:39.310092+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8673b8e4-b49f-441b-b343-d6f9d1beada9",
+      "legiscan_people_id": null,
+      "name": "State Affairs Committee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8673b8e4-b49f-441b-b343-d6f9d1beada9",
+      "legiscan_people_id": null,
+      "name": "Government Operations Subcommittee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8673b8e4-b49f-441b-b343-d6f9d1beada9",
+      "legiscan_people_id": null,
+      "name": "J.J. Grow",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8673b8e4-b49f-441b-b343-d6f9d1beada9",
+      "legiscan_people_id": null,
+      "name": "Omar Blanco",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Money Transmission",
+    "Digital Asset Custody",
+    "Stablecoins",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "money-transmission",
+    "digital-asset-custody",
+    "stablecoins",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "State Affairs Committee",
+  "sponsor_names": [
+    "State Affairs Committee",
+    "Government Operations Subcommittee",
+    "J.J. Grow",
+    "Omar Blanco"
+  ]
+}

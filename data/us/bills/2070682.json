@@ -1,0 +1,79 @@
+{
+  "id": "a3832d21-fd3a-4c83-8508-75807848b14c",
+  "legiscan_id": 2070682,
+  "state": "MD",
+  "bill_number": "HB51",
+  "title": "Strategic Digital Asset Reserve Act of Maryland",
+  "description": "Establishing the Maryland Digital Asset Reserve Fund to serve as a reserve asset for the State through the investment of cryptocurrency; and authorizing the State Treasurer to invest the funds obtained by the State through the enforcement of certain gambling violations into cryptocurrency.",
+  "summary": "This bill establishes a Maryland Digital Asset Reserve Fund that would allow the State Treasurer to invest funds obtained from enforcing gambling violations into cryptocurrency, creating a cryptocurrency reserve asset for the state. The bill authorizes the State Treasurer to manage these digital asset investments on behalf of Maryland. This legislation would make Maryland one of the first states to officially hold cryptocurrency as a strategic reserve.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:13.351+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:01.71+00:00",
+  "note": null,
+  "change_hash": "07a58937085b9a57187e4f4a2199995e",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0051?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/HB51/2026",
+  "last_action": "Hearing 2/03 at 1:30 p.m.",
+  "last_action_date": "2026-02-03",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:50.890579+00:00",
+  "updated_at": "2026-03-25T02:03:03.348446+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "a3832d21-fd3a-4c83-8508-75807848b14c",
+      "legiscan_people_id": null,
+      "name": "Deni Taveras",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Digital Asset Custody",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "digital-asset-custody",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Deni Taveras",
+  "sponsor_names": [
+    "Deni Taveras"
+  ]
+}

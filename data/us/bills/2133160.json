@@ -1,0 +1,71 @@
+{
+  "id": "5db0f916-6640-45f0-94ab-08c124090f0c",
+  "legiscan_id": 2133160,
+  "state": "MN",
+  "bill_number": "HF4188",
+  "title": "Various consumer protections for insurance and financial products modified, virtual-currency kiosks prohibited, student loan borrower protections added, mortgage loan servicing standards provided, commissioner of commerce notices required, and mortgage protections provided.",
+  "description": "Various consumer protections for insurance and financial products modified, virtual-currency kiosks prohibited, student loan borrower protections added, mortgage loan servicing standards provided, commissioner of commerce notices required, and mortgage protections provided.",
+  "summary": "This Minnesota bill modifies consumer protections related to insurance and financial products while establishing new restrictions and safeguards in several areas. It prohibits virtual-currency kiosks, adds protections for student loan borrowers, and sets standards for mortgage loan servicing. The bill also requires the commissioner of commerce to issue notices and implements additional mortgage protections to help consumers in these financial sectors.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-11T16:28:06.802+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:50:14.101+00:00",
+  "note": null,
+  "change_hash": "5f5b47cd6ea7bb298dbf8a249ed55b25",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4188/",
+  "legiscan_url": "https://legiscan.com/MN/bill/HF4188/2025",
+  "last_action": "Senate conferees Klein; Seeberger; Frentz; Duckworth",
+  "last_action_date": "2026-05-07",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:56:35.43258+00:00",
+  "updated_at": "2026-05-11T16:28:06.822626+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "5db0f916-6640-45f0-94ab-08c124090f0c",
+      "legiscan_people_id": null,
+      "name": "Erin Koegel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Erin Koegel",
+  "sponsor_names": [
+    "Erin Koegel"
+  ]
+}

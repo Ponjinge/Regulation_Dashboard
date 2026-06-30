@@ -1,0 +1,169 @@
+{
+  "id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+  "legiscan_id": 2085316,
+  "state": "HI",
+  "bill_number": "SB2387",
+  "title": "Relating To Digital Financial Asset Transaction Kiosks.",
+  "description": "Establishes limits on transactions through digital financial asset transaction kiosks. Requires operators of digital financial asset transaction kiosks to use blockchain analytics and tracing software to prevent fraud; make certain disclosures; provide receipts to customers; provide full refunds under certain circumstances; and provide live customer service and a dedicated communications line for the Attorney General, Office of Consumer Protection, Department of Law Enforcement, and county police departments. Effective 7/1/2050. (SD1)",
+  "summary": "This Hawaii bill establishes regulatory requirements for operators of digital financial asset transaction kiosks, including the use of blockchain analytics software to prevent fraud, provision of customer receipts and disclosures, and full refund policies under certain circumstances. The bill also requires kiosk operators to provide live customer service and maintain dedicated communication lines for state and county law enforcement agencies and the Attorney General's Office of Consumer Protection. These requirements take effect on July 1, 2050.",
+  "status": 2,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-21T16:35:55.025+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:48.806+00:00",
+  "note": null,
+  "change_hash": "b8853a2ea7212c8f77a826795148ccbc",
+  "state_link": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2387&year=2026",
+  "legiscan_url": "https://legiscan.com/HI/bill/SB2387/2026",
+  "last_action": "Received notice of appointment of House conferees (Hse. Com. No. 787).",
+  "last_action_date": "2026-04-20",
+  "session_id": 2245,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:25.3802+00:00",
+  "updated_at": "2026-04-21T16:35:55.052153+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Brandon Elefante",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Lynn Decoite",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Kurt Fevella",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Carol Fukunaga",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Troy Hashimoto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Lorraine Inouye",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Jarrett Keohokalole",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Rachele Fernandez Lamosao",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3791a5da-0f28-418f-b913-b5d7fa0887b6",
+      "legiscan_people_id": null,
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Brandon Elefante",
+  "sponsor_names": [
+    "Brandon Elefante",
+    "Stanley Chang",
+    "Lynn Decoite",
+    "Kurt Fevella",
+    "Carol Fukunaga",
+    "Troy Hashimoto",
+    "Lorraine Inouye",
+    "Jarrett Keohokalole",
+    "Rachele Fernandez Lamosao",
+    "Karl Rhoads"
+  ]
+}

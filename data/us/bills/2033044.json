@@ -1,0 +1,123 @@
+{
+  "id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+  "legiscan_id": 2033044,
+  "state": "MI",
+  "bill_number": "HB4512",
+  "title": "Businesses: other; orphaned well partnership program and fund; create for bitcoin mining. Amends secs. 61601, 61603 & 61604 of 1994 PA 451 (MCL 324.61601 et seq.) & adds secs. 61609, 61611, 61613, 61615, 61617, 61619 & 61621.",
+  "description": "Businesses: other; orphaned well partnership program and fund; create for bitcoin mining. Amends secs. 61601, 61603 & 61604 of 1994 PA 451 (MCL 324.61601 et seq.) & adds secs. 61609, 61611, 61613, 61615, 61617, 61619 & 61621.",
+  "summary": "This Michigan bill establishes a partnership program and fund to support bitcoin mining operations on orphaned oil and gas wells. The legislation amends state laws governing oil and gas operations to create new provisions that would allow companies to utilize these abandoned wells for cryptocurrency mining activities. The bill affects oil and gas companies, bitcoin mining operations, and relevant state regulatory agencies overseeing energy and business operations.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-21T16:35:58.12+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:27.957+00:00",
+  "note": null,
+  "change_hash": "7f3c61b65da4f2297ad08e5733dd2d7b",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4512",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB4512/2025",
+  "last_action": "Re-referred To Committee On Communications And Technology",
+  "last_action_date": "2026-03-19",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:00:26.496128+00:00",
+  "updated_at": "2026-04-21T16:35:58.146934+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Alabas Farhat",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Tom Kunse",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Tyrone Carter",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "Jason Woolford",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "0f1e8e9c-550e-4def-9a7c-0c6ccf86d583",
+      "legiscan_people_id": null,
+      "name": "William Bruck",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy"
+  ],
+  "category_slugs": [
+    "mining-energy"
+  ],
+  "primary_sponsor": "Mike McFall",
+  "sponsor_names": [
+    "Mike McFall",
+    "Bryan Posthumus",
+    "Alabas Farhat",
+    "Tom Kunse",
+    "Tyrone Carter",
+    "Jason Woolford",
+    "William Bruck"
+  ]
+}

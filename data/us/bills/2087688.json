@@ -1,0 +1,109 @@
+{
+  "id": "d1b847e3-d792-4721-956e-23f954368610",
+  "legiscan_id": 2087688,
+  "state": "WV",
+  "bill_number": "SB560",
+  "title": "Relating to financing and state payments",
+  "description": "The purpose of this bill is to create the \"Financial Accountability Stable Token Act,\" or \"FAST Act,\" for finance and state payments; authorize the use of qualifying stable tokens for payments to state vendors and contractors; establish eligibility and reserve requirements; provide for administration and oversight by the State Treasurer; provide for rulemaking and reporting; and provide for severability.",
+  "summary": "This West Virginia bill establishes the \"Financial Accountability Stable Token Act\" to allow state government to make payments to vendors and contractors using qualifying stable tokens (digital currencies). The bill sets eligibility requirements and reserve standards for these tokens, and places administration and oversight responsibility with the State Treasurer, who will also develop rules and handle reporting on the program.",
+  "status": 2,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:49.552+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:11.76+00:00",
+  "note": null,
+  "change_hash": "ceed9610987a5a175833eb50201786f6",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=560&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB560/2026",
+  "last_action": "To House Finance",
+  "last_action_date": "2026-02-26",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:40.320602+00:00",
+  "updated_at": "2026-03-25T02:03:47.503406+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d1b847e3-d792-4721-956e-23f954368610",
+      "legiscan_people_id": null,
+      "name": "Brian Helton",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "d1b847e3-d792-4721-956e-23f954368610",
+      "legiscan_people_id": null,
+      "name": "Christopher Rose",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d1b847e3-d792-4721-956e-23f954368610",
+      "legiscan_people_id": null,
+      "name": "Jason Barrett",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d1b847e3-d792-4721-956e-23f954368610",
+      "legiscan_people_id": null,
+      "name": "Tom Willis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Payments & Commerce",
+    "Stablecoins"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "payments-commerce",
+    "stablecoins"
+  ],
+  "primary_sponsor": "Brian Helton",
+  "sponsor_names": [
+    "Brian Helton",
+    "Christopher Rose",
+    "Jason Barrett",
+    "Tom Willis"
+  ]
+}

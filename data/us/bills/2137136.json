@@ -1,0 +1,79 @@
+{
+  "id": "d9338623-8ae6-4114-b965-7842ca2d6f06",
+  "legiscan_id": 2137136,
+  "state": "ID",
+  "bill_number": "S1423",
+  "title": "Adds to existing law to establish the Financial Accountability Stablecoin Transaction (FAST) Act to provide for the authorization and use of payment stablecoins.",
+  "description": "FINANCIAL ACCOUNTABILITY STABLECOIN TRANSACTION ACT -- Adds to existing law to establish the Financial Accountability Stablecoin Transaction (FAST) Act to provide for the authorization and use of payment stablecoins.",
+  "summary": "This Idaho bill establishes the Financial Accountability Stablecoin Transaction (FAST) Act to authorize and regulate payment stablecoins. The legislation creates a legal framework governing how stablecoins—digital assets pegged to stable values—can be issued and used for payments. The bill affects stablecoin issuers, financial institutions, and consumers who may use these digital payment instruments.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-30T14:37:45.315+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:47:55.487+00:00",
+  "note": null,
+  "change_hash": "3c639f96456d674e43742a07a684ef23",
+  "state_link": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1423/",
+  "legiscan_url": "https://legiscan.com/ID/bill/S1423/2026",
+  "last_action": "Read First Time, Referred to Commerce & Human Resources",
+  "last_action_date": "2026-03-27",
+  "session_id": 2246,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:19.557596+00:00",
+  "updated_at": "2026-03-30T14:37:45.353012+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d9338623-8ae6-4114-b965-7842ca2d6f06",
+      "legiscan_people_id": null,
+      "name": "State Affairs Committee",
+      "party": "",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Payments & Commerce",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "payments-commerce",
+    "money-transmission"
+  ],
+  "primary_sponsor": "State Affairs Committee",
+  "sponsor_names": [
+    "State Affairs Committee"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "51332e88-a871-494d-bef8-3dba4d4c00f6",
+  "legiscan_id": 2141359,
+  "state": "AR",
+  "bill_number": "SR11",
+  "title": "To Authorize The Introduction Of A Nonappropriation Bill To Require A Digital Asset Mining Business To Provide Notification Before Purchasing Or Leasing Land Or A Building Or Beginning Construction.",
+  "description": "To Authorize The Introduction Of A Nonappropriation Bill To Require A Digital Asset Mining Business To Provide Notification Before Purchasing Or Leasing Land Or A Building Or Beginning Construction.",
+  "summary": "This Arkansas bill would authorize the introduction of legislation requiring digital asset mining businesses to notify relevant parties before purchasing or leasing land or buildings, or beginning construction activities. The notification requirement would apply to companies engaged in digital asset (cryptocurrency) mining operations in the state. The bill establishes a framework for monitoring and controlling the expansion of mining facilities through advance notice requirements.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-04-08T17:05:26.586+00:00",
+  "note": null,
+  "change_hash": "13a05a2173e3984321e500ac2fbdfb4a",
+  "state_link": "https://arkleg.state.ar.us/Bills/Detail?id=sr11&ddBienniumSession=2025%2F2026F",
+  "legiscan_url": "https://legiscan.com/AR/bill/SR11/2026",
+  "last_action": "Died in Senate at Sine Die adjournment.",
+  "last_action_date": "2026-04-29",
+  "session_id": 2242,
+  "bill_type": "R",
+  "body": "S",
+  "created_at": "2026-04-08T17:02:54.967236+00:00",
+  "updated_at": "2026-05-01T14:42:28.855422+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "51332e88-a871-494d-bef8-3dba4d4c00f6",
+      "legiscan_people_id": null,
+      "name": "Bryan King",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Bryan King",
+  "sponsor_names": [
+    "Bryan King"
+  ]
+}

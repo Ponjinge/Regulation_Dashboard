@@ -1,0 +1,71 @@
+{
+  "id": "9658a470-b344-4120-ae47-1557cdc799f3",
+  "legiscan_id": 2027472,
+  "state": "NY",
+  "bill_number": "A08103",
+  "title": "Allows signatures, records and contracts secured through blockchain technology to be considered in an electronic form and to be an electronic record and signature; allows smart contracts to exist in commerce.",
+  "description": "Allows signatures, records and contracts secured through blockchain technology to be considered in an electronic form and to be an electronic record and signature; allows smart contracts to exist in commerce.",
+  "summary": "This New York bill recognizes blockchain-secured signatures, records, and contracts as valid electronic signatures and records for legal purposes. It enables smart contracts to be enforceable in commercial transactions. The bill affects businesses, individuals, and any parties entering into electronic agreements, by providing legal recognition for blockchain-based transaction methods.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:45.198+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:51.006+00:00",
+  "note": null,
+  "change_hash": "f23b2f6577436f58ef00398513b8ead1",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A8103",
+  "legiscan_url": "https://legiscan.com/NY/bill/A08103/2025",
+  "last_action": "referred to governmental operations",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T21:03:45.439522+00:00",
+  "updated_at": "2026-03-25T02:03:56.163629+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "9658a470-b344-4120-ae47-1557cdc799f3",
+      "legiscan_people_id": null,
+      "name": "Clyde Vanel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Clyde Vanel",
+  "sponsor_names": [
+    "Clyde Vanel"
+  ]
+}

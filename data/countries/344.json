@@ -1,0 +1,224 @@
+{
+  "table_summary": {
+    "id": 344,
+    "name": "Hong Kong",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-Referenced Stablecoins (FRS)Backing Requirement:* Stablecoins must be fully backed (100%) by specified reserve assets at all times​* Market value of reserve assets must equal or exceed the par value of circulating stablecoins​* HKMA expects overcollateralization to provide buffers against market volatility, operational costs, and unexpected stresses​Reserve Asset Composition:* Only high-quality, highly liquid assets with minimal investment risk are permitted:​** Cash** Bank deposits with maturity not exceeding three months** Government and central bank securities with residual maturity ≤ one year** Tokenized representations of eligible assets (if issuer demonstrates equivalent quality, liquidity, and risk characteristics)",
+    "crypto_backed": 0,
+    "crypto_alert": "Framework limited to FRS; crypto-backed not addressed in ordinance.",
+    "commodity_backed": 0,
+    "commodity_alert": "Framework limited to FRS; commodity-backed not addressed.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Excluded; stablecoin regime requires backing by fiat or referenced assets.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 344,
+  "url": "https://tracker.stride.sc/country.html?id=344",
+  "detail": {
+    "id": 344,
+    "name": "Hong Kong",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 0,
+    "fiat_backed": 1,
+    "fiat_alert": "Fiat-Referenced Stablecoins (FRS)Backing Requirement:* Stablecoins must be fully backed (100%) by specified reserve assets at all times​* Market value of reserve assets must equal or exceed the par value of circulating stablecoins​* HKMA expects overcollateralization to provide buffers against market volatility, operational costs, and unexpected stresses​Reserve Asset Composition:* Only high-quality, highly liquid assets with minimal investment risk are permitted:​** Cash** Bank deposits with maturity not exceeding three months** Government and central bank securities with residual maturity ≤ one year** Tokenized representations of eligible assets (if issuer demonstrates equivalent quality, liquidity, and risk characteristics)",
+    "crypto_backed": 0,
+    "crypto_alert": "Framework limited to FRS; crypto-backed not addressed in ordinance.",
+    "commodity_backed": 0,
+    "commodity_alert": "Framework limited to FRS; commodity-backed not addressed.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Excluded; stablecoin regime requires backing by fiat or referenced assets.",
+    "description": "On August 1, 2025, Hong Kong's Stablecoins Ordinance came into effect under the HKMA, creating a comprehensive licensing regime for fiat-referenced stablecoins (FRS). Issuers must meet strict reserve requirements, governance controls, AML/KYC, and cybersecurity standards, aligning with Basel principles. The HKMA anticipates just a few licenses initially, focusing on institutional-grade and business-to-business use cases. 1:1 backing, redemption within 1 business day, no unreasonable fees for redemption, and no interest/yield. First set of Stablecoin Licenses are expected to be announced in March 2026.",
+    "regulator_name": "Hong Kong Monetary Authority (HKMA)",
+    "regulator_description": "HKMA oversees stablecoin issuance licensing, reserve standards, AML supervision, and cybersecurity guidance under the new Stablecoins Ordinance. It is the jurisdiction's central banking institution, responsible for monetary policy, financial stability, payment systems oversight, and supervision of banks and payment providers.",
+    "sponsor_issuer_id": null,
+    "currency": "HKD",
+    "l_classification_name": "Specified Stablecoin / Fiat-Referenced Stablecoin (FRS)",
+    "l_issuer_entity_type": "Authorised institutions by HKMA (Banks, Restricted-license bank, deposit taking company)",
+    "l_capital_requirements": "- Issuers must maintain a minimum paid-up share capital of HK$25 million or equivalent\n- Plus HK$3 million in liquid capital and excess liquid capital covering at least 12 months of operating expenses",
+    "l_backing_reserve": "- Stablecoins require 1:1, 100% backing by high-quality, liquid reserve assets (Cash, short-term bank deposits, government securities)\n- Reserve must be fully segregated from the issuer's own funds\n- Reserves must match the stablecoin's reference currency and enable redemption without delay\n- Regular audits and attestations are required by a third-party",
+    "l_report_whitepaper": "Issuers must publish a whitepaper detailing, Stablecoin's features, Reserve Management, Redemption Procedures, as well as Risks, Rights, Timeframes, Conditions, and Fees. ",
+    "l_redemption_speed": "- Holders have an absolute right to redeem at par value \n- Processed within one business day",
+    "l_foreign_issuers": "Foreign entities issuing HKD-referenced stablecoins (or targeting Hong Kong users) must obtain a HKMA license and maintain a principal place of business and operational presence in Hong Kong. ",
+    "l_requirements": "- Minimum capital\n- Must back stablecoin value for redemptions with strict segregation and liquidity rules\n- HKMA consent needed for chief executive to be fit/proper\n- Annual fees",
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": "HK$25million or about $3.2million",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Regular",
+    "s_whitepaper_reportreport_plan": "Whitepaper",
+    "s_redemption_speed": "T+1",
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 3,
+    "stablecoins_currency_count": 2,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 28,
+      "country_id": 344,
+      "title": "The Stablecoins Ordinance (Cap. 656) of Hong Kong",
+      "enacted_date": "2025-08-01",
+      "description": "Establishes a regualtory regime for fiat-referenced stablecoin (FRS) issuers; mandates full backing, AML/KYC, governance, cybersecurity; Basel-aligned.\n\nProhibition on Interest Payments: Hong Kong's Stablecoins Ordinance explicitly prohibits licensed issuers from paying interest/yield to stablecoin holders, aligning with EU MiCAR and US GENIUS Act frameworks.",
+      "citation": "https://www.elegislation.gov.hk/hk/cap656"
+    }
+  ],
+  "events": [
+    {
+      "id": 32,
+      "timeline_id": 4,
+      "date": "6/6/2025",
+      "type": 2,
+      "title": "Commencement Notice",
+      "details": "Government publishes notice appointing 1 August 2025 as commencement date",
+      "citation": "https://www.info.gov.hk/gia/general/202506/06/P2025060600275.htm"
+    },
+    {
+      "id": 27,
+      "timeline_id": 4,
+      "date": "6/12/2024",
+      "type": 2,
+      "title": "First Gazetted",
+      "details": "Hong Kong government gazetted the Stablecoins Bill for first reading",
+      "citation": "https://www.info.gov.hk/gia/general/202412/06/P2024120500406.htm"
+    },
+    {
+      "id": 22,
+      "timeline_id": 4,
+      "date": "31/10/2022",
+      "type": 1,
+      "title": "Policy Foundation",
+      "details": "Hong Kong Government publishes Policy Statement on Development of Virtual Assets",
+      "citation": "https://gia.info.gov.hk/general/202210/31/P2022103000454_404805_1_1667173469522.pdf"
+    },
+    {
+      "id": 30,
+      "timeline_id": 4,
+      "date": "30/5/2025",
+      "type": 2,
+      "title": "Gazettal After Passage",
+      "details": "Bill gazetted as Stablecoins Ordinance following Legislative Council passage",
+      "citation": "https://egazette.gld.gov.hk/pdfjs/web/viewer.html?file=https%3A%2F%2Fegazette.gld.gov.hk%2Fos%2Fgazette%2F20252922%2Fes12025292217.pdf%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DZ2xkZ2F6ZXRfdXNlcg%253D%253D%252F20251103%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20251103T063650Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D300%26X-Amz-Signature%3D9db2df4db0407d61750829b71caa2f91bb3d3b0cc44e0abda0cafc1283b7c75f"
+    },
+    {
+      "id": 24,
+      "timeline_id": 4,
+      "date": "27/12/2023",
+      "type": 1,
+      "title": "Consultation Papers",
+      "details": "Joint HKMA and FSTB consultation papers on legislative proposals released",
+      "citation": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2023/12/20231227-4/"
+    },
+    {
+      "id": 31,
+      "timeline_id": 4,
+      "date": "26/5/2025",
+      "type": 2,
+      "title": "Consultation Launch",
+      "details": "HKMA releases Draft Guideline on Supervision of Licensed Stablecoin Issuers and AML/CFT Consultation Paper",
+      "citation": "https://www.hkma.gov.hk/media/eng/regulatory-resources/consultations/20250526_Consultation_on_Draft_Guideline_on_Supervision_of_Licensed_Stablecoin_Issuers.pdf"
+    },
+    {
+      "id": 29,
+      "timeline_id": 4,
+      "date": "21/5/2025",
+      "type": 3,
+      "title": "Legislative Passage",
+      "details": "Hong Kong Legislative Council passes the Stablecoins Bill",
+      "citation": "https://www.info.gov.hk/gia/general/202505/21/P2025052100374.htm"
+    },
+    {
+      "id": 28,
+      "timeline_id": 4,
+      "date": "18/12/2024",
+      "type": 1,
+      "title": "First Reading",
+      "details": "Bill introduced to Legislative Council for first reading",
+      "citation": "https://www.info.gov.hk/gia/general/202412/06/P2024120500406.htm"
+    },
+    {
+      "id": 26,
+      "timeline_id": 4,
+      "date": "17/7/2024",
+      "type": 2,
+      "title": "Legislative Proposal",
+      "details": "HKMA and FSTB publish July 2024 Legislative Proposal to Implement Regulatory Regime",
+      "citation": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2024/07/20240717-3/"
+    },
+    {
+      "id": 25,
+      "timeline_id": 4,
+      "date": "12/3/2024",
+      "type": 2,
+      "title": "Sandbox Launch",
+      "details": "HKMA launches stablecoin issuer sandbox to allow testing of business models",
+      "citation": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2024/03/20240312-4/"
+    },
+    {
+      "id": 23,
+      "timeline_id": 4,
+      "date": "12/1/2022",
+      "type": 1,
+      "title": "Initial Consultation",
+      "details": "HKMA publishes discussion paper on crypto-assets and stablecoins",
+      "citation": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2022/20220112e3a1.pdf"
+    },
+    {
+      "id": 34,
+      "timeline_id": 4,
+      "date": "1/8/2025",
+      "type": 3,
+      "title": "Stage changed",
+      "details": "Progressed to Live.",
+      "citation": null
+    },
+    {
+      "id": 33,
+      "timeline_id": 4,
+      "date": "1/8/2025",
+      "type": 3,
+      "title": "Implementation",
+      "details": "Stablecoins Ordinance comes into force; HKMA licensing regime becomes operative",
+      "citation": "https://www.elegislation.gov.hk/hk/cap656"
+    },
+    {
+      "id": 35,
+      "timeline_id": 4,
+      "date": "1/2/2026",
+      "type": 3,
+      "title": "Transition Deadline (approx.)",
+      "details": "Six-month transitional period for existing stablecoin issuers expires",
+      "citation": "https://www.elegislation.gov.hk/hk/cap656"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 52,
+      "name": "Anchorpoint",
+      "official_name": "Anchorpoint Financial Limited",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 53,
+      "name": "HSBC HK",
+      "official_name": "The Hongkong and Shanghai Banking Corporation Limited",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

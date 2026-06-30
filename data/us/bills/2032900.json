@@ -1,0 +1,141 @@
+{
+  "id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+  "legiscan_id": 2032900,
+  "state": "NY",
+  "bill_number": "S08214",
+  "title": "Prohibits certain public officials and their families from engaging in unlawful virtual currency business activities.",
+  "description": "Prohibits certain public officials and their families from engaging in unlawful virtual currency business activities.",
+  "summary": "This New York bill prohibits certain high-ranking state officials—including the governor, lieutenant governor, comptroller, and attorney general—as well as the U.S. president and their immediate family members from engaging in virtual currency business activities involving cryptocurrencies in which they have a financial interest. The law defines \"covered interests\" to include profiting from cryptocurrency sales, receiving compensation for endorsing cryptocurrencies, or owning 5% or more of a cryptocurrency's total supply. Violations carry civil penalties of up to $5,000 per day, or $50,000 per day if the violation is willful or knowing.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:39.423+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:25.83+00:00",
+  "note": null,
+  "change_hash": "74520a24dfa8774c117bf1c65076d4a8",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/S8214",
+  "legiscan_url": "https://legiscan.com/NY/bill/S08214/2025",
+  "last_action": "REFERRED TO ETHICS AND INTERNAL GOVERNANCE",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:53.850985+00:00",
+  "updated_at": "2026-03-25T02:03:28.386717+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Zellnor Myrie",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Patricia Fahy",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Brad Hoylman-Sigal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Robert Jackson",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Liz Krueger",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "John Liu",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Julia Salazar",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "afa0fe74-34c0-4491-b3cc-64b56b676f88",
+      "legiscan_people_id": null,
+      "name": "Luis Sepulveda",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Zellnor Myrie",
+  "sponsor_names": [
+    "Zellnor Myrie",
+    "Patricia Fahy",
+    "Brad Hoylman-Sigal",
+    "Robert Jackson",
+    "Liz Krueger",
+    "John Liu",
+    "Julia Salazar",
+    "Luis Sepulveda"
+  ]
+}

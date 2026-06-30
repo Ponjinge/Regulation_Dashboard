@@ -1,0 +1,79 @@
+{
+  "id": "c397cb44-72c3-4c4b-9f46-f23076fc7e2e",
+  "legiscan_id": 2078006,
+  "state": "NY",
+  "bill_number": "S08901",
+  "title": "Prohibits unlicensed activities of virtual currency businesses and establishes criminal penalties for such actions.",
+  "description": "Prohibits unlicensed activities of virtual currency businesses and establishes criminal penalties for such actions.",
+  "summary": "This bill prohibits individuals and businesses from operating virtual currency activities in New York without a license from the state Department of Financial Services. It establishes criminal penalties ranging from a Class A misdemeanor for unlicensed activity to Class C felonies for larger-scale operations, with enhanced penalties based on transaction volumes over specified periods ($25,000+ in 30 days or $250,000+ annually for Class E felony up to $1 million+ annually for Class C felony) or if the virtual currency involves criminal proceeds. The law takes effect immediately upon passage.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:25.485+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:11.678+00:00",
+  "note": null,
+  "change_hash": "8f6039afddd5e11bbaebe50c0d376be0",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/S8901",
+  "legiscan_url": "https://legiscan.com/NY/bill/S08901/2025",
+  "last_action": "REFERRED TO BANKS",
+  "last_action_date": "2026-01-14",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:00:03.61274+00:00",
+  "updated_at": "2026-03-25T02:02:57.838023+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c397cb44-72c3-4c4b-9f46-f23076fc7e2e",
+      "legiscan_people_id": null,
+      "name": "Zellnor Myrie",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Zellnor Myrie",
+  "sponsor_names": [
+    "Zellnor Myrie"
+  ]
+}

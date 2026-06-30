@@ -1,0 +1,113 @@
+{
+  "id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+  "legiscan_id": 2019429,
+  "state": "GA",
+  "bill_number": "HR905",
+  "title": "Education, Department of; implement a public awareness campaign for grade levels K-12 regarding blockchain, cryptocurrency, and Web3; encourage",
+  "description": "A RESOLUTION encouraging the Department of Education to implement a public awareness campaign for grade levels K-12 regarding blockchain, cryptocurrency, and Web3; and for other purposes.",
+  "summary": "This Georgia resolution encourages the state Department of Education to create a public awareness campaign about blockchain, cryptocurrency, and Web3 technologies for students in grades K-12. The campaign would educate young students about these emerging digital technologies and concepts. The resolution does not establish any mandatory requirements or prohibitions, but rather urges the department to undertake this educational initiative.",
+  "status": 1,
+  "stage": "Introduced",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:31.926+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:55:48.236+00:00",
+  "note": null,
+  "change_hash": "f09f0525a4b2d344ac0e2c673766515a",
+  "state_link": "https://www.legis.ga.gov/legislation/71986",
+  "legiscan_url": "https://legiscan.com/GA/bill/HR905/2025",
+  "last_action": "House Second Readers",
+  "last_action_date": "2026-01-12",
+  "session_id": 2167,
+  "bill_type": "R",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:04.229729+00:00",
+  "updated_at": "2026-03-25T02:03:04.576279+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Park Cannon",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Inga Willis",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Debra Bazemore",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Derrick Jackson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Mekyah McQueen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8c27fad6-9c81-4969-b4d9-0626a4fcc93c",
+      "legiscan_people_id": null,
+      "name": "Kim Schofield",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT"
+  ],
+  "category_slugs": [
+    "blockchain-dlt"
+  ],
+  "primary_sponsor": "Park Cannon",
+  "sponsor_names": [
+    "Park Cannon",
+    "Inga Willis",
+    "Debra Bazemore",
+    "Derrick Jackson",
+    "Mekyah McQueen",
+    "Kim Schofield"
+  ]
+}

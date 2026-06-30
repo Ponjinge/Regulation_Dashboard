@@ -1,0 +1,213 @@
+{
+  "id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+  "legiscan_id": 2079750,
+  "state": "WA",
+  "bill_number": "HB2515",
+  "title": "Addressing emerging large energy use facilities.",
+  "description": "Addressing emerging large energy use facilities.",
+  "summary": "This Washington state bill addresses regulations and requirements for large facilities that consume significant amounts of energy. The bill likely establishes new standards, permitting processes, or oversight mechanisms for energy-intensive operations to manage their power consumption and environmental impact. It would affect energy companies, industrial facilities, and relevant state agencies responsible for energy regulation and planning.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:24.936+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:50:11.645+00:00",
+  "note": null,
+  "change_hash": "3c6c8d7328633470cce8120bc88f2f9e",
+  "state_link": "https://app.leg.wa.gov/billsummary?BillNumber=2515&Year=2025&Initiative=false",
+  "legiscan_url": "https://legiscan.com/WA/bill/HB2515/2025",
+  "last_action": "By resolution, returned to House Rules Committee for third reading.",
+  "last_action_date": "2026-03-12",
+  "session_id": 2166,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:06:24.05029+00:00",
+  "updated_at": "2026-03-25T02:04:21.385673+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Beth Doglio",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Mary Fosse",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Gerry Pollet",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Nicole Macri",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Chipalo Street",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Julia Reed",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Sharon Wylie",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Chris Stearns",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Davina Duerr",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Cindy Ryu",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Liz Berry",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d534dd87-1897-496b-bd90-9b00c4f8e2eb",
+      "legiscan_people_id": null,
+      "name": "Shaun Scott",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy"
+  ],
+  "category_slugs": [
+    "mining-energy"
+  ],
+  "primary_sponsor": "Beth Doglio",
+  "sponsor_names": [
+    "Beth Doglio",
+    "Mary Fosse",
+    "Gerry Pollet",
+    "Nicole Macri",
+    "Chipalo Street",
+    "Julia Reed",
+    "Alex Ramel",
+    "Sharon Wylie",
+    "Chris Stearns",
+    "Davina Duerr",
+    "Lisa Parshley",
+    "Cindy Ryu",
+    "Tarra Simmons",
+    "Shelley Kloba",
+    "Liz Berry",
+    "Shaun Scott"
+  ]
+}

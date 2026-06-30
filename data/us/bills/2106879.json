@@ -1,0 +1,169 @@
+{
+  "id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+  "legiscan_id": 2106879,
+  "state": "MD",
+  "bill_number": "HB810",
+  "title": "Study to Evaluate Blockchain-Based Real Property Lease and Title Recordation and Verification",
+  "description": "Establishing the Blockchain-Based Real Property Title Pilot Program in the State Department of Assessments and Taxation to explore the use of blockchain technology for securely recording and verifying real property ownership and to assess its potential for use by law enforcement and courts in resolving real property disputes involving squatting.",
+  "summary": "This bill establishes a pilot program within Maryland's State Department of Assessments and Taxation to study how blockchain technology could be used to record and verify real property ownership more securely. The program will assess whether blockchain-based systems could help law enforcement and courts resolve real property disputes, particularly cases involving squatting. The legislation directs a state agency to explore and evaluate the potential benefits of this technology for property title management.",
+  "status": 3,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-16T14:00:58.791+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:47:56.826+00:00",
+  "note": null,
+  "change_hash": "c596914ae48ea90096af595e720cc5d6",
+  "state_link": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0810?ys=2026RS",
+  "legiscan_url": "https://legiscan.com/MD/bill/HB810/2026",
+  "last_action": "Passed Enrolled",
+  "last_action_date": "2026-04-09",
+  "session_id": 2240,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:02:20.611583+00:00",
+  "updated_at": "2026-04-16T14:00:58.814995+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Kym Taylor",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Adrian Boafo",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Derrick Coley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Scott Phillips",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Kent Roberson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Denise Roberts",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Deni Taveras",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Veronica Turner",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Greg Wims",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "541a2358-5c2e-420a-8179-8960d5ed8f0b",
+      "legiscan_people_id": null,
+      "name": "Jamila Woods",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Kym Taylor",
+  "sponsor_names": [
+    "Kym Taylor",
+    "Adrian Boafo",
+    "Derrick Coley",
+    "Scott Phillips",
+    "Kent Roberson",
+    "Denise Roberts",
+    "Deni Taveras",
+    "Veronica Turner",
+    "Greg Wims",
+    "Jamila Woods"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "80eb5320-1adf-42e4-8b8e-fc193be5e23a",
+  "legiscan_id": 2090551,
+  "state": "MI",
+  "bill_number": "HB5470",
+  "title": "Financial institutions: money transmitters; money transmitter license; subject virtual currency kiosk to. Amends sec. 3 of 2006 PA 250 (MCL 487.1003). TIE BAR WITH: HB 5469'26",
+  "description": "Financial institutions: money transmitters; money transmitter license; subject virtual currency kiosk to. Amends sec. 3 of 2006 PA 250 (MCL 487.1003). TIE BAR WITH: HB 5469'26",
+  "summary": "This Michigan bill amends state law governing money transmitters by subjecting virtual currency kiosks to the same licensing requirements and regulations as other money transmitter businesses. The legislation affects companies that operate cryptocurrency kiosks or similar virtual currency exchange services, requiring them to obtain proper licensing from the state. The bill is tied to companion legislation (HB 5469) and updates existing financial institution regulations to address the growing virtual currency industry.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:21.76+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:45.328+00:00",
+  "note": null,
+  "change_hash": "91be8f2898866eb2ce30eedde03ddd03",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5470",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB5470/2025",
+  "last_action": "Bill Electronically Reproduced 01/22/2026",
+  "last_action_date": "2026-01-27",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:57.042367+00:00",
+  "updated_at": "2026-03-25T02:05:06.981433+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "80eb5320-1adf-42e4-8b8e-fc193be5e23a",
+      "legiscan_people_id": null,
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "80eb5320-1adf-42e4-8b8e-fc193be5e23a",
+      "legiscan_people_id": null,
+      "name": "Joseph Aragona",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Mike McFall",
+  "sponsor_names": [
+    "Mike McFall",
+    "Joseph Aragona"
+  ]
+}

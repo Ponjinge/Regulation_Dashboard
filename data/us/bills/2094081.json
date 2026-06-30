@@ -1,0 +1,89 @@
+{
+  "id": "7ac1ea87-d793-46cb-b161-0460dc5e672d",
+  "legiscan_id": 2094081,
+  "state": "HI",
+  "bill_number": "SB3185",
+  "title": "Relating To Consumer Protection.",
+  "description": "Requires operators of digital asset kiosks to have requisite licenses or registrations; make annual reports to the Department of Commerce and Consumer Affairs; limit transaction amounts for new consumers; provide disclosures, receipts, and customer service contact information to all consumers; and cooperate with the Department of Commerce and Consumer Affairs and applicable law enforcement agencies in the investigation of fraudulent transactions. Authorizes the Department of Commerce and Consumer Affairs to investigate and take enforcement actions against operators. Extends joint liability to businesses or establishments wherein digital asset kiosks are located that are determined to have processed a fraudulent transaction or a transaction for which an operator is found to be liable.",
+  "summary": "This Hawaii bill requires operators of digital asset kiosks to obtain proper licenses or registrations, submit annual reports to the Department of Commerce and Consumer Affairs, and implement consumer protections including transaction limits for new users, disclosures, receipts, and customer service information. The Department gains authority to investigate operators and enforce compliance, while businesses or establishments housing these kiosks can be held jointly liable if fraudulent transactions are processed at their locations. The bill aims to increase oversight of digital asset kiosk operations and protect consumers from fraud.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:18.384+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:23.65+00:00",
+  "note": null,
+  "change_hash": "376e1de0eab8695d6d9b3c9473b154cc",
+  "state_link": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3185&year=2026",
+  "legiscan_url": "https://legiscan.com/HI/bill/SB3185/2026",
+  "last_action": "Referred to CPN/LBT, JDC/WAM.",
+  "last_action_date": "2026-02-02",
+  "session_id": 2245,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:54.777631+00:00",
+  "updated_at": "2026-03-25T02:05:06.645179+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "7ac1ea87-d793-46cb-b161-0460dc5e672d",
+      "legiscan_people_id": null,
+      "name": "Glenn Wakai",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "7ac1ea87-d793-46cb-b161-0460dc5e672d",
+      "legiscan_people_id": null,
+      "name": "Angus McKelvey",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Glenn Wakai",
+  "sponsor_names": [
+    "Glenn Wakai",
+    "Angus McKelvey"
+  ]
+}

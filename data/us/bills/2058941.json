@@ -1,0 +1,71 @@
+{
+  "id": "d54b66eb-8e58-4b18-abe2-4cade653af25",
+  "legiscan_id": 2058941,
+  "state": "WY",
+  "bill_number": "HB0017",
+  "title": "Select Committee on Blockchain and Emerging Technologies.",
+  "description": "AN ACT relating to the legislature; amending the name and duties of the select committee on blockchain, financial technology and digital innovation technology; amending the sponsorship authority of the select committee; making conforming amendments; and providing for an effective date.",
+  "summary": "This Wyoming legislation renames and restructures the state legislature's select committee on blockchain, financial technology and digital innovation technology to the Select Committee on Blockchain and Emerging Technologies. The bill updates the committee's duties and sponsorship authority to reflect its new focus on emerging technologies. The changes take effect on the date specified in the legislation.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:58.287+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:53.891+00:00",
+  "note": null,
+  "change_hash": "3b2e7728481c21d6817214afe3755ede",
+  "state_link": "https://www.wyoleg.gov/Legislation/2026/HB0017",
+  "legiscan_url": "https://legiscan.com/WY/bill/HB0017/2026",
+  "last_action": "3rd Reading:Failed 20-37-5-0-0",
+  "last_action_date": "2026-02-19",
+  "session_id": 2213,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:03:30.172159+00:00",
+  "updated_at": "2026-03-25T02:05:05.064599+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d54b66eb-8e58-4b18-abe2-4cade653af25",
+      "legiscan_people_id": null,
+      "name": "Blockchain, Financial Technology and Digital Innovation Technology",
+      "party": "",
+      "role": "Jnt",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Blockchain, Financial Technology and Digital Innovation Technology",
+  "sponsor_names": [
+    "Blockchain, Financial Technology and Digital Innovation Technology"
+  ]
+}

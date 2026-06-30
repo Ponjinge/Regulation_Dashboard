@@ -1,0 +1,71 @@
+{
+  "id": "b900e0a0-d17b-4b5a-9f43-ae589d288ac5",
+  "legiscan_id": 2081075,
+  "state": "OK",
+  "bill_number": "SB1915",
+  "title": "Money transmission; allowing Insurance Commissioner to require certain information for certain claim to exemption; requiring certain license to engage in business; allowing Commissioner to utilize Nationwide Multistate Licensing System. Effective date.",
+  "description": "Money transmission; allowing Insurance Commissioner to require certain information for certain claim to exemption; requiring certain license to engage in business; allowing Commissioner to utilize Nationwide Multistate Licensing System. Effective date.",
+  "summary": "This Oklahoma bill establishes licensing requirements for money transmission businesses and grants the Insurance Commissioner authority to require specific information from entities claiming exemptions from these requirements. The bill authorizes the Insurance Commissioner to utilize the Nationwide Multistate Licensing System for regulating money transmission activities. The legislation takes effect on a date specified within the bill.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:16.448+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:11.264+00:00",
+  "note": null,
+  "change_hash": "421b775261165a949284deeff735cfde",
+  "state_link": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb1915&Session=2600",
+  "legiscan_url": "https://legiscan.com/OK/bill/SB1915/2026",
+  "last_action": "Second Reading referred to Business and Insurance",
+  "last_action_date": "2026-02-03",
+  "session_id": 2219,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:43.60288+00:00",
+  "updated_at": "2026-03-25T02:04:57.68656+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b900e0a0-d17b-4b5a-9f43-ae589d288ac5",
+      "legiscan_people_id": null,
+      "name": "Aaron Reinhardt",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Aaron Reinhardt",
+  "sponsor_names": [
+    "Aaron Reinhardt"
+  ]
+}

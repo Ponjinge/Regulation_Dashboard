@@ -1,0 +1,369 @@
+{
+  "id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+  "legiscan_id": 2102864,
+  "state": "WI",
+  "bill_number": "AB968",
+  "title": "Virtual currency kiosks.",
+  "description": "An Act to create 217.12 of the statutes; Relating to: virtual currency kiosks.",
+  "summary": "This Wisconsin bill creates a new statute governing virtual currency kiosks, which are machines that allow users to buy, sell, or exchange digital currencies. The legislation establishes requirements and regulations for the operation and use of these kiosks within the state. The specific provisions of the law would apply to businesses operating virtual currency kiosks and individuals using these machines.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-13T14:06:28.161+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:48:15.407+00:00",
+  "note": null,
+  "change_hash": "951087ac50b22c6cb36f90cdbf1412c6",
+  "state_link": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab968",
+  "legiscan_url": "https://legiscan.com/WI/bill/AB968/2025",
+  "last_action": "Published 4-9-2026",
+  "last_action_date": "2026-04-09",
+  "session_id": 2197,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:56:28.385768+00:00",
+  "updated_at": "2026-04-13T14:06:28.184003+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Patrick Snyder",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Steve Doyle",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Rick Gundrum",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Todd Novak",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Paul Melotik",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Maureen McCarville",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Sequanna Taylor",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "David Armstrong",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Calvin Callahan",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Ben DeSmidt",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Barbara Dittrich",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Robert Donovan",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Joan Fitzgerald",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Brent Jacobson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Alex Joers",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Dean Kaufert",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Dan Knodl",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Rob Kreibich",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "David Murphy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Jeffrey Mursau",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Jerry O'Connor",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Sylvia Ortiz-Velez",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "William Penterman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Jim Piwowarczyk",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Christine Sinicki",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "John Spiros",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Lisa Subeck",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Randy Udell",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Jill Billings",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9c93ff95-cf62-4ea8-b79e-b40efaabfc97",
+      "legiscan_people_id": null,
+      "name": "Jesse James",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Patrick Snyder",
+  "sponsor_names": [
+    "Patrick Snyder",
+    "Steve Doyle",
+    "Rick Gundrum",
+    "Todd Novak",
+    "Paul Melotik",
+    "Maureen McCarville",
+    "Sequanna Taylor",
+    "David Armstrong",
+    "Calvin Callahan",
+    "Ben DeSmidt",
+    "Barbara Dittrich",
+    "Robert Donovan",
+    "Joan Fitzgerald",
+    "Brent Jacobson",
+    "Alex Joers",
+    "Dean Kaufert",
+    "Dan Knodl",
+    "Rob Kreibich",
+    "David Murphy",
+    "Jeffrey Mursau",
+    "Jerry O'Connor",
+    "Sylvia Ortiz-Velez",
+    "William Penterman",
+    "Jim Piwowarczyk",
+    "Christine Sinicki",
+    "John Spiros",
+    "Lisa Subeck",
+    "Randy Udell",
+    "Jill Billings",
+    "Jesse James"
+  ]
+}

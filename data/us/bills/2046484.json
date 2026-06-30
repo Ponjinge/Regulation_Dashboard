@@ -1,0 +1,109 @@
+{
+  "id": "e4d52836-affa-4573-9e35-1a63b8d26031",
+  "legiscan_id": 2046484,
+  "state": "FL",
+  "bill_number": "S0198",
+  "title": "Virtual Currency Kiosks",
+  "description": "Revising the definition of the term \"money services business\"; revising the requirements for certain rules adopted by the Financial Services Commission; revising the actions by money services businesses, authorized vendors, or affiliated parties which constitute grounds for disciplinary action; prohibiting persons from engaging in certain business unless they are registered or exempt from registration; prohibiting a virtual currency kiosk business from operating in this state without registering or renewing its registration, etc.",
+  "summary": "This Florida bill revises regulations for money services businesses and establishes new requirements for virtual currency kiosk operators. It prohibits virtual currency kiosk businesses from operating in the state unless they register or renew their registration with the state, and updates the grounds for disciplinary action against money services businesses and their affiliated parties. The bill also revises the definition of \"money services business\" and related rules enforced by the Financial Services Commission.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:51.477+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:19.721+00:00",
+  "note": null,
+  "change_hash": "3537195e9dfb56c1c0927ef6d08d020f",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/198",
+  "legiscan_url": "https://legiscan.com/FL/bill/S0198/2026",
+  "last_action": "Laid on Table, refer to CS/HB 505",
+  "last_action_date": "2026-02-25",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:44.18854+00:00",
+  "updated_at": "2026-03-25T02:03:08.890534+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "e4d52836-affa-4573-9e35-1a63b8d26031",
+      "legiscan_people_id": null,
+      "name": "Rules",
+      "party": "",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "e4d52836-affa-4573-9e35-1a63b8d26031",
+      "legiscan_people_id": null,
+      "name": "Banking and Insurance",
+      "party": "",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e4d52836-affa-4573-9e35-1a63b8d26031",
+      "legiscan_people_id": null,
+      "name": "Darryl Rouson",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "e4d52836-affa-4573-9e35-1a63b8d26031",
+      "legiscan_people_id": null,
+      "name": "Kristen Arrington",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Rules",
+  "sponsor_names": [
+    "Rules",
+    "Banking and Insurance",
+    "Darryl Rouson",
+    "Kristen Arrington"
+  ]
+}

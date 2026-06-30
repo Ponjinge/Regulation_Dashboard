@@ -1,0 +1,71 @@
+{
+  "id": "fb6d9a2a-dff4-46ca-81cc-5fd7534618de",
+  "legiscan_id": 2131122,
+  "state": "MN",
+  "bill_number": "HF4120",
+  "title": "Unclaimed property regulated, Revised Minnesota Unclaimed Property Act established, administrative rulemaking authorized, and money appropriated.",
+  "description": "Unclaimed property regulated, Revised Minnesota Unclaimed Property Act established, administrative rulemaking authorized, and money appropriated.",
+  "summary": "This bill establishes a revised Minnesota Unclaimed Property Act to regulate how unclaimed property is handled within the state. The legislation authorizes state agencies to create administrative rules to implement the new requirements and appropriates funding to support these efforts. The bill affects businesses, financial institutions, and individuals by setting new standards for managing and reporting unclaimed property holdings.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-25T02:41:34.534+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:51:00.311+00:00",
+  "note": null,
+  "change_hash": "ac9e92a63bdd5ba4681138a0eaaf6efa",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4120/",
+  "legiscan_url": "https://legiscan.com/MN/bill/HF4120/2025",
+  "last_action": "Introduction and first reading, referred to Commerce Finance and Policy",
+  "last_action_date": "2026-03-09",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:31.419109+00:00",
+  "updated_at": "2026-03-25T02:41:34.850163+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "fb6d9a2a-dff4-46ca-81cc-5fd7534618de",
+      "legiscan_people_id": null,
+      "name": "Erin Koegel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Erin Koegel",
+  "sponsor_names": [
+    "Erin Koegel"
+  ]
+}

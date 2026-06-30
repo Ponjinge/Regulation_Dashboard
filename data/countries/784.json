@@ -1,0 +1,155 @@
+{
+  "table_summary": {
+    "id": 784,
+    "name": "United Arab Emirates (the)",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "\"A Payment Token whose value is denominated in Dirham (AED), or denominated by reference to the value of another Payment Token whose value is denominated in Dirham (AED)\" (Dirham Payment Tokens permitted). Foreign Currency-denominated Payment Tokens are also permitted. Both require proper Reserve of Assets backing at par value.",
+    "crypto_backed": 1,
+    "crypto_alert": "Crypto-backed stablecoins effectively prohibited as PTSR requires full fiat currency reserves for all Payment Tokens.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not specifically addressed in the PTSR or any identified, current UAE stablecoin framework. A draft regulation \"Regulation Concertining Security Tokens and Commodity Tokens Contracts\" has been released to the public for consultation.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are explicitly prohibited under both the CBUAE PTSR and the FSRA/ADGM regulatory framework.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Allowed",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 784,
+  "url": "https://tracker.stride.sc/country.html?id=784",
+  "detail": {
+    "id": 784,
+    "name": "United Arab Emirates (the)",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "\"A Payment Token whose value is denominated in Dirham (AED), or denominated by reference to the value of another Payment Token whose value is denominated in Dirham (AED)\" (Dirham Payment Tokens permitted). Foreign Currency-denominated Payment Tokens are also permitted. Both require proper Reserve of Assets backing at par value.",
+    "crypto_backed": 1,
+    "crypto_alert": "Crypto-backed stablecoins effectively prohibited as PTSR requires full fiat currency reserves for all Payment Tokens.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity-backed stablecoins are not specifically addressed in the PTSR or any identified, current UAE stablecoin framework. A draft regulation \"Regulation Concertining Security Tokens and Commodity Tokens Contracts\" has been released to the public for consultation.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are explicitly prohibited under both the CBUAE PTSR and the FSRA/ADGM regulatory framework.",
+    "description": "Licensed issuers must maintain full fiat-currency reserves (100% or 50% plus UAE government bonds for subsidiary issuers), conduct monthly external audits, publish White Papers, and redeem at par on demand. Only Dirham-denominated and Foreign Currency Payment Tokens are permitted; algorithmic and privacy tokens are banned entirely. Oversight is split: the Virtual Assets Regulatory Authority (VARA) in Dubai, the ADGM Financial Services Regulatory Authority in Abu Dhabi, and the Central Bank for payments and monetary issues. Stablecoins are allowed but subject to strict licensing, reserve, and transparency rules.",
+    "regulator_name": "Central Bank of the UAE (CBUAE); Virtual Assets Regulatory Authority (VARA) in Dubai; the ADGM Financial Services Regulatory Authority (FSRA) in Abu Dhabi",
+    "regulator_description": "The CBUAE is the federal regulatory authority responsible for licensing and supervising Payment Token Service Providers (issuers, custodians, conversion providers). Oversees safety, soundness, consumer protection, and AML/CFT compliance for digital payment services in the UAE.\nVARA is a public corporation established under Dubai law to regulate and supervise virtual asset services in the Emirate of Dubai. Affiliated with the Dubai World Trade Centre (DWTC) Authority, VARA serves as the competent authority for licensing and overseeing virtual asset service providers, platforms, and related activities.\nThe Financial Services Regulatory Authority (FSRA) is the independent regulator of Abu Dhabi Global Market (ADGM). It oversees and enforces financial services regulations in ADGM, including rules for digital assets and stablecoins. The FSRA sets standards for market integrity, consumer protection, and international compliance within the ADGM financial free zone.\n",
+    "sponsor_issuer_id": null,
+    "currency": "AED",
+    "l_classification_name": "Payment Tokens",
+    "l_issuer_entity_type": "Licensed Payment Token Service Providers by the CBUAE",
+    "l_capital_requirements": "- Issuers need a minimum initial capital of AED 15 million\n- Variable components like 0.5-2% of outstanding token value also needed\n- Net liquid assets must exceed 1.2x monthly operating expenses",
+    "l_backing_reserve": "- Full 1:1 reserve backing is mandatory using high-quality liquid assets in the same currency as the token\n- Reserve must be held in segregated, bankruptcy-remote accounts\n- Non-bank issuers require 100% cash in UAE escrow\n- Bank-owned subsidiaries can use 50% cash & 50% UAE government bonds or CBUAE bills\n- Monthly independent attestations and external audits required to verify reserves",
+    "l_report_whitepaper": "- Issuers must publish a regulator-approved whitepaper detailing stability mechanisms, redemption procedures, risks, reserves, and smart contract audits\n- Monthly reserve attestations and annual/full external audits are required",
+    "l_redemption_speed": "Redemption must occur at par value without delay with timelines being around T+1 (VARA), T+2 (FSRA), or within 5 businesses days in some frameworks. ",
+    "l_foreign_issuers": "Foreign fiat-referenced tokens (FRTs) are permitted if they meet FRSA acceptance criteria and require local incorporation.",
+    "l_requirements": "- Maintain full fiat-currency reserves (100% or 50% plus UAE government bonds for subsidiary issuers)\n- Conduct monthly external audits\n- Publish whitepapers\n- Redeem at par on demand\n- Only Dirham-denominated and Foreign Currency Payment Tokens are permitted\n- Backing requires proper Reserve of Assets",
+    "s_issuer_entity_type": "Licensed Entities or VASPs",
+    "s_minimum_capital": "AED 15 million or about $4 million",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Monthly",
+    "s_whitepaper_reportreport_plan": "Whitepaper",
+    "s_redemption_speed": "T+3",
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 4,
+    "stablecoins_currency_count": 3,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Allowed",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 57,
+      "country_id": 784,
+      "title": "Guidance on Regulation of Virtual Asset Activities in ADGM (Updated 2025)",
+      "enacted_date": "2025-06-10",
+      "description": "Establishes legal framework for digital assets in Abu Dhabi Global Market, including stablecoins, treating them as regulated financial instruments.\nSummary of ADGM Stablecoins Regulation:\n* ADGM (Abu Dhabi Global Market) has a dedicated framework for \"Fiat-Referenced Tokens\" (FRTs), a specific type of stablecoin.\n* An FRT is defined as a digital asset backed 1:1 by a single fiat currency and redeemable upon demand at its issuer for that fiat.\n* Only \"Accepted FRTs\" (FSRA-approved) can be used in regulated activities in ADGM; any use of FRTs requires compliance with special rules and guidance in the ADGM regulatory code (notably Chapters 17 and 19A of COBS).\n* Stablecoins not backed by fiat (e.g., crypto-backed, commodity-backed, algorithmic) are not automatically permitted, as the FSRA requires those seeking to issue or use such assets to contact the regulator for specific guidance and potential case-by-case treatment.\n* The FSRA recognizes that \"stablecoin\" is a broad, international term, but only those tokens meeting its strict \"FRT\" definition have a defined regulatory pathway in ADGM.\n* The framework is live and enforced, and entities dealing in stablecoins must ensure their tokens fit the compliant criteria or seek individualized approval from the FSRA.",
+      "citation": "https://en.adgm.thomsonreuters.com/rulebook/guidance-regulation-digital-securities-activities-adgm-24-february-2020"
+    },
+    {
+      "id": 58,
+      "country_id": 784,
+      "title": "Law No. (4) of 2022 - VARA",
+      "enacted_date": "2022-03-09",
+      "description": "Creates VARA, granting it authority to license and supervise virtual asset activities, including stablecoin issuance and exchange in Dubai (excluding DIFC). \nVARA does not establish a dedicated stablecoin regulatory framework. Instead, stablecoins fall under VARA's discretionary authority to classify and regulate virtual assets as service providers and activities.\n\nSummary of Stablecoins Regulation under VARA:\n* VARA has no statutory definition or classification of stablecoins in Law No. (4) of 2022. Stablecoin treatment is determined through VARA's implementing resolutions, which are published on its website with binding legal force.\n* All stablecoin activities (issuance, trading, custodial services, exchange) require a VARA permit. Service providers must obtain approval before conducting business in Dubai.\n* VARA maintains discretionary authority to classify any virtual asset, including stablecoins of any type (fiat-backed, crypto-backed, commodity-backed, or algorithmic), and can add specific requirements or prohibitions through resolutions at any time.\n* The regulator has not publicly issued stablecoin-specific guidance distinguishing between fiat-backed, crypto-backed, commodity-backed, or algorithmic types. Entities seeking clarity on specific stablecoin models are required to contact VARA directly for regulatory guidance and case-by-case assessment.\n* VARA retains the power to suspend or cease dealings in any virtual asset, including stablecoins, if public interest is threatened, without requiring prior statutory amendment.\n* The regulatory approach is activity-focused rather than asset-focused. Compliance requirements are determined by VARA's discretionary resolutions, not by pre-defined stablecoin categories in legislation.\n* Entities dealing in stablecoins must obtain VARA permits and comply with all applicable resolutions; non-compliant or unapproved stablecoin activities may be subject to enforcement action, fines, or permit revocation.",
+      "citation": "https://dlp.dubai.gov.ae/Legislation%20Reference/2022/Law%20No.%20(4)%20of%202022%20Regulating%20Virtual%20Assets.html"
+    },
+    {
+      "id": 59,
+      "country_id": 784,
+      "title": "Central Bank of the UAE - Stored Value Facilities Regulation",
+      "enacted_date": "2020-11-15",
+      "description": "Provides rules for e-money and stored value facilities, applicable to fiat-backed stablecoins operating as payment instruments.",
+      "citation": "https://rulebook.centralbank.ae/en/rulebook/payment-token-services-regulation"
+    }
+  ],
+  "events": [],
+  "issuers": [
+    {
+      "id": 38,
+      "name": "AED Stablecoin",
+      "official_name": "AED Stablecoin LLC – S.P.C (Special Purpose Company)",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 1,
+      "name": "Circle",
+      "official_name": "Circle Internet Group, Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 46,
+      "name": "DDSC",
+      "official_name": "DDSC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 4,
+      "name": "Paxos",
+      "official_name": "Paxos Holdings LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 35,
+      "name": "Sygnum Bank",
+      "official_name": "Sygnum Bank AG",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 11,
+      "name": "Tether",
+      "official_name": "Tether Holdings Limited",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 41,
+      "name": "Universal Digital",
+      "official_name": "Universal Digital Intl Limited",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 37,
+      "name": "Zand Trust",
+      "official_name": "Zand Trust L.L.C. S.O.C. (Special Organization Company)",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

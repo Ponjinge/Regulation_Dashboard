@@ -1,0 +1,63 @@
+{
+  "id": "f2c5e4a2-0849-4c75-95ab-94b5ead25336",
+  "legiscan_id": 2121034,
+  "state": "WV",
+  "bill_number": "SB1030",
+  "title": "Creating Decentralized Unincorporated Nonprofit Association Act",
+  "description": "The purpose of this bill is to make decentralized unincorporated nonprofit associations a recognized legal entity in the state and create the Decentralized Unincorporated Nonprofit Association Act.",
+  "summary": "This West Virginia bill establishes decentralized unincorporated nonprofit associations as a recognized legal entity within the state by creating the Decentralized Unincorporated Nonprofit Association Act. The legislation would allow nonprofit organizations to operate in a decentralized structure without formal incorporation, providing a new legal framework for how nonprofits can be formed and governed. This change would affect nonprofits and individuals seeking to establish charitable or mission-driven organizations in West Virginia.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:56.385+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:52:45.299+00:00",
+  "note": null,
+  "change_hash": "7f3e647d76af531f315a5cbbf8fbed50",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1030&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB1030/2026",
+  "last_action": "To Judiciary",
+  "last_action_date": "2026-02-20",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:57:45.204633+00:00",
+  "updated_at": "2026-03-25T02:05:05.654797+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f2c5e4a2-0849-4c75-95ab-94b5ead25336",
+      "legiscan_people_id": null,
+      "name": "Christopher Rose",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Christopher Rose",
+  "sponsor_names": [
+    "Christopher Rose"
+  ]
+}

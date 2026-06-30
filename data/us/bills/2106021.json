@@ -1,0 +1,119 @@
+{
+  "id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+  "legiscan_id": 2106021,
+  "state": "TN",
+  "bill_number": "HB2505",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 8; Title 12; Title 13; Title 29; Title 39; Title 45; Title 47 and Title 67, relative to virtual currency kiosks.",
+  "description": "As introduced, makes it a class A misdemeanor for a virtual kiosk operator or other person to knowingly install or allow installation of, permit, place, or otherwise operate a virtual currency kiosk in this state. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 8; Title 12; Title 13; Title 29; Title 39; Title 45; Title 47 and Title 67.",
+  "summary": "This bill prohibits virtual currency kiosk operators and other individuals from knowingly installing, operating, or permitting the operation of virtual currency kiosks in Tennessee, establishing this as a Class A misdemeanor offense. The prohibition applies to anyone involved in placing or otherwise operating such kiosks within the state. The bill amends multiple sections of Tennessee law across various titles to implement and enforce this restriction on virtual currency kiosk operations.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-01T14:50:23.615+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:47:45.318+00:00",
+  "note": null,
+  "change_hash": "0a27f6c00a51efdf977fe0f4bbe1862f",
+  "state_link": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2505&ga=114",
+  "legiscan_url": "https://legiscan.com/TN/bill/HB2505/2025",
+  "last_action": "Effective date(s) 07/01/2026",
+  "last_action_date": "2026-04-23",
+  "session_id": 2161,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:20.542217+00:00",
+  "updated_at": "2026-05-01T14:50:23.641982+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+      "legiscan_people_id": null,
+      "name": "Cameron Sexton",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+      "legiscan_people_id": null,
+      "name": "Jay Reedy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+      "legiscan_people_id": null,
+      "name": "William Lamberth",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+      "legiscan_people_id": null,
+      "name": "Brock Martin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "415fb74b-a926-44e0-8234-86ae846f65fd",
+      "legiscan_people_id": null,
+      "name": "Chris Todd",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Cameron Sexton",
+  "sponsor_names": [
+    "Cameron Sexton",
+    "Jay Reedy",
+    "William Lamberth",
+    "Brock Martin",
+    "Chris Todd"
+  ]
+}

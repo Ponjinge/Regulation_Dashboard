@@ -1,0 +1,79 @@
+{
+  "id": "ba29e936-6ee1-4847-b006-474165729ed0",
+  "legiscan_id": 2075631,
+  "state": "NJ",
+  "bill_number": "S2957",
+  "title": "Establishes \"Virtual Currency Kiosk Consumer Protection Act.\"",
+  "description": "Establishes \"Virtual Currency Kiosk Consumer Protection Act.\"",
+  "summary": "This bill establishes consumer protection requirements for virtual currency kiosk operators in New Jersey, including standardized disclosures about risks, account terms, and transaction details. Virtual currency kiosk operators must provide customers with warnings about irreversible transactions, use blockchain analytics to prevent fraud, and maintain records demonstrating compliance with the law, while the Department of Banking and Insurance oversees enforcement. The bill requires operators to disclose material risks such as lack of government backing, transaction irreversibility, price volatility, and cybersecurity threats before customers conduct transactions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:28.227+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:30.376+00:00",
+  "note": null,
+  "change_hash": "1bd2600f7d52e9692dfb5854e8da6ac7",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/S2957",
+  "legiscan_url": "https://legiscan.com/NJ/bill/S2957/2026",
+  "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:00.795055+00:00",
+  "updated_at": "2026-03-25T02:03:03.509512+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ba29e936-6ee1-4847-b006-474165729ed0",
+      "legiscan_people_id": null,
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Raj Mukherji",
+  "sponsor_names": [
+    "Raj Mukherji"
+  ]
+}

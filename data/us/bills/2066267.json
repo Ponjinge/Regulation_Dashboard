@@ -1,0 +1,71 @@
+{
+  "id": "2a86094c-7872-46ab-9f68-f58c32b54e6d",
+  "legiscan_id": 2066267,
+  "state": "MO",
+  "bill_number": "SB1510",
+  "title": "Modifies the Virtual Currency Kiosk Consumer Protection Act",
+  "description": "Modifies the Virtual Currency Kiosk Consumer Protection Act",
+  "summary": "This bill modifies Missouri's existing Virtual Currency Kiosk Consumer Protection Act, which establishes rules governing virtual currency kiosks—machines that allow people to buy and sell digital currencies. While the specific modifications are not detailed in the provided description, the bill affects operators of virtual currency kiosks and consumers who use these machines. The changes likely adjust consumer protections, operational requirements, or regulations for businesses offering virtual currency exchange services through kiosks.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:09.013+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:45.794+00:00",
+  "note": null,
+  "change_hash": "bb9543ccc9c4a9675c0f4dc5783293a2",
+  "state_link": "https://www.senate.mo.gov/BillTracking/Bills/BillList?billId=74595&year=2026&billPrefix=SB&billSuffix=1510&handler=Actions",
+  "legiscan_url": "https://legiscan.com/MO/bill/SB1510/2026",
+  "last_action": "Second Read and Referred S Insurance and Banking Committee",
+  "last_action_date": "2026-02-05",
+  "session_id": 2239,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:54:48.685683+00:00",
+  "updated_at": "2026-03-25T02:03:02.016765+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2a86094c-7872-46ab-9f68-f58c32b54e6d",
+      "legiscan_people_id": null,
+      "name": "Mike Henderson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Mike Henderson",
+  "sponsor_names": [
+    "Mike Henderson"
+  ]
+}

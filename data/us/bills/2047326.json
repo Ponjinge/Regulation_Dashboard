@@ -1,0 +1,211 @@
+{
+  "id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+  "legiscan_id": 2047326,
+  "state": "US",
+  "bill_number": "SR466",
+  "title": "A resolution condemning President Trump's pardoning of Binance founder Changpeng Zhao, who had violated United States anti-money laundering laws, and calling for Congress to use its authority to stop this form of corruption.",
+  "description": "A resolution condemning President Trump's pardoning of Binance founder Changpeng Zhao, who had violated United States anti-money laundering laws, and calling for Congress to use its authority to stop this form of corruption.",
+  "summary": "This resolution expresses disapproval of President Trump's pardon of Binance founder Changpeng Zhao, who pleaded guilty to violating U.S. anti-money laundering laws. The resolution calls on Congress to use its authority to prevent similar pardons in the future and to address what it characterizes as corruption resulting from the presidential pardon.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:49.868+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:57:28.422+00:00",
+  "note": null,
+  "change_hash": "5dba115a63e40a8b72260d0452d8f06c",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-resolution/466/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SR466/2025",
+  "last_action": "Referred to the Committee on the Judiciary. (text: CR S7733)",
+  "last_action_date": "2025-10-23",
+  "session_id": 2199,
+  "bill_type": "R",
+  "body": "S",
+  "created_at": "2026-03-24T21:03:55.261265+00:00",
+  "updated_at": "2026-03-25T02:03:54.541159+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Adam Schiff",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Christopher Murphy",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Mazie Hirono",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Elissa Slotkin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Kirsten Gillibrand",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Richard Blumenthal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Andy Kim",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Angela Alsobrooks",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Catherine Cortez Masto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Jack Reed",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "John Hickenlooper",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Ruben Gallego",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2adb9b52-4efd-4a36-9710-b87dcbd554a2",
+      "legiscan_people_id": null,
+      "name": "Lisa Rochester",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Elizabeth Warren",
+  "sponsor_names": [
+    "Elizabeth Warren",
+    "Adam Schiff",
+    "Jeff Merkley",
+    "Christopher Murphy",
+    "Mazie Hirono",
+    "Elissa Slotkin",
+    "Kirsten Gillibrand",
+    "Richard Blumenthal",
+    "Andy Kim",
+    "Angela Alsobrooks",
+    "Catherine Cortez Masto",
+    "Jack Reed",
+    "John Hickenlooper",
+    "Ruben Gallego",
+    "Lisa Rochester"
+  ]
+}

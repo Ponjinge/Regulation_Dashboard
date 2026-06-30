@@ -1,0 +1,145 @@
+{
+  "id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+  "legiscan_id": 2055924,
+  "state": "IN",
+  "bill_number": "HB1042",
+  "title": "Regulation and investment of cryptocurrency.",
+  "description": "$1f",
+  "summary": "This Indiana bill expands cryptocurrency investment options and protects digital asset use by requiring state retirement plans to offer cryptocurrency investment accounts and prohibiting most local government agencies from restricting individuals' and businesses' ability to accept digital assets as payment, maintain digital asset custody, or operate cryptocurrency mining operations. The bill prevents counties, municipalities, and townships from imposing zoning restrictions or noise regulations on digital asset mining businesses that don't apply to comparable industries, and clarifies that software for transferring digital assets without custodial oversight does not require money transmitter licensing. Additionally, the bill limits courts' ability to compel disclosure of digital asset private keys unless other evidence is insufficient.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:43.141+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:51:36.022+00:00",
+  "note": null,
+  "change_hash": "712fa36272afc42d23b9ca3cf84fea8f",
+  "state_link": "https://iga.in.gov/legislative/2026/bills/house/1042/details",
+  "legiscan_url": "https://legiscan.com/IN/bill/HB1042/2026",
+  "last_action": "Public Law 49",
+  "last_action_date": "2026-03-03",
+  "session_id": 2234,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:43.973344+00:00",
+  "updated_at": "2026-03-25T02:08:31.180664+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Kyle Pierce",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Jake Teshka",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Christopher Judy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Heath VanNatter",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Kyle Walker",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4df53907-08d0-4f12-bd7f-014a481ed42f",
+      "legiscan_people_id": null,
+      "name": "Scott Baldwin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Mining & Energy",
+    "Money Transmission",
+    "Payments & Commerce",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "mining-energy",
+    "money-transmission",
+    "payments-commerce",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Kyle Pierce",
+  "sponsor_names": [
+    "Kyle Pierce",
+    "Jake Teshka",
+    "Christopher Judy",
+    "Heath VanNatter",
+    "Kyle Walker",
+    "Scott Baldwin"
+  ]
+}

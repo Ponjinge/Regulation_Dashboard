@@ -1,0 +1,81 @@
+{
+  "id": "23f2684d-3fb9-4a41-b90e-c9bd89f1a9f9",
+  "legiscan_id": 2114008,
+  "state": "IA",
+  "bill_number": "HF2391",
+  "title": "A bill for an act relating to water usage reporting requirements for large water use facilities.",
+  "description": "A bill for an act relating to water usage reporting requirements for large water use facilities.",
+  "summary": "This bill establishes annual water usage reporting requirements for large water use facilities in Iowa, defined as facilities using 25,000 or more gallons of water per day that operate in data processing, ethyl alcohol manufacturing, or cryptocurrency mining. Affected facilities must submit detailed reports to the Department of Natural Resources by March 31 each year documenting their water usage from the previous year.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:05.082+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:24.773+00:00",
+  "note": null,
+  "change_hash": "8b49a03e0b1fa119cbc164d668559e22",
+  "state_link": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HF2391",
+  "legiscan_url": "https://legiscan.com/IA/bill/HF2391/2025",
+  "last_action": "Introduced, referred to Commerce. H.J. 256.",
+  "last_action_date": "2026-02-11",
+  "session_id": 2177,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:58:39.001749+00:00",
+  "updated_at": "2026-03-25T02:04:13.728681+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "23f2684d-3fb9-4a41-b90e-c9bd89f1a9f9",
+      "legiscan_people_id": null,
+      "name": "Ken Croken",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "23f2684d-3fb9-4a41-b90e-c9bd89f1a9f9",
+      "legiscan_people_id": null,
+      "name": "Elinor Levin",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ken Croken",
+  "sponsor_names": [
+    "Ken Croken",
+    "Elinor Levin"
+  ]
+}

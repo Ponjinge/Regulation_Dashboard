@@ -1,0 +1,32 @@
+{
+  "source": "https://tracker.stride.sc",
+  "scraped_at": "2026-05-18T03:27:17.234928+00:00",
+  "api_endpoints": {
+    "table": "https://tracker.stride.sc/api/countries/table",
+    "country": "https://tracker.stride.sc/api/countries/{id}",
+    "laws": "https://tracker.stride.sc/api/laws/{id}",
+    "events": "https://tracker.stride.sc/api/events/country/{id}",
+    "issuers": "https://tracker.stride.sc/api/issuers/country/{id}"
+  },
+  "id_source": "tracker",
+  "id_resolution": "IDs from GET /api/countries/list (authoritative, no wasted requests)",
+  "id_note": "Country IDs are ISO 3166-1 numeric codes (e.g. 250=France, 840=United States).",
+  "counts": {
+    "table_rows": 203,
+    "ids_requested": 203,
+    "countries_with_detail": 203,
+    "ids_not_found": 0,
+    "errors": 0
+  },
+  "stage_labels": {
+    "3": "Live",
+    "2": "Proposed",
+    "1": "Draft",
+    "0": "No Framework/Banned"
+  },
+  "permit_labels": {
+    "0": "Prohibited",
+    "1": "Allowed",
+    "2": "Unspecified"
+  }
+}

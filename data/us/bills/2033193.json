@@ -1,0 +1,281 @@
+{
+  "id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+  "legiscan_id": 2033193,
+  "state": "US",
+  "bill_number": "HB3573",
+  "title": "Stop TRUMP in Crypto Act of 2025 Stop Trading, Retention, and Unfair Market Payoffs in Crypto Act of 2025",
+  "description": "To establish certain digital asset prohibitions with respect to elected Government officials, and for other purposes.",
+  "summary": "This bill establishes prohibitions on digital asset ownership and trading for elected government officials. The legislation aims to prevent elected officials from engaging in cryptocurrency transactions and holdings that could create conflicts of interest or unfair market advantages. The bill applies to federal elected officials and sets restrictions on their participation in the digital asset market.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:13.101+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:59:35.564+00:00",
+  "note": null,
+  "change_hash": "c75cc04f2ea3f59b0fc370a0cc7dc3b9",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/3573/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB3573/2025",
+  "last_action": "Referred to the House Committee on Financial Services.",
+  "last_action_date": "2025-05-21",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:56.988635+00:00",
+  "updated_at": "2026-03-25T02:04:32.169799+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Maxine Waters",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Bill Foster",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Joyce Beatty",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Nydia Velazquez",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Stephen Lynch",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Al Green",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Sylvia Garcia",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Brad Sherman",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Emanuel Cleaver",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Cleo Fields",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Juan Vargas",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Ritchie Torres",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Sean Casten",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Gregory Meeks",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Brittany Pettersen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Nikema Williams",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Jimmy Panetta",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Andre Carson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Mike Levin",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Pramila Jayapal",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ea4a3b5b-7be9-46ba-b484-d2bf3a5e14b0",
+      "legiscan_people_id": null,
+      "name": "Greg Casar",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Maxine Waters",
+  "sponsor_names": [
+    "Maxine Waters",
+    "Bill Foster",
+    "Rashida Tlaib",
+    "Joyce Beatty",
+    "Nydia Velazquez",
+    "Stephen Lynch",
+    "Al Green",
+    "Sylvia Garcia",
+    "Brad Sherman",
+    "Emanuel Cleaver",
+    "Cleo Fields",
+    "Juan Vargas",
+    "Ritchie Torres",
+    "Sean Casten",
+    "Gregory Meeks",
+    "Brittany Pettersen",
+    "Nikema Williams",
+    "Jimmy Panetta",
+    "Andre Carson",
+    "Mike Levin",
+    "Pramila Jayapal",
+    "Greg Casar"
+  ]
+}

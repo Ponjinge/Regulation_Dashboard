@@ -1,0 +1,79 @@
+{
+  "id": "8e846664-94e4-4251-ac45-641cf8af76d0",
+  "legiscan_id": 2000378,
+  "state": "US",
+  "bill_number": "HR211",
+  "title": "Providing for consideration of the joint resolution (H.J. Res. 25) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\"; providing for consideration of the bill (H.R. 1156) to amend the CARES Act to extend the statute of limitations for fraud under certain unemployment programs, and for other purposes; providing for consideration of the bill (H.R. 1968) making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes; and for other purposes.",
+  "description": "Providing for consideration of the joint resolution (H.J. Res. 25) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\"; providing for consideration of the bill (H.R. 1156) to amend the CARES Act to extend the statute of limitations for fraud under certain unemployment programs, and for other purposes; providing for consideration of the bill (H.R. 1968) making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes; and for other purposes.",
+  "summary": "This procedural measure allows Congress to consider three separate pieces of legislation: a resolution to reject an IRS rule requiring brokers to report gross proceeds from digital asset sales; a bill to extend the statute of limitations for prosecuting fraud related to certain unemployment programs under the CARES Act; and a continuing appropriations bill to fund federal government operations through September 30, 2025. The measure affects the IRS, federal agencies receiving appropriations, cryptocurrency brokers, and individuals involved in digital asset transactions or unemployment benefit fraud cases.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:55.922+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:05.795+00:00",
+  "note": null,
+  "change_hash": "63abb6d250e754b42783f6b72b1803d9",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-resolution/211/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HR211/2025",
+  "last_action": "Pursuant to the provisions of H.Res. 707, H.Res. 211 is amended.",
+  "last_action_date": "2025-09-16",
+  "session_id": 2199,
+  "bill_type": "R",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:50.012958+00:00",
+  "updated_at": "2026-03-25T02:03:03.171243+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8e846664-94e4-4251-ac45-641cf8af76d0",
+      "legiscan_people_id": null,
+      "name": "Michelle Fischbach",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Michelle Fischbach",
+  "sponsor_names": [
+    "Michelle Fischbach"
+  ]
+}

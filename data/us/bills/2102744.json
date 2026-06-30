@@ -1,0 +1,103 @@
+{
+  "id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+  "legiscan_id": 2102744,
+  "state": "RI",
+  "bill_number": "S2361",
+  "title": "Imposes a wealth tax on Rhode Island individuals and entities at a rate of one percent (1%) of worldwide wealth.",
+  "description": "TAXATION -- WEALTH TAX - Imposes a wealth tax on Rhode Island individuals and entities at a rate of one percent (1%) of worldwide wealth.",
+  "summary": "This Rhode Island bill would establish a one percent wealth tax on individuals and entities in the state, applied to their worldwide assets. The tax would affect Rhode Island residents and businesses with significant wealth holdings. The measure aims to generate state revenue by taxing total wealth rather than income or transactions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-04T17:01:15.509+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:30.767+00:00",
+  "note": null,
+  "change_hash": "d56a35468152143a51bfccb1f7beda86",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/S2361/2026",
+  "last_action": "Committee recommended measure be held for further study",
+  "last_action_date": "2026-04-30",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:05:41.613571+00:00",
+  "updated_at": "2026-05-04T17:01:15.529311+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+      "legiscan_people_id": null,
+      "name": "Tiara Mack",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+      "legiscan_people_id": null,
+      "name": "Jonathon Acosta",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+      "legiscan_people_id": null,
+      "name": "Alana DiMario",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+      "legiscan_people_id": null,
+      "name": "Melissa Murray",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eeaf1b49-096a-418b-9445-1852ccf96123",
+      "legiscan_people_id": null,
+      "name": "Pamela Lauria",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Tiara Mack",
+  "sponsor_names": [
+    "Tiara Mack",
+    "Jonathon Acosta",
+    "Alana DiMario",
+    "Melissa Murray",
+    "Pamela Lauria"
+  ]
+}

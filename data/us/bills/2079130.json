@@ -1,0 +1,71 @@
+{
+  "id": "34fbed08-6c1e-4c0a-9294-bf77203e9ed9",
+  "legiscan_id": 2079130,
+  "state": "VA",
+  "bill_number": "HB1121",
+  "title": "Precious metals commodities and virtual currency; investment of public funds.",
+  "description": "Investment of public funds; precious metals commodities; virtual currency. Authorizes public entities to invest public funds, except sinking funds, in (i) commodities exchange-traded products, defined in the bill, that invest in precious metals and (ii) virtual currencies. The bill requires the Treasury Board to establish and maintain strict guidelines concerning any investments authorized in the bill and requires public entities making such investments to monitor the performance of such investments for compliance with the guidelines.",
+  "summary": "This Virginia bill authorizes public entities to invest public funds in precious metals exchange-traded products and virtual currencies, with an exception for sinking funds. The Treasury Board must establish and maintain strict investment guidelines, and public entities making these investments are required to monitor their performance for compliance with those guidelines.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:02.139+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:10.387+00:00",
+  "note": null,
+  "change_hash": "1d0887f28f03cf22252f00252d00ca7b",
+  "state_link": "https://lis.virginia.gov/bill-details/20261/HB1121",
+  "legiscan_url": "https://legiscan.com/VA/bill/HB1121/2026",
+  "last_action": "Stricken from docket by Appropriations (22-Y 0-N)",
+  "last_action_date": "2026-02-13",
+  "session_id": 2237,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:44.515558+00:00",
+  "updated_at": "2026-03-25T02:05:05.956252+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "34fbed08-6c1e-4c0a-9294-bf77203e9ed9",
+      "legiscan_people_id": null,
+      "name": "Wendell Walker",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "Wendell Walker",
+  "sponsor_names": [
+    "Wendell Walker"
+  ]
+}

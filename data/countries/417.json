@@ -1,0 +1,136 @@
+{
+  "table_summary": {
+    "id": 417,
+    "name": "Kyrgyzstan",
+    "stage": 3,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat‑backed stablecoins are permitted when issued and operated under the virtual‑asset regime with full backing and licensing.",
+    "crypto_backed": 2,
+    "crypto_alert": "The current policy and implementing resolutions require “reliable collateral” in the form of off‑chain real‑world assets (cash, government securities, listed shares, mineral rights, gold, etc.) and explicitly ban issuance of “unsecured virtual assets.” There is no clear category for stablecoins backed only by other crypto assets, and the regulatory narrative and collateral lists point toward off‑chain assets, not on‑chain crypto, as acceptable backing, so purely crypto‑backed stablecoins cannot straightforwardly be issued under the Kyrgyz regime at this stage.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity‑backed stablecoins are explicitly allowed and actively promoted where backed by audited, real‑world collateral. Collateral such as gold is listed among permitted forms of “reliable collateral” for registered virtual assets.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic or uncollateralized stablecoins are effectively prohibited for domestic issuance. Amendments and secondary regulations introduce (i) a ban on issuance of “unsecured virtual assets” and (ii) a rule that “only coins backed by other assets will be issued domestically,” with issuance strictly regulated by the government, which together shut the door on purely algorithmic, non‑asset‑backed stablecoins.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 417,
+  "url": "https://tracker.stride.sc/country.html?id=417",
+  "detail": {
+    "id": 417,
+    "name": "Kyrgyzstan",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 2,
+    "fiat_alert": "Fiat‑backed stablecoins are permitted when issued and operated under the virtual‑asset regime with full backing and licensing.",
+    "crypto_backed": 2,
+    "crypto_alert": "The current policy and implementing resolutions require “reliable collateral” in the form of off‑chain real‑world assets (cash, government securities, listed shares, mineral rights, gold, etc.) and explicitly ban issuance of “unsecured virtual assets.” There is no clear category for stablecoins backed only by other crypto assets, and the regulatory narrative and collateral lists point toward off‑chain assets, not on‑chain crypto, as acceptable backing, so purely crypto‑backed stablecoins cannot straightforwardly be issued under the Kyrgyz regime at this stage.",
+    "commodity_backed": 2,
+    "commodity_alert": "Commodity‑backed stablecoins are explicitly allowed and actively promoted where backed by audited, real‑world collateral. Collateral such as gold is listed among permitted forms of “reliable collateral” for registered virtual assets.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic or uncollateralized stablecoins are effectively prohibited for domestic issuance. Amendments and secondary regulations introduce (i) a ban on issuance of “unsecured virtual assets” and (ii) a rule that “only coins backed by other assets will be issued domestically,” with issuance strictly regulated by the government, which together shut the door on purely algorithmic, non‑asset‑backed stablecoins.",
+    "description": "Kyrgyzstan has a live, dedicated framework for virtual assets under the 2022 Law “On Virtual Assets,” which regulates issuance, storage, circulation, and VASP licensing while clarifying that virtual assets are not legal tender. Amendments adopted in late 2025 and signed in January 2026 add explicit definitions for “stablecoin” and “tokens backed by a real asset (RWA tokens),” empower the President to run regulatory sandboxes, and centralize control over issuance and circulation procedures. Subsequent implementing measures ban issuance of unsecured virtual assets, require “reliable collateral” such as cash, government securities, shares, mineral rights, or gold, and restrict domestic issuance to coins backed by such assets.",
+    "regulator_name": "Ministry of Economy and Commerce of the Kyrgyz Republic; National Bank of the Kyrgyz Republic (NBKR)",
+    "regulator_description": "The Law “On Virtual Assets” designates an “authorized body” to license and supervise virtual‑asset service providers, maintain registers of issuers/exchanges, and implement policy in the virtual‑asset field; this role is currently fulfilled in practice by the Service for Regulation and Supervision of the Financial Market under the Ministry of Economy and Commerce, which issues VASP licenses and oversees compliance. The Cabinet of Ministers defines this authorized body and key prudential parameters, while the National Bank of the Kyrgyz Republic supervises banks and other financial institutions that offer virtual‑asset services, and sectoral agencies such as the Agency for the Development of Information Technologies and Communications (ADITC/ARITC) and the State Service for Financial‑Market Supervision are involved in licensing, AML, and technical oversight functions for the broader crypto ecosystem.",
+    "sponsor_issuer_id": null,
+    "currency": "KGS",
+    "l_classification_name": null,
+    "l_issuer_entity_type": null,
+    "l_capital_requirements": null,
+    "l_backing_reserve": null,
+    "l_report_whitepaper": null,
+    "l_redemption_speed": null,
+    "l_foreign_issuers": null,
+    "l_requirements": null,
+    "s_issuer_entity_type": null,
+    "s_minimum_capital": null,
+    "s_1:1 backed (or better) with high-quality liquid assets": null,
+    "s_segregated_accounts": null,
+    "s_audits_attestations": null,
+    "s_whitepaper_reportreport_plan": null,
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": null,
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 3,
+    "stablecoins_currency_count": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Unspecified",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 131,
+      "country_id": 417,
+      "title": "Law of the Kyrgyz Republic of 19 January 2026 No. 3 “On Amendments to the Law of the Kyrgyz Republic ‘On Virtual Assets’”",
+      "enacted_date": "2026-01-19",
+      "description": "This amending law is the key stablecoin‑specific reform. It updates the 2022 Law “On Virtual Assets” to: introduce and clarify the legal definition of “stablecoin”; add the concept of “token backed by a real asset (Real World Asset Token, RWA token)”; introduce notions such as “state mining” and “state cryptocurrency reserve”; and centralize certain regulatory powers, including the ability for the President to establish pilot “regulatory sandbox” regimes for virtual‑asset innovation. The policy intent, as described in legislative and official press materials, is to create legal conditions for the issuance and circulation of stablecoins and RWA tokens under a strictly regulated, fully collateralized model, and to strengthen licensing and oversight of virtual‑asset service providers and miners.",
+      "citation": "https://ru.kabar.kg/news/sadyr-zhaparov-podpisal-zakon-ob-izmeneniyah-v-sfere-virtualnyh-aktivov/"
+    },
+    {
+      "id": 132,
+      "country_id": 417,
+      "title": "Resolution of the Cabinet of Ministers of the Kyrgyz Republic of 30 September 2025 No. 625 “On amendments to some resolutions of the Cabinet of Ministers of the Kyrgyz Republic in the sphere of circulation of virtual assets”",
+      "enacted_date": "2025-09-30",
+      "description": "Resolution No. 625 tightens the regulatory regime for virtual‑asset service providers and is central for stablecoin policy. Among other AML/KYC and conduct‑of‑business changes for exchanges and VASPs, it: explicitly prohibits the issuance of unsecured virtual assets; allows registration only of tokens backed by “reliable collateral” such as government securities, listed shares, mineral‑rights, gold or cash; and introduces requirements for independent valuation of collateral, registration of collateral, and appointment of an independent manager in case of issuer default. These rules effectively require stablecoins and RWA tokens issued in Kyrgyzstan to be fully asset‑backed with specified forms of off‑chain collateral, thereby excluding algorithmic or uncollateralized designs from domestic issuance.",
+      "citation": "https://open.kg/en/news/exclusive/48124-v-gosfinnadzore-rasskazali-o-razvitii-rynka-virtualnyh-aktivov-v-kyrgyzstane.html"
+    },
+    {
+      "id": 133,
+      "country_id": 417,
+      "title": "Presidential Decree of the Kyrgyz Republic of 30 April 2025 No. 144 “On the National Council on Development of the Sphere of Virtual Assets and Blockchain Technologies under the President of the Kyrgyz Republic”",
+      "enacted_date": "2025-04-30",
+      "description": "This decree establishes a National Council under the President to coordinate state policy in the sphere of virtual assets and blockchain technologies, including the development and improvement of the legal and regulatory framework. While not a stablecoin‑specific act, it provides the high‑level governance mechanism through which stablecoin policy (including the 2026 amendments, collateral rules, and state‑linked tokens such as USDKG and KGST) is shaped and overseen.",
+      "citation": "https://cis-legislation.com/document.fwx?rgn=166723"
+    },
+    {
+      "id": 130,
+      "country_id": 417,
+      "title": "Resolution of the Cabinet of Ministers of the Kyrgyz Republic of 16 September 2022 No. 514 “On issues of relations management arising in the turnover of virtual assets”",
+      "enacted_date": "2022-09-16",
+      "description": "This resolution implements the 2022 Law “On Virtual Assets” by approving: (i) the Regulation on the activities of operators of trading in virtual assets (crypto‑exchanges) and the maintenance of the register of such operators, and (ii) the Regulation on issuance (release) and circulation of virtual assets and on maintaining the Unified State Register of issues of virtual assets. It sets operational, prudential and AML/KYC requirements for exchanges and issuers, and defines procedures for registering new tokens and maintaining official registers that are used later to register stablecoins.",
+      "citation": "https://cis-legislation.com/document.fwx?rgn=144057"
+    },
+    {
+      "id": 129,
+      "country_id": 417,
+      "title": "Law of the Kyrgyz Republic of 21 January 2022 No. 12 “On Virtual Assets”",
+      "enacted_date": "2022-01-21",
+      "description": "This is the foundational law that introduces the concept of “virtual assets” in Kyrgyzstan and establishes a dedicated legal regime for their creation, issuance, storage and circulation. It defines key terms (virtual asset, mining, virtual‑asset service provider, virtual‑asset trading operator/crypto‑exchange, etc.), separates virtual assets from legal tender, securities and electronic money, and sets the basis for licensing VASPs and maintaining state registers of issues and service providers. Stablecoins were not yet a distinct category in the original 2022 text, but all later stablecoin rules are built on this law.",
+      "citation": "https://cis-legislation.com/document.fwx?rgn=137284"
+    }
+  ],
+  "events": [],
+  "issuers": [
+    {
+      "id": 45,
+      "name": "KGSToken",
+      "official_name": "KGSTOKEN LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 36,
+      "name": "OJSC Virtual Asset Issuer",
+      "official_name": "Open Joint-Stock Company Virtual Asset Issuer",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 34,
+      "name": "Old Vector",
+      "official_name": "Old Vector LLC",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

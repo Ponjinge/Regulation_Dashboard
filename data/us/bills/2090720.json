@@ -1,0 +1,79 @@
+{
+  "id": "be9575d6-2a0c-4141-af30-bb5aae0ce923",
+  "legiscan_id": 2090720,
+  "state": "KS",
+  "bill_number": "HB2515",
+  "title": "Enacting the virtual currency kiosk consumer protection act, providing definitions, establishing requirements for virtual currency kiosk operators, imposing certain limits on virtual currency kiosk transaction amounts and charges and authorizing the attorney general and any law enforcement agency to investigate reports of fraudulent money transmission and report to the state bank commissioner.",
+  "description": "Enacting the virtual currency kiosk consumer protection act, providing definitions, establishing requirements for virtual currency kiosk operators, imposing certain limits on virtual currency kiosk transaction amounts and charges and authorizing the attorney general and any law enforcement agency to investigate reports of fraudulent money transmission and report to the state bank commissioner.",
+  "summary": "This Kansas bill establishes consumer protection requirements for operators of virtual currency kiosks, including definitions of key terms, operational standards, and limits on transaction amounts and fees. The legislation grants the state attorney general and law enforcement agencies authority to investigate reports of fraudulent money transmission related to these kiosks and report findings to the state bank commissioner. The bill aims to regulate the virtual currency kiosk industry to protect consumers engaging in cryptocurrency transactions.",
+  "status": 5,
+  "stage": "Chamber 2",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:47:43.983+00:00",
+  "note": null,
+  "change_hash": "612f3f5de3281ee72bc1c8d84a5e2ec5",
+  "state_link": "https://kslegislature.gov/b2025_26/bills/hb2515/",
+  "legiscan_url": "https://legiscan.com/KS/bill/HB2515/2025",
+  "last_action": "House No motion to reconsider vetoed bill; Veto sustained",
+  "last_action_date": "2026-04-10",
+  "session_id": 2178,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:19.667197+00:00",
+  "updated_at": "2026-05-13T18:47:12.826192+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "be9575d6-2a0c-4141-af30-bb5aae0ce923",
+      "legiscan_people_id": null,
+      "name": "Financial Institutions and Pensions",
+      "party": "",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Financial Institutions and Pensions",
+  "sponsor_names": [
+    "Financial Institutions and Pensions"
+  ]
+}

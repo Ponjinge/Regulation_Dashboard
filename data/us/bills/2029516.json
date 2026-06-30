@@ -1,0 +1,321 @@
+{
+  "id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+  "legiscan_id": 2029516,
+  "state": "US",
+  "bill_number": "SB1668",
+  "title": "End Crypto Corruption Act of 2025",
+  "description": "A bill to amend chapter 131 of title 5, United States Code, to prohibit the President, Vice President, Members of Congress, and individuals appointed to Senate-confirmed positions from issuing, sponsoring, or endorsing certain financial instruments, and for other purposes.",
+  "summary": "This bill would prohibit the President, Vice President, Members of Congress, and individuals in Senate-confirmed positions from issuing, sponsoring, or endorsing certain financial instruments. The restrictions would apply to high-ranking federal officials across the executive and legislative branches. The bill amends federal ethics rules under chapter 131 of title 5, United States Code.",
+  "status": 1,
+  "stage": "Introduced",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:14.617+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "No clear committee or chamber progression in history",
+  "relevance_checked_at": "2026-03-24T21:59:58.367+00:00",
+  "note": null,
+  "change_hash": "6b8ab284f42f078b058987e8fd75bc72",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/1668/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB1668/2025",
+  "last_action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 71.",
+  "last_action_date": "2025-05-08",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:15.470248+00:00",
+  "updated_at": "2026-03-25T02:03:18.176925+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Charles Schumer",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Mazie Hirono",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Chris Van Hollen",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Jack Reed",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Kirsten Gillibrand",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Catherine Cortez Masto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Bernard Sanders",
+      "party": "I",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Andy Kim",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Angela Alsobrooks",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Cory Booker",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Edward Markey",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Tammy Duckworth",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Elissa Slotkin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Mark Kelly",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Lisa Rochester",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Richard Blumenthal",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Jeanne Shaheen",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Amy Klobuchar",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Raphael Warnock",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Ruben Gallego",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Gary Peters",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Alex Padilla",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cff096e6-ab6d-4498-99a6-7c47205c9896",
+      "legiscan_people_id": null,
+      "name": "Richard Durbin",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Jeff Merkley",
+  "sponsor_names": [
+    "Jeff Merkley",
+    "Charles Schumer",
+    "Elizabeth Warren",
+    "Mazie Hirono",
+    "Chris Van Hollen",
+    "Jack Reed",
+    "Kirsten Gillibrand",
+    "Catherine Cortez Masto",
+    "Ron Wyden",
+    "Bernard Sanders",
+    "Andy Kim",
+    "Angela Alsobrooks",
+    "Cory Booker",
+    "Edward Markey",
+    "Tammy Duckworth",
+    "Elissa Slotkin",
+    "Mark Kelly",
+    "Lisa Rochester",
+    "Richard Blumenthal",
+    "Jeanne Shaheen",
+    "Amy Klobuchar",
+    "Raphael Warnock",
+    "Ruben Gallego",
+    "Gary Peters",
+    "Alex Padilla",
+    "Richard Durbin"
+  ]
+}

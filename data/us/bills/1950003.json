@@ -1,0 +1,89 @@
+{
+  "id": "99181297-aa43-453c-af84-266c284a4a7b",
+  "legiscan_id": 1950003,
+  "state": "NY",
+  "bill_number": "S03985",
+  "title": "Establishes a task force to study the impact of a state-issued cryptocurrency on the state of New York.",
+  "description": "Establishes a task force to study the impact of a state-issued cryptocurrency on the state of New York.",
+  "summary": "This bill establishes a task force to study the potential impacts of New York creating and issuing its own cryptocurrency. The task force, composed of nine members appointed by state officials, will examine the steps needed to create a state cryptocurrency, its effects on federal financial regulators and monetary policy, tax implications, and actions taken by other jurisdictions regarding cryptocurrency. The task force must submit its findings to the governor and legislature within one year of the bill's effective date.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:42.744+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:42.502+00:00",
+  "note": null,
+  "change_hash": "1424b5dff98db25c2bb680b383d4a520",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/S3985",
+  "legiscan_url": "https://legiscan.com/NY/bill/S03985/2025",
+  "last_action": "REFERRED TO FINANCE",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:52.544847+00:00",
+  "updated_at": "2026-03-25T02:03:47.649877+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "99181297-aa43-453c-af84-266c284a4a7b",
+      "legiscan_people_id": null,
+      "name": "Kevin Parker",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "99181297-aa43-453c-af84-266c284a4a7b",
+      "legiscan_people_id": null,
+      "name": "Luis Sepulveda",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Government Use & Oversight",
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "government-use-oversight",
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Kevin Parker",
+  "sponsor_names": [
+    "Kevin Parker",
+    "Luis Sepulveda"
+  ]
+}

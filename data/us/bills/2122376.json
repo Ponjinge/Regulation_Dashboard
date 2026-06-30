@@ -1,0 +1,79 @@
+{
+  "id": "c3c0f48c-db61-46ff-9a45-e7f43316d098",
+  "legiscan_id": 2122376,
+  "state": "AK",
+  "bill_number": "HB324",
+  "title": "Virtual Currency Kiosks",
+  "description": "An Act relating to virtual currency kiosks; relating to transactions involving virtual currency; and relating to unfair trade or deceptive acts or practices.",
+  "summary": "This Alaska bill regulates virtual currency kiosks and transactions involving virtual currency, establishing rules for their operation within the state. The legislation addresses unfair trade practices and deceptive acts related to virtual currency transactions, likely creating consumer protections and compliance requirements for kiosk operators and businesses that facilitate virtual currency exchanges. The bill affects virtual currency kiosk operators, cryptocurrency businesses, and consumers engaging in virtual currency transactions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-07T17:04:56.974+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:39.422+00:00",
+  "note": null,
+  "change_hash": "8214133d9adb31b8c21a783befa0b81f",
+  "state_link": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB324",
+  "legiscan_url": "https://legiscan.com/AK/bill/HB324/2025",
+  "last_action": "COSPONSOR(S): CARRICK",
+  "last_action_date": "2026-05-06",
+  "session_id": 2171,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:45.378146+00:00",
+  "updated_at": "2026-05-07T17:04:57.028506+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c3c0f48c-db61-46ff-9a45-e7f43316d098",
+      "legiscan_people_id": null,
+      "name": "Elexie Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Elexie Moore",
+  "sponsor_names": [
+    "Elexie Moore"
+  ]
+}

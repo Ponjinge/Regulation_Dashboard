@@ -1,0 +1,79 @@
+{
+  "id": "c976fdbd-bcce-4a51-8de4-54ddba8026fc",
+  "legiscan_id": 2081651,
+  "state": "TN",
+  "bill_number": "HB1695",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 9, Chapter 4, relative to cryptocurrency.",
+  "description": "As introduced, enacts the \"Tennessee Strategic Bitcoin Reserve Act.\" - Amends TCA Title 9, Chapter 4.",
+  "summary": "This Tennessee bill establishes the \"Tennessee Strategic Bitcoin Reserve Act,\" which amends state law to authorize the creation of a strategic bitcoin reserve for the state. The legislation would allow Tennessee to acquire and hold bitcoin as part of its financial reserves, affecting state treasury operations and financial management. The specific provisions governing how bitcoin would be purchased, stored, and managed are contained within amendments to Tennessee Code Annotated Title 9, Chapter 4.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-16T14:00:58.129+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:41.264+00:00",
+  "note": null,
+  "change_hash": "d8e50465c2127929c0a444c4e46a4dc5",
+  "state_link": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1695&ga=114",
+  "legiscan_url": "https://legiscan.com/TN/bill/HB1695/2025",
+  "last_action": "Taken off notice for cal in s/c Finance, Ways, and Means Subcommittee of Finance, Ways, and Means Committee",
+  "last_action_date": "2026-04-15",
+  "session_id": 2161,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:29.184477+00:00",
+  "updated_at": "2026-04-16T14:00:58.161076+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c976fdbd-bcce-4a51-8de4-54ddba8026fc",
+      "legiscan_people_id": null,
+      "name": "Jody Barrett",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Strategic Bitcoin Reserve",
+    "Government Use & Oversight",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "strategic-bitcoin-reserve",
+    "government-use-oversight",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Jody Barrett",
+  "sponsor_names": [
+    "Jody Barrett"
+  ]
+}

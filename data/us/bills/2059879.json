@@ -1,0 +1,91 @@
+{
+  "id": "de94b68a-71f1-4f35-b062-a5983fc1b02d",
+  "legiscan_id": 2059879,
+  "state": "SC",
+  "bill_number": "H4592",
+  "title": "Vending of Digital Assets",
+  "description": "Amend The South Carolina Code Of Laws By Adding Article 13 To Chapter 3, Title 34 So As To Provide Vending Of Digital Asset Definitions And To Provide That Owners And Operators Of Virtual Currency Kiosks Must Have Money Transmitter Licenses And Must Provide Certain Disclosures On The Screens Of The Virtual Currency Kiosks.",
+  "summary": "This South Carolina bill establishes licensing and disclosure requirements for operators of virtual currency kiosks. It requires kiosk owners and operators to obtain money transmitter licenses and display specific disclosures on their kiosk screens to inform users. The bill also adds definitions related to digital assets to state law.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:27.323+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:28.153+00:00",
+  "note": null,
+  "change_hash": "3dcf66555a5dc240df003a45e04fb3d6",
+  "state_link": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4592&session=126&summary=B",
+  "legiscan_url": "https://legiscan.com/SC/bill/H4592/2025",
+  "last_action": "Referred to Committee on Labor, Commerce and Industry",
+  "last_action_date": "2026-01-13",
+  "session_id": 2194,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:59.714767+00:00",
+  "updated_at": "2026-03-25T02:03:01.694483+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "de94b68a-71f1-4f35-b062-a5983fc1b02d",
+      "legiscan_people_id": null,
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "de94b68a-71f1-4f35-b062-a5983fc1b02d",
+      "legiscan_people_id": null,
+      "name": "Brandon Newton",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "de94b68a-71f1-4f35-b062-a5983fc1b02d",
+      "legiscan_people_id": null,
+      "name": "Thomas Pope",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Brandon Guffey",
+  "sponsor_names": [
+    "Brandon Guffey",
+    "Brandon Newton",
+    "Thomas Pope"
+  ]
+}

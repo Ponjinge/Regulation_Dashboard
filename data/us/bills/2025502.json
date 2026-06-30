@@ -1,0 +1,379 @@
+{
+  "id": "88e30668-71b8-43db-b245-94653336d3d6",
+  "legiscan_id": 2025502,
+  "state": "US",
+  "bill_number": "HB2978",
+  "title": "GUARD Act Guarding Unprotected Aging Retirees from Deception Act",
+  "description": "To permit State, local, and Tribal law enforcement agencies that receive eligible Federal grant funds to use such funds for investigating elder financial fraud, pig butchering, and general financial fraud, and to clarify that Federal law enforcement agencies may assist State, local, and Tribal law enforcement agencies in the use of tracing tools for blockchain and related technology, and for other purposes.",
+  "summary": "This bill allows State, local, and Tribal law enforcement agencies that receive Federal grant funds to use those funds to investigate elder financial fraud, pig butchering schemes, and general financial fraud. It also clarifies that Federal law enforcement agencies can assist State, local, and Tribal law enforcement in using blockchain tracing tools and related technology to combat these crimes. The legislation aims to protect older adults from financial exploitation and fraud schemes.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-15T16:26:36.417+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:00:27.944+00:00",
+  "note": null,
+  "change_hash": "5898e7e5c2b303e19c6945e6c56a5715",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/2978/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB2978/2025",
+  "last_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 52 - 0.",
+  "last_action_date": "2026-05-13",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:59:13.840674+00:00",
+  "updated_at": "2026-05-15T16:26:36.436524+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Zachary Nunn",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Josh Gottheimer",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Scott Fitzgerald",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Troy Nehls",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Jefferson Shreve",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Sarah McBride",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Dan Meuser",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Roger Williams",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Felix Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Laura Gillen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Josh Harder",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Eric Sorensen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Julia Brownley",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Garland Barr",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Glenn Grothman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Maria Salazar",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "John Mannion",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Thomas Suozzi",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "George Whitesides",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Derek Tran",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Gabriel Vasquez",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Robert Wittman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "David Valadao",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Jeff Van Drew",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Troy Downing",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Suzanne Lee",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Jahana Hayes",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Tim Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Tom Tiffany",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Marlin Stutzman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88e30668-71b8-43db-b245-94653336d3d6",
+      "legiscan_people_id": null,
+      "name": "Michael Lawler",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Zachary Nunn",
+  "sponsor_names": [
+    "Zachary Nunn",
+    "Josh Gottheimer",
+    "Scott Fitzgerald",
+    "Troy Nehls",
+    "Jefferson Shreve",
+    "Sarah McBride",
+    "Dan Meuser",
+    "Roger Williams",
+    "Felix Moore",
+    "Laura Gillen",
+    "Josh Harder",
+    "Eric Sorensen",
+    "Julia Brownley",
+    "Garland Barr",
+    "Glenn Grothman",
+    "Maria Salazar",
+    "John Mannion",
+    "Thomas Suozzi",
+    "George Whitesides",
+    "Derek Tran",
+    "Gabriel Vasquez",
+    "Robert Wittman",
+    "David Valadao",
+    "Jeff Van Drew",
+    "Troy Downing",
+    "Suzanne Lee",
+    "Jahana Hayes",
+    "Tim Moore",
+    "Tom Tiffany",
+    "Marlin Stutzman",
+    "Michael Lawler"
+  ]
+}

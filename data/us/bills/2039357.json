@@ -1,0 +1,91 @@
+{
+  "id": "91b34887-7829-416f-9275-429d16c308ea",
+  "legiscan_id": 2039357,
+  "state": "PA",
+  "bill_number": "SB939",
+  "title": "Establishing the Office of Transformation and Opportunity and the Artificial Intelligence, Data Center and Emerging Technology Regulatory Sandbox Program; and providing for powers and duties of office and for permits for high impact data centers that have their own power.",
+  "description": "Establishing the Office of Transformation and Opportunity and the Artificial Intelligence, Data Center and Emerging Technology Regulatory Sandbox Program; and providing for powers and duties of office and for permits for high impact data centers that have their own power.",
+  "summary": "This Pennsylvania bill establishes a new Office of Transformation and Opportunity and creates an Artificial Intelligence, Data Center and Emerging Technology Regulatory Sandbox Program to streamline oversight of emerging technology companies. The legislation provides a permitting process for high-impact data centers that generate their own power, affecting technology companies and state regulatory agencies. The bill grants the new office specific powers and duties to facilitate development of AI and data center industries while managing regulatory requirements.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:12.85+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:00.237+00:00",
+  "note": null,
+  "change_hash": "1f662343b02551def9814dd021c5c8f0",
+  "state_link": "https://www.palegis.us/legislation/bills/2025/sb939",
+  "legiscan_url": "https://legiscan.com/PA/bill/SB939/2025",
+  "last_action": "Amended in Senate Committee on Communications & Technology",
+  "last_action_date": "2026-02-04",
+  "session_id": 2192,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:04:40.433056+00:00",
+  "updated_at": "2026-03-25T02:04:39.539262+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "91b34887-7829-416f-9275-429d16c308ea",
+      "legiscan_people_id": null,
+      "name": "Greg Rothman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "91b34887-7829-416f-9275-429d16c308ea",
+      "legiscan_people_id": null,
+      "name": "Tracy Pennycuick",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "91b34887-7829-416f-9275-429d16c308ea",
+      "legiscan_people_id": null,
+      "name": "Elder Vogel",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Greg Rothman",
+  "sponsor_names": [
+    "Greg Rothman",
+    "Tracy Pennycuick",
+    "Elder Vogel"
+  ]
+}

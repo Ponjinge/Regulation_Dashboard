@@ -1,0 +1,101 @@
+{
+  "id": "d444f74b-11f1-44e2-bc56-33c70b54e801",
+  "legiscan_id": 2119003,
+  "state": "AK",
+  "bill_number": "SB249",
+  "title": "Virtual Currency Kiosks",
+  "description": "An Act relating to virtual currency kiosks; relating to transactions involving virtual currency; and relating to unfair trade or deceptive acts or practices.",
+  "summary": "This Alaska legislation regulates virtual currency kiosks and transactions involving virtual currency, establishing requirements for operators of these services. The bill addresses unfair trade and deceptive practices related to virtual currency transactions, likely establishing consumer protections and operational standards for businesses offering virtual currency services through kiosks. The measure affects virtual currency kiosk operators and businesses engaged in virtual currency transactions, as well as consumers using these services.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-15T16:26:35.958+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:48:47.472+00:00",
+  "note": null,
+  "change_hash": "a43f491e9f6e91976ed737f6a5815a8c",
+  "state_link": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB249",
+  "legiscan_url": "https://legiscan.com/AK/bill/SB249/2025",
+  "last_action": "REFERRED TO RULES",
+  "last_action_date": "2026-05-14",
+  "session_id": 2171,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:25.423081+00:00",
+  "updated_at": "2026-05-15T16:26:35.974877+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d444f74b-11f1-44e2-bc56-33c70b54e801",
+      "legiscan_people_id": null,
+      "name": "Cathy Tilton",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "d444f74b-11f1-44e2-bc56-33c70b54e801",
+      "legiscan_people_id": null,
+      "name": "Mike Cronk",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d444f74b-11f1-44e2-bc56-33c70b54e801",
+      "legiscan_people_id": null,
+      "name": "Robert Myers",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d444f74b-11f1-44e2-bc56-33c70b54e801",
+      "legiscan_people_id": null,
+      "name": "Forrest Dunbar",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Cathy Tilton",
+  "sponsor_names": [
+    "Cathy Tilton",
+    "Mike Cronk",
+    "Robert Myers",
+    "Forrest Dunbar"
+  ]
+}

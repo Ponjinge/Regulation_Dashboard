@@ -1,0 +1,71 @@
+{
+  "id": "5f0e2bf1-390f-459f-b095-78f6d901eec5",
+  "legiscan_id": 2022996,
+  "state": "NY",
+  "bill_number": "A07788",
+  "title": "Establishes that state agencies are allowed to accept cryptocurrencies such as bitcoin, ethereum, litecoin and bitcoin cash as payment.",
+  "description": "Establishes that state agencies are allowed to accept cryptocurrencies such as bitcoin, ethereum, litecoin and bitcoin cash as payment.",
+  "summary": "This bill authorizes New York state agencies to accept cryptocurrencies—including bitcoin, ethereum, litecoin, and bitcoin cash—as payment for fines, taxes, fees, and other amounts owed to the state. Agencies can enter into agreements with third-party cryptocurrency providers to handle these transactions and may charge service fees to cover their costs. The bill specifies that payment is not considered final until the state receives the full amount in conventional currency from the cryptocurrency issuer.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:36.546+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:17.417+00:00",
+  "note": null,
+  "change_hash": "854921d747d1982adb218d4be1b49281",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A7788",
+  "legiscan_url": "https://legiscan.com/NY/bill/A07788/2025",
+  "last_action": "referred to governmental operations",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:57:00.755908+00:00",
+  "updated_at": "2026-03-25T02:02:54.817585+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "5f0e2bf1-390f-459f-b095-78f6d901eec5",
+      "legiscan_people_id": null,
+      "name": "Clyde Vanel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Clyde Vanel",
+  "sponsor_names": [
+    "Clyde Vanel"
+  ]
+}

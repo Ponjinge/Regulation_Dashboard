@@ -1,0 +1,149 @@
+{
+  "id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+  "legiscan_id": 2014839,
+  "state": "US",
+  "bill_number": "SB1124",
+  "title": "Anti-CBDC Surveillance State Act",
+  "description": "A bill to amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank currency for monetary policy, and for other purposes.",
+  "summary": "This bill would amend the Federal Reserve Act to prohibit Federal Reserve banks from directly offering products or services to individual consumers and restrict the use of central bank digital currency for monetary policy purposes. The legislation targets the Federal Reserve as the primary entity affected, limiting its ability to provide certain banking services and implement specific monetary policy tools. The bill aims to prevent what it characterizes as surveillance capabilities associated with central bank digital currencies.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-13T18:47:24.98+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:00:56.6+00:00",
+  "note": null,
+  "change_hash": "aae6fdfcd3ccd847ea6db9583d0f378c",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/1124/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB1124/2025",
+  "last_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "last_action_date": "2025-03-25",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:06.109931+00:00",
+  "updated_at": "2026-05-13T18:47:24.996673+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Ted Budd",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Kevin Cramer",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Thom Tillis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Bernie Moreno",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "Jon Husted",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "cc4b1cad-efd4-464d-87b8-9e0fa854c8b3",
+      "legiscan_people_id": null,
+      "name": "William Hagerty",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Government Use & Oversight",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "government-use-oversight",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Ted Cruz",
+  "sponsor_names": [
+    "Ted Cruz",
+    "Ted Budd",
+    "Kevin Cramer",
+    "Thom Tillis",
+    "Bernie Moreno",
+    "Cynthia Lummis",
+    "Jon Husted",
+    "William Hagerty"
+  ]
+}

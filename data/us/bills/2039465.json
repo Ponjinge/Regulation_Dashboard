@@ -1,0 +1,71 @@
+{
+  "id": "08476534-6f8b-41a2-bc08-9170b053b51f",
+  "legiscan_id": 2039465,
+  "state": "US",
+  "bill_number": "HB4374",
+  "title": "American Homeowner Crypto Modernization Act of 2025",
+  "description": "To require agencies to update mortgage underwriting programs, guidelines, standards, and systems to require lenders to consider, in the mortgage credit evaluation process, any amounts a borrower has in any brokerage account associated with a cryptocurrency exchange.",
+  "summary": "This bill requires federal agencies to update their mortgage underwriting programs and guidelines to include cryptocurrency holdings in borrowers' brokerage accounts when evaluating mortgage credit applications. Lenders would be mandated to consider these crypto assets as part of a borrower's financial profile during the mortgage approval process. The changes aim to modernize lending standards to account for cryptocurrency as a form of borrower assets.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:02.528+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:38.527+00:00",
+  "note": null,
+  "change_hash": "277ceed0669b160f03da9c674e790795",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/4374/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB4374/2025",
+  "last_action": "Referred to the Committee on Financial Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "last_action_date": "2025-07-14",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:58:07.797176+00:00",
+  "updated_at": "2026-03-25T02:03:20.353447+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "08476534-6f8b-41a2-bc08-9170b053b51f",
+      "legiscan_people_id": null,
+      "name": "Nancy Mace",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Nancy Mace",
+  "sponsor_names": [
+    "Nancy Mace"
+  ]
+}

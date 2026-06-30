@@ -1,0 +1,79 @@
+{
+  "id": "013cd5d1-0614-4edf-b009-8974673b4a5a",
+  "legiscan_id": 2102835,
+  "state": "RI",
+  "bill_number": "H7413",
+  "title": "Creates a council to supervise, manage and regulate special depository institutions. The act also allows for the controlled issuance of limited waivers of regulatory requirements for the creators of innovative financial products.",
+  "description": "STATE AFFAIRS AND GOVERNMENT -- RHODE ISLAND ECONOMIC GROWTH BLOCKCHAIN ACT - Creates a council to supervise, manage and regulate special depository institutions. The act also allows for the controlled issuance of limited waivers of regulatory requirements for the creators of innovative financial products.",
+  "summary": "This Rhode Island bill establishes a council to supervise and regulate special depository institutions operating in the state. It also permits the controlled issuance of limited regulatory waivers for creators of innovative financial products, allowing some businesses to operate with reduced regulatory burdens. The bill is designed to encourage financial innovation while maintaining oversight through the newly created council.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:13.833+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:02.833+00:00",
+  "note": null,
+  "change_hash": "7471d31cbfea7291fb937ce8b6b8bab9",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/H7413/2026",
+  "last_action": "Committee recommended measure be held for further study",
+  "last_action_date": "2026-02-03",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:49.764841+00:00",
+  "updated_at": "2026-03-25T02:03:04.134658+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "013cd5d1-0614-4edf-b009-8974673b4a5a",
+      "legiscan_people_id": null,
+      "name": "David Place",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight",
+    "money-transmission"
+  ],
+  "primary_sponsor": "David Place",
+  "sponsor_names": [
+    "David Place"
+  ]
+}

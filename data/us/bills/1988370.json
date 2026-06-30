@@ -1,0 +1,73 @@
+{
+  "id": "02692a19-c61b-4081-8e55-ceae521d53e7",
+  "legiscan_id": 1988370,
+  "state": "US",
+  "bill_number": "SB798",
+  "title": "Capital Gains Inflation Relief Act of 2025",
+  "description": "A bill to amend the Internal Revenue Code of 1986 to provide for the indexing of certain assets for purposes of determining gain or loss.",
+  "summary": "This bill would modify federal tax law to allow for inflation indexing of certain assets when calculating capital gains or losses for tax purposes. This means taxpayers could adjust the original purchase price of qualifying assets upward based on inflation before determining their taxable gain or loss when selling those assets. The change would primarily affect individual investors and businesses that buy and sell assets like stocks, real estate, and other investments subject to capital gains taxation.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:37.608+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:01:31.429+00:00",
+  "note": null,
+  "change_hash": "0999a31be1364a88dc10672fc5652adf",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/798/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB798/2025",
+  "last_action": "Read twice and referred to the Committee on Finance.",
+  "last_action_date": "2025-02-27",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:14.241052+00:00",
+  "updated_at": "2026-03-25T02:03:43.851594+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "02692a19-c61b-4081-8e55-ceae521d53e7",
+      "legiscan_people_id": null,
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "02692a19-c61b-4081-8e55-ceae521d53e7",
+      "legiscan_people_id": null,
+      "name": "Thom Tillis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Ted Cruz",
+  "sponsor_names": [
+    "Ted Cruz",
+    "Thom Tillis"
+  ]
+}

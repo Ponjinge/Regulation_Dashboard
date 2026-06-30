@@ -1,0 +1,371 @@
+{
+  "id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+  "legiscan_id": 2083530,
+  "state": "GA",
+  "bill_number": "SB403",
+  "title": "Unclaimed Property; property is presumed abandoned; provide for exceptions",
+  "description": "A BILL to be entitled an Act to amend Article 5 of Chapter 12 of Title 44 of the O.C.G.A., relating to disposition of unclaimed property, so as to provide for exceptions to when property is presumed abandoned; to provide for abandonment and liquidation of virtual currency; to authorize delay of publication of notice on the \"Georgia Unclaimed Property List\" under certain circumstances; to provide for methods of payment of claims; to waive the requirement of a probate court order for claims of heirs under certain circumstances; to provide for circumstances under which a claim is void; to provide for definitions; to amend Title 48 of the O.C.G.A., relating to revenue and taxation, so as to waive confidentiality of certain tax records; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "summary": "This Georgia bill modifies the state's unclaimed property laws to establish exceptions for when property is presumed abandoned and creates specific rules for handling virtual currency abandonment and liquidation. The legislation affects individuals with unclaimed property claims and the state agency managing the Georgia Unclaimed Property List by allowing delayed publication of notices in certain cases, establishing new methods for paying claims, waiving probate court order requirements for some heir claims, and defining circumstances when claims become void. The bill also amends tax confidentiality laws to allow disclosure of certain tax records in connection with unclaimed property matters.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-11T16:28:08.958+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:53:35.784+00:00",
+  "note": null,
+  "change_hash": "9bb3ddb18aa2eeeda63539e197a996f8",
+  "state_link": "https://www.legis.ga.gov/legislation/72252",
+  "legiscan_url": "https://legiscan.com/GA/bill/SB403/2025",
+  "last_action": "Act 410",
+  "last_action_date": "2026-05-05",
+  "session_id": 2167,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:48.848821+00:00",
+  "updated_at": "2026-05-11T16:28:08.985193+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Kay Kirkpatrick",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Larry Walker",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Jason Anavitarte",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Elena Parent",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "John Albers",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Lee Anderson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Billy Hickman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Clint Dixon",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Randy Robertson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Shawn Still",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Carden Summers",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Ben Watson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Bo Hatchett",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Chuck Hufstetler",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Chuck Payne",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Drew Echols",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Jason T. Dickerson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Max Burns",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Ricky Williams",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Mike Hodges",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Matt Brass",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Ed Setzler",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Timothy Bearden",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Ed Harbison",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Sonya Halpern",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Sally Harrell",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Marty Harbin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Russ Goodman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Sam Watson",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Nan Orrock",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c38bc022-65e3-425f-95db-cf8a7732c76d",
+      "legiscan_people_id": null,
+      "name": "Brian Strickland",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Digital Asset Custody",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "digital-asset-custody",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Kay Kirkpatrick",
+  "sponsor_names": [
+    "Kay Kirkpatrick",
+    "Larry Walker",
+    "Jason Anavitarte",
+    "Elena Parent",
+    "John Albers",
+    "Lee Anderson",
+    "Billy Hickman",
+    "Clint Dixon",
+    "Randy Robertson",
+    "Shawn Still",
+    "Carden Summers",
+    "Ben Watson",
+    "Bo Hatchett",
+    "Chuck Hufstetler",
+    "Chuck Payne",
+    "Drew Echols",
+    "Jason T. Dickerson",
+    "Max Burns",
+    "Ricky Williams",
+    "Mike Hodges",
+    "Matt Brass",
+    "Ed Setzler",
+    "Timothy Bearden",
+    "Ed Harbison",
+    "Sonya Halpern",
+    "Sally Harrell",
+    "Marty Harbin",
+    "Russ Goodman",
+    "Sam Watson",
+    "Nan Orrock",
+    "Brian Strickland"
+  ]
+}

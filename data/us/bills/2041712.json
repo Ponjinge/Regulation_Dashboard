@@ -1,0 +1,63 @@
+{
+  "id": "b15cfdb9-766c-402b-98f7-a6aefc423839",
+  "legiscan_id": 2041712,
+  "state": "NY",
+  "bill_number": "A08966",
+  "title": "Establishes a two-tenths percent tax on digital asset transactions including the sale or transfer of digital assets to fund the expansion of the substance abuse prevention and intervention program to schools in upstate New York.",
+  "description": "Establishes a two-tenths percent tax on digital asset transactions including the sale or transfer of digital assets to fund the expansion of the substance abuse prevention and intervention program to schools in upstate New York.",
+  "summary": "This bill establishes a 0.2% tax on digital asset transactions, including sales and transfers of digital assets. The revenue generated from this tax would be used to expand substance abuse prevention and intervention programs in schools throughout upstate New York. The tax would apply to individuals and entities conducting digital asset transactions subject to the state's jurisdiction.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:37.557+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:19.704+00:00",
+  "note": null,
+  "change_hash": "b3891af7b8d00825aa5c7bf25eb9d98d",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A8966",
+  "legiscan_url": "https://legiscan.com/NY/bill/A08966/2025",
+  "last_action": "referred to ways and means",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:55:05.347288+00:00",
+  "updated_at": "2026-03-25T02:03:19.578603+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b15cfdb9-766c-402b-98f7-a6aefc423839",
+      "legiscan_people_id": null,
+      "name": "Phillip Steck",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Phillip Steck",
+  "sponsor_names": [
+    "Phillip Steck"
+  ]
+}

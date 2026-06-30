@@ -1,0 +1,97 @@
+{
+  "id": "872eed76-e840-403d-952c-ea4c0dfdcc1b",
+  "legiscan_id": 2099901,
+  "state": "NJ",
+  "bill_number": "A1111",
+  "title": "Requires Department of Treasury to review and approve digital payment platform.",
+  "description": "Requires Department of Treasury to review and approve digital payment platform.",
+  "summary": "This bill requires New Jersey's Department of the Treasury to review and approve a blockchain-based digital payment platform to serve legal businesses that lack access to traditional financial services and operate primarily in cash. The platform would allow these businesses to conduct cashless transactions with virtual currency converted one-to-one to U.S. dollars, while recording all transactions on an immutable blockchain ledger to facilitate state audits, regulatory compliance, and local sales tax payments.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:29.605+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:35.846+00:00",
+  "note": null,
+  "change_hash": "f035c987fa7fe4e0c0cb346bed51c733",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/A1111",
+  "legiscan_url": "https://legiscan.com/NJ/bill/A1111/2026",
+  "last_action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:56:54.261278+00:00",
+  "updated_at": "2026-03-25T02:03:11.810624+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "872eed76-e840-403d-952c-ea4c0dfdcc1b",
+      "legiscan_people_id": null,
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "872eed76-e840-403d-952c-ea4c0dfdcc1b",
+      "legiscan_people_id": null,
+      "name": "Linda Carter",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Money Transmission",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "money-transmission",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Joe Danielsen",
+  "sponsor_names": [
+    "Joe Danielsen",
+    "Linda Carter"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+  "legiscan_id": 2033007,
+  "state": "MI",
+  "bill_number": "HB4511",
+  "title": "State finance: other; limitations on holding a digital asset; prohibit. Creates new act.",
+  "description": "State finance: other; limitations on holding a digital asset; prohibit. Creates new act.",
+  "summary": "This bill prohibits Michigan state and local governments from banning digital asset holdings, requiring permits or licenses for them, or imposing additional taxes solely based on digital asset use as payment. It also prevents state agencies from advocating for or supporting a federal central bank digital currency, and prohibits restrictions on blockchain node operation, digital asset transfers, or blockchain staking activities. The bill provides civil liability protections for individuals who only validate transactions for digital asset mining, node operation, or staking services.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:25.853+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:15.326+00:00",
+  "note": null,
+  "change_hash": "5bd8770d62d96599451dc013d2d3feb6",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4511",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB4511/2025",
+  "last_action": "Placed On Third Reading",
+  "last_action_date": "2026-03-11",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:37.314893+00:00",
+  "updated_at": "2026-03-25T02:03:02.315723+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Alabas Farhat",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Joseph Aragona",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Tom Kunse",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Tyrone Carter",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "Jason Woolford",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "ad315cec-70c5-4282-89ef-dbe79aff9c81",
+      "legiscan_people_id": null,
+      "name": "William Bruck",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "CBDC",
+    "Crypto Taxation",
+    "Government Use & Oversight",
+    "Mining & Energy",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "cbdc",
+    "crypto-taxation",
+    "government-use-oversight",
+    "mining-energy",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Bryan Posthumus",
+  "sponsor_names": [
+    "Bryan Posthumus",
+    "Mike McFall",
+    "Alabas Farhat",
+    "Joseph Aragona",
+    "Tom Kunse",
+    "Tyrone Carter",
+    "Jason Woolford",
+    "William Bruck"
+  ]
+}

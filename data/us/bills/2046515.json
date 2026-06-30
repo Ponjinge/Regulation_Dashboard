@@ -1,0 +1,127 @@
+{
+  "id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+  "legiscan_id": 2046515,
+  "state": "FL",
+  "bill_number": "H0175",
+  "title": "Payment Stablecoin",
+  "description": "$1e",
+  "summary": "This Florida bill brings payment stablecoins under the state's money laundering regulations by requiring issuers to obtain a license or qualify for an exemption before operating. The legislation designates payment stablecoins as non-securities and establishes oversight responsibilities between the Florida Office of Financial Regulation and the federal Office of the Comptroller of Currency, while requiring out-of-state issuers to notify regulators within a specified timeframe. Trust companies seeking to issue payment stablecoins must also obtain a certificate of approval or qualify for an exemption.",
+  "status": 3,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:40.246+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:51:11.805+00:00",
+  "note": null,
+  "change_hash": "9623879b3a30a8497fe4f11fc9b5b722",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/175",
+  "legiscan_url": "https://legiscan.com/FL/bill/H0175/2026",
+  "last_action": "Ordered enrolled",
+  "last_action_date": "2026-03-05",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:41.877082+00:00",
+  "updated_at": "2026-03-25T02:05:03.829976+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+      "legiscan_people_id": null,
+      "name": "Commerce Committee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+      "legiscan_people_id": null,
+      "name": "Insurance & Banking Subcommittee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+      "legiscan_people_id": null,
+      "name": "Webster Barnaby",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+      "legiscan_people_id": null,
+      "name": "Mike Giallombardo",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "5021d7d5-0501-4d77-bd0e-a6d919ecb60b",
+      "legiscan_people_id": null,
+      "name": "Thomas Fabricio",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Money Transmission",
+    "Payments & Commerce",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "money-transmission",
+    "payments-commerce",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Commerce Committee",
+  "sponsor_names": [
+    "Commerce Committee",
+    "Insurance & Banking Subcommittee",
+    "Webster Barnaby",
+    "Mike Giallombardo",
+    "Thomas Fabricio"
+  ]
+}

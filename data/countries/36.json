@@ -1,0 +1,260 @@
+{
+  "table_summary": {
+    "id": 36,
+    "name": "Australia",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "ASIC guidance October 2025; no-action period until June 2026. Stablecoins qualifying for ASIC’s relief must be fully backed by cash or cash equivalents with ongoing attestations and audits. ",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-asset-backed stablecoins are not specifically addressed; current relief is framed around fiat or cash-equivalent backing. ",
+    "commodity_backed": 2,
+    "commodity_alert": "ASIC guidance does not address commodity-backed; expected exclusion from initial framework; position to be determined.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins do not qualify for ASIC’s class relief, and their broader regulatory treatment has not yet been specifically codified. ",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "id": 36,
+  "url": "https://tracker.stride.sc/country.html?id=36",
+  "detail": {
+    "id": 36,
+    "name": "Australia",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "ASIC guidance October 2025; no-action period until June 2026. Stablecoins qualifying for ASIC’s relief must be fully backed by cash or cash equivalents with ongoing attestations and audits. ",
+    "crypto_backed": 2,
+    "crypto_alert": "Crypto-asset-backed stablecoins are not specifically addressed; current relief is framed around fiat or cash-equivalent backing. ",
+    "commodity_backed": 2,
+    "commodity_alert": "ASIC guidance does not address commodity-backed; expected exclusion from initial framework; position to be determined.",
+    "algorithm_backed": 2,
+    "algorithm_alert": "Algorithmic stablecoins do not qualify for ASIC’s class relief, and their broader regulatory treatment has not yet been specifically codified. ",
+    "description": "Australia regulates stablecoins under its general financial services laws (Corporations Act), with ASIC guidance (INFO 225) classifying them as derivatives or managed investment schemes. Issuers must hold an Australian Financial Services License (AFSL). Draft legislation proposing a specific \"Tokenised Stored Value Facility\" category was released in Oct 2025 but is not yet enacted. (25-250MR); no-action relief until June 30, 2026 for certain stablecoin distribution. ASIC primary regulator; coordination with APRA (prudential) likely; framework still developing; expected 1:1 backing requirements.",
+    "regulator_name": "Australian Securities and Investments Commission (ASIC), Australian Prudential Regulation Authority (APRA)",
+    "regulator_description": "ASIC: Primary regulator for market conduct, consumer protection, crypto-asset service providers; issues guidance and exemptions; oversees distribution and licensing. \nAPRA: Expected to provide prudential oversight for systemically important stablecoin issuers or bank-issued stablecoins. \n\nDual-regulator model with ASIC leading market conduct and APRA handling prudential supervision (anticipated)",
+    "sponsor_issuer_id": 10,
+    "currency": "AUD",
+    "l_classification_name": "Financial Product: Non-Cash Payment (NCP) Facility",
+    "l_issuer_entity_type": "Licensed Entities under the AFSL",
+    "l_capital_requirements": "Issuers holding more than A$100m must obtain extra authorization",
+    "l_backing_reserve": "- 1:1 collateralisation with high-quality reserves (cash equivalents) required for all non-bank stablecoins\n- Reserves must be segregated from issuer assets, with robust custody standards per ASIC RG 133\n- Quarterly audits required\n",
+    "l_report_whitepaper": "Product Disclosure Statements (PDS) required",
+    "l_redemption_speed": "No fixed redemption timeline specified. ",
+    "l_foreign_issuers": "No explicit provisions identified for foreign stablecoin issuers. ",
+    "l_requirements": null,
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": "Not required",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Quarterly",
+    "s_whitepaper_reportreport_plan": "No",
+    "s_redemption_speed": null,
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": "AUDC",
+    "sponsor_id": 10,
+    "stablecoins_hq_count": 3,
+    "stablecoins_currency_count": 3,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Unspecified",
+    "commodity_backed_label": "Unspecified",
+    "algorithm_backed_label": "Unspecified"
+  },
+  "laws": [
+    {
+      "id": 81,
+      "country_id": 36,
+      "title": "Treasury Laws Amendment Bill 2025 (Payments System Modernisation and Amendment of the Corporations Act 2001) (Enacting)",
+      "enacted_date": "Under Consultation; More to be released in 2026",
+      "description": "Tranche 1 exposure draft released 12 March 2026 (consultation closes 9 April 2026). Introduces Tokenised Stored Value Facilities as a new category specifically for fiat-pegged payment stablecoins with AFSL licensing and APRA oversight for major issuers.",
+      "citation": "https://treasury.gov.au/sites/default/files/2025-03/p2025-628504-s.pdf"
+    },
+    {
+      "id": 80,
+      "country_id": 36,
+      "title": "Corporations Amendment (Digital Assets Framework) Bill 2025 [ formerly Treasury Laws Amendment (Regulating Digital Asset and Tokenised Custody Platforms) Bill 2025] (Enacting)",
+      "enacted_date": "2026-04-01",
+      "description": "Passed both Houses of Parliament on 1 April 2026; now awaiting Royal Assent. Brings digital asset platforms and tokenised custody platforms under the AFSL regime as financial products.",
+      "citation": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7411"
+    },
+    {
+      "id": 139,
+      "country_id": 36,
+      "title": "ASIC Corporations (Stablecoin Distribution Exemption) Instrument 2025/631",
+      "enacted_date": "2025-12-10",
+      "description": "Explicitly defines “Named Stablecoin” (fiat-pegged) and provides class exemption from certain AFSL requirements for distributors of eligible stablecoins.",
+      "citation": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-250mr-updated-asic-guidance-supports-digital-asset-innovation-and-boosts-investor-protection/"
+    },
+    {
+      "id": 140,
+      "country_id": 36,
+      "title": "ASIC Corporations (Stablecoin and Wrapped Token) Instrument 2025/867",
+      "enacted_date": "2025-12-10",
+      "description": "Extends relief to stablecoins and wrapped tokens; creates specific regulatory treatment for eligible stablecoins.",
+      "citation": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-250mr-updated-asic-guidance-supports-digital-asset-innovation-and-boosts-investor-protection/"
+    },
+    {
+      "id": 78,
+      "country_id": 36,
+      "title": "INFO 225: Digital Assets - Financial Products and Services (Updated - In Force)",
+      "enacted_date": "2025-10-29",
+      "description": "Following Consultation Paper 381, the proposed updates were made to INFO 225. \nThe recently updated INFO 225 aims to improve clarity and respond to the rapid developments of digital assets’ business models.\nFiat-backed stablecoins will be considered Non-Cash Payment (‘NCP’) facilities.\n* Deviating from the draft exposure Payment System Modernisation reforms, which would classify fiat-backed stablecoins as funds rather than a financial product. \nAlgorithmic stablecoins are likely to be considered as derivatives. \nAdditionally, transitional relief is proposed.\n",
+      "citation": "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-32-proposed-relief-for-certain-stablecoins-and-wrapped-tokens-and-extension-of-omnibus-accounts-for-digital-asset-custody/"
+    },
+    {
+      "id": 79,
+      "country_id": 36,
+      "title": "APRA Cross-Industry Prudential Standards 230 (In Force)",
+      "enacted_date": "2025-07-01",
+      "description": "As per CPS 230, all regulated entities must: \n* Effectively manage its operational risks, and set and maintain appropriate standards for conduct and compliance \n* Maintain its critical operations within tolerance levels through severe disruptions\n* Manage the risks associated with the use of service providers.\nThese provisions are aimed to support risk management expectations in relation to digital asset-related risk management policies. \nIt is imperative that these provisions are completed before the next renewal date, or  1 July 2026.",
+      "citation": "https://www.apra.gov.au/sites/default/files/2023-07/Prudential%20Standard%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf"
+    },
+    {
+      "id": 7,
+      "country_id": 36,
+      "title": "Payments Licensing Reform Consultation",
+      "enacted_date": "2024-01-01",
+      "description": "Consultation on extending Stored-Value Facility (SVF) regime to cover payment stablecoins with APRA oversight.",
+      "citation": "https://practiceguides.chambers.com/practice-guides/blockchain-2025/australia/trends-and-developments"
+    },
+    {
+      "id": 8,
+      "country_id": 36,
+      "title": "Digital Asset Platforms (DAP) Reform",
+      "enacted_date": "2024-01-01",
+      "description": "Proposal to require DAPs, like custody providers and exchanges, to hold an AFSL and comply with capital and disclosure standards.",
+      "citation": "https://practiceguides.chambers.com/practice-guides/blockchain-2025/australia/trends-and-developments"
+    }
+  ],
+  "events": [
+    {
+      "id": 88,
+      "timeline_id": 13,
+      "date": "9/10/2025",
+      "type": 3,
+      "title": "Treasury releases the draft legislation",
+      "details": "The Treasury Laws Amendment (Payments System Modernisation and Amendment of the Corporations Act 2001) Bill 2025 Exposure Draft. Opens consultation to the public.",
+      "citation": "https://consult.treasury.gov.au/c2025-700532"
+    },
+    {
+      "id": 94,
+      "timeline_id": 13,
+      "date": "6/11/2025",
+      "type": 3,
+      "title": "No actions - ASIC releases Tranche 2 of the Treasury Laws Amendment (Payments System Modernisation and Amendment of the Corporations Act 2001) Bill 2025",
+      "details": "No time has been proposed",
+      "citation": "https://consult.treasury.gov.au/c2025-700532"
+    },
+    {
+      "id": 93,
+      "timeline_id": 13,
+      "date": "6/11/2025",
+      "type": 3,
+      "title": "To be announced - ASIC releases Tranche 1B of the Treasury Laws Amendment (Payments System Modernisation and Amendment of the Corporations Act 2001) Bill 2025",
+      "details": "To be confirmed - ASIC is set to introduce both sub tranches (Tranche 1A and 1B) as a single package of legislation in 2026",
+      "citation": "https://consult.treasury.gov.au/c2025-700532"
+    },
+    {
+      "id": 91,
+      "timeline_id": 13,
+      "date": "6/11/2025",
+      "type": 3,
+      "title": "Tranche 1A of the Treasury Laws Amendment (Payments System Modernisation and Amendment of the Corporations Act 2001) Bill 2025 closes consultation ",
+      "details": null,
+      "citation": "https://consult.treasury.gov.au/c2025-700532"
+    },
+    {
+      "id": 92,
+      "timeline_id": 13,
+      "date": "30/6/2026",
+      "type": 3,
+      "title": "ASIC sector-wide no-action relief for unlicensed digital assets service providers expires",
+      "details": null,
+      "citation": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-250mr-updated-asic-guidance-supports-digital-asset-innovation-and-boosts-investor-protection/"
+    },
+    {
+      "id": 90,
+      "timeline_id": 13,
+      "date": "29/10/2025",
+      "type": 3,
+      "title": "ASIC updates INFO 225",
+      "details": null,
+      "citation": "https://www.asic.gov.au/regulatory-resources/digital-transformation/digital-assets-financial-products-and-services/"
+    },
+    {
+      "id": 87,
+      "timeline_id": 13,
+      "date": "25/9/2025",
+      "type": 3,
+      "title": "Treasury releases the draft legislation",
+      "details": "The Treasury Laws Amendment (Regulating Digital Asset, and Tokenised Custody, Platforms) Bill 2025 Exposure Draft. Opens consultation to the public. ",
+      "citation": "https://consult.treasury.gov.au/c2025-701519"
+    },
+    {
+      "id": 89,
+      "timeline_id": 13,
+      "date": "24/10/2025",
+      "type": 3,
+      "title": "Treasury’s consultation on the Treasury Laws Amendment (Regulating Digital Asset, and Tokenised Custody, Platforms) Bill 2025 closes",
+      "details": "Closes consultation to the public.",
+      "citation": "https://www.asic.gov.au/regulatory-resources/digital-transformation/digital-assets-financial-products-and-services/"
+    },
+    {
+      "id": 84,
+      "timeline_id": 13,
+      "date": "21/4/2022",
+      "type": 2,
+      "title": "APRA releases letter to all entities",
+      "details": "APRA releases a letter to all APRA-regulated entities about Crypto-assets risk management and policy roadmap.",
+      "citation": "https://www.apra.gov.au/interim-policy-and-supervision-priorities-update#:~:text=Crypto%20assets,prudential%20requirements%20for%20Australian%20banks"
+    },
+    {
+      "id": 85,
+      "timeline_id": 13,
+      "date": "10/12/2024",
+      "type": 2,
+      "title": "ASIC releases Consultation Paper 381",
+      "details": "Consultation Paper 381 proposes an updated version of INFO 225 and Opens consultation to the public.",
+      "citation": "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cp-381-updates-to-info-225-digital-assets-financial-products-and-services/"
+    },
+    {
+      "id": 86,
+      "timeline_id": 13,
+      "date": "1/7/2025",
+      "type": 2,
+      "title": "APRA Cross-Industry Prudential Standards (‘CPS’) 230 Operational Risk Management came into effect",
+      "details": "CPS 230 is to ensure all APRA-regulated entities are resilient to operational risks and disruptions ",
+      "citation": "https://www.regulationtomorrow.com/au/now-in-force-apra-cps-230-operational-risk-management/"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 10,
+      "name": "AUDC",
+      "official_name": "AUDC Pty Ltd",
+      "is_verified": 1,
+      "priority": 99
+    },
+    {
+      "id": 16,
+      "name": "Forte Securities",
+      "official_name": "Forte Securities Australia Pty Limited ",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 22,
+      "name": "Macropod Global",
+      "official_name": "Catena Digital Pty Ltd",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

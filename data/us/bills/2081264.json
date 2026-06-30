@@ -1,0 +1,71 @@
+{
+  "id": "8f81543c-9740-45e1-a5f2-e61c865efbd3",
+  "legiscan_id": 2081264,
+  "state": "OK",
+  "bill_number": "SB2025",
+  "title": "Digital asset kiosks; creating Virtual Currency Kiosk Consumer Access and Protection Act; requiring operators to hold a license; requiring certain information on kiosks; establishing transaction limits. Effective date.",
+  "description": "Digital asset kiosks; creating Virtual Currency Kiosk Consumer Access and Protection Act; requiring operators to hold a license; requiring certain information on kiosks; establishing transaction limits. Effective date.",
+  "summary": "This Oklahoma bill establishes the Virtual Currency Kiosk Consumer Access and Protection Act, which requires operators of digital asset kiosks to obtain a license before operating. The bill mandates that kiosks display certain information to users and sets transaction limits on the amount of virtual currency that can be exchanged in individual transactions. These requirements apply to companies and individuals operating cryptocurrency kiosks in the state.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:14.368+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:54:03.903+00:00",
+  "note": null,
+  "change_hash": "f8628661d349a2012032b77ccd79d1a0",
+  "state_link": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb2025&Session=2600",
+  "legiscan_url": "https://legiscan.com/OK/bill/SB2025/2026",
+  "last_action": "Second Reading referred to Business and Insurance",
+  "last_action_date": "2026-02-03",
+  "session_id": 2219,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:55:50.252581+00:00",
+  "updated_at": "2026-03-25T02:03:08.461692+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8f81543c-9740-45e1-a5f2-e61c865efbd3",
+      "legiscan_people_id": null,
+      "name": "Dusty Deevers",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Dusty Deevers",
+  "sponsor_names": [
+    "Dusty Deevers"
+  ]
+}

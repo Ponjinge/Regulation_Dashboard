@@ -1,0 +1,149 @@
+{
+  "id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+  "legiscan_id": 2061519,
+  "state": "IN",
+  "bill_number": "HB1116",
+  "title": "Virtual currency kiosks.",
+  "description": "Virtual currency kiosks. Prohibits the operation of virtual currency kiosks in Indiana. Provides that: (1) a person that violates these provisions commits an act that is actionable by the attorney general under law regarding deceptive consumer sales; and (2) in addition to the penalties prescribed for deceptive consumer sales, a person that knowingly or intentionally violates these provisions may be ordered to forfeit one or both of: (A) the amount of the charges assessed to users of the person's virtual currency kiosks in Indiana during the period of the violation; and (B) any virtual currency kiosk operated by the operator in Indiana. Provides that the attorney general may bring an enforcement action against: (1) the operator of a virtual currency kiosk that gives rise to a violation; and (2) the owner of the premises on which the virtual currency kiosk is located if the owner knowingly or intentionally permitted the violation.",
+  "summary": "This Indiana bill prohibits the operation of virtual currency kiosks throughout the state. Violations are treated as deceptive consumer sales practices, with penalties including forfeiture of user charges collected and the kiosks themselves, and enforcement actions can target both kiosk operators and property owners who knowingly permit violations.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:32.406+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:50:46.579+00:00",
+  "note": null,
+  "change_hash": "524cdc63005ec9cd11b9ce629fbc3703",
+  "state_link": "https://iga.in.gov/legislative/2026/bills/house/1116/details",
+  "legiscan_url": "https://legiscan.com/IN/bill/HB1116/2026",
+  "last_action": "Public Law 143",
+  "last_action_date": "2026-03-09",
+  "session_id": 2234,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:38.175543+00:00",
+  "updated_at": "2026-03-25T02:05:03.207458+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Wendy McNamara",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Jennifer Meltzer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Jake Teshka",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Gregory Steuerwald",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Scott Baldwin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Vaneta Becker",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "Lonnie Randolph",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "8864ff0b-4a57-4b30-8044-86b494cea392",
+      "legiscan_people_id": null,
+      "name": "James Tomes",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Wendy McNamara",
+  "sponsor_names": [
+    "Wendy McNamara",
+    "Jennifer Meltzer",
+    "Jake Teshka",
+    "Gregory Steuerwald",
+    "Scott Baldwin",
+    "Vaneta Becker",
+    "Lonnie Randolph",
+    "James Tomes"
+  ]
+}

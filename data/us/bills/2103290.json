@@ -1,0 +1,199 @@
+{
+  "id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+  "legiscan_id": 2103290,
+  "state": "WY",
+  "bill_number": "HB0075",
+  "title": "Virtual currency kiosks.",
+  "description": "AN ACT relating to trade and commerce; providing for the operation of virtual currency kiosks as specified; providing definitions; providing penalties; specifying applicability; requiring rulemaking; and providing for effective dates.",
+  "summary": "This Wyoming bill establishes regulations for the operation of virtual currency kiosks within the state. It sets definitions, operational requirements, and penalties related to these kiosks, while specifying which entities and circumstances the law applies to. The bill also directs state agencies to develop rules for implementing these requirements.",
+  "status": 4,
+  "stage": "Chamber 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:35.193+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:51:03.832+00:00",
+  "note": null,
+  "change_hash": "757a74f3d1e285219a80df1358c5361b",
+  "state_link": "https://www.wyoleg.gov/Legislation/2026/HB0075",
+  "legiscan_url": "https://legiscan.com/WY/bill/HB0075/2026",
+  "last_action": "Assigned Chapter Number 60",
+  "last_action_date": "2026-03-06",
+  "session_id": 2213,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:58:31.05851+00:00",
+  "updated_at": "2026-03-25T02:03:23.469143+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Kenneth Clouston",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Landon Brown",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Andrew Byron",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Marilyn Connolly",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "McKay Erickson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Steve Harshman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Ann Lucas",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Daniel Singh",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Arthur Washut",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Jacob Wasserburger",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Eric Barlow",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Stacy Jones",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "2bec4f56-5914-4ad5-8279-818fbbca1ac3",
+      "legiscan_people_id": null,
+      "name": "Chris Rothfuss",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Kenneth Clouston",
+  "sponsor_names": [
+    "Kenneth Clouston",
+    "Landon Brown",
+    "Andrew Byron",
+    "Marilyn Connolly",
+    "McKay Erickson",
+    "Steve Harshman",
+    "Ann Lucas",
+    "Daniel Singh",
+    "Arthur Washut",
+    "Jacob Wasserburger",
+    "Eric Barlow",
+    "Stacy Jones",
+    "Chris Rothfuss"
+  ]
+}

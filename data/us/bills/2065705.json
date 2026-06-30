@@ -1,0 +1,155 @@
+{
+  "id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+  "legiscan_id": 2065705,
+  "state": "NH",
+  "bill_number": "HB639",
+  "title": "Relative to the use of and disputes over blockchain and digital currencies.",
+  "description": "Relative to the use of and disputes over blockchain and digital currencies.",
+  "summary": "This bill establishes legal protections for blockchain technology and digital assets in New Hampshire by prohibiting state and local governments from restricting individuals' use of digital currencies, self-custody of digital assets, or blockchain operations. It allows digital asset mining in industrially-zoned areas and home settings (subject to noise ordinances), exempts mining operations and node operators from money transmitter licensing requirements, and prohibits discriminatory electricity rates for mining businesses. The bill also creates a blockchain dispute docket to oversee blockchain-related legal disputes and positions New Hampshire as an attractive jurisdiction for blockchain innovation and business development.",
+  "status": 2,
+  "stage": "Chamber 1",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-11T16:28:07.619+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Death signal detected in bill history",
+  "relevance_checked_at": "2026-03-24T21:50:06.245+00:00",
+  "note": null,
+  "change_hash": "1ecae4bc92ab68d503230bf13c07ad40",
+  "state_link": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=715&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB639",
+  "legiscan_url": "https://legiscan.com/NH/bill/HB639/2026",
+  "last_action": "President Appoints: Senators Gray, Innis, Fenton; (In Recess 04/23/2026); Senate Journal 11",
+  "last_action_date": "2026-05-06",
+  "session_id": 2236,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:36.182984+00:00",
+  "updated_at": "2026-05-11T16:28:07.635746+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    },
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Keith Ammon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Calvin Beaulier",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Jason Osborne",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Joe Alexander",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Joe Sweeney",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Mark Warden",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "f5ce007c-935c-46ae-a0ba-c82fa52f108c",
+      "legiscan_people_id": null,
+      "name": "Kevin Avard",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Digital Asset Custody",
+    "Mining & Energy",
+    "Money Transmission",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "digital-asset-custody",
+    "mining-energy",
+    "money-transmission",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Keith Ammon",
+  "sponsor_names": [
+    "Keith Ammon",
+    "Calvin Beaulier",
+    "Jason Osborne",
+    "Joe Alexander",
+    "Joe Sweeney",
+    "Mark Warden",
+    "Kevin Avard"
+  ]
+}

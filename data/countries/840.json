@@ -1,0 +1,284 @@
+{
+  "table_summary": {
+    "id": 840,
+    "name": "United States of America (the)",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Only payment stablecoins; 1:1 USD backing required; no foreign stablecoins without OCC approval.",
+    "crypto_backed": 0,
+    "crypto_alert": "Payment stablecoins exclude crypto-collateralization; non-payment stablecoins are unregulated.",
+    "commodity_backed": 0,
+    "commodity_alert": "Payment stablecoins must be fiat-backed only; commodity-backed excluded from GENIUS Act scope.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Explicitly excluded from payment stablecoin definition; no reserve backing requirement; unregulated.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 840,
+  "url": "https://tracker.stride.sc/country.html?id=840",
+  "detail": {
+    "id": 840,
+    "name": "United States of America (the)",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 0,
+    "fiat_backed": 1,
+    "fiat_alert": "Only payment stablecoins; 1:1 USD backing required; no foreign stablecoins without OCC approval.",
+    "crypto_backed": 0,
+    "crypto_alert": "Payment stablecoins exclude crypto-collateralization; non-payment stablecoins are unregulated.",
+    "commodity_backed": 0,
+    "commodity_alert": "Payment stablecoins must be fiat-backed only; commodity-backed excluded from GENIUS Act scope.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Explicitly excluded from payment stablecoin definition; no reserve backing requirement; unregulated.",
+    "description": "GENIUS Act (Public Law 119-27) establishes a federal framework for payment stablecoins with 1:1 reserves, permitted issuers, and prudential oversight. Allows banks and OCC-chartered nonbanks to issue fiat-backed payment stablecoins. Effective 18 months after signing or 120 days after final rules.",
+    "regulator_name": "Office of the Comptroller of the Currency (OCC), Federal Reserve, Treasury, State Regulators",
+    "regulator_description": "OCC supervises nonbank stablecoin issuers; Federal Reserve oversees bank holding companies; Treasury coordinates; Local State regulators handle state-chartered entities. This dual federal-state system allows for flexibility.",
+    "sponsor_issuer_id": null,
+    "currency": "USD",
+    "l_classification_name": "Payment Stablecoins",
+    "l_issuer_entity_type": "Federal/State-licensed stablecoin issuers",
+    "l_capital_requirements": "- Payment-stablecoin issuers must meet explicit capital and liquidity requirements set by OCC\n- Very large issuers face stricter capital expectations",
+    "l_backing_reserve": "- US require 1:1 backing of outstanding stablecoins at all times\n- Reserves must be high-quality, liquid assets such as USD cash, insured bank deposits, short-term US treasuries, and certain money-market fund-type assets\n- Reserves must also be held in fully segregated accounts from operational funds\n- Proceeds from issuance cannot be used for credit extension or trading\n- Issuers are subject to monthly public attestation reports from third-party auditors confirming 1:1 backing",
+    "l_report_whitepaper": "- Annual audited financial statements are required for larger issuers\n- Regular regulatory reporting are required\n- No specific whitepaper stype disclosure necessary",
+    "l_redemption_speed": "Aim to ensure timely par-value redemption, within a few businesses days. ",
+    "l_foreign_issuers": "Foreign-based stablecoins operating in the US market must meet comparable reserve, capital and disclosure standards. ",
+    "l_requirements": "- 1:1 backing with reserves (Liquid assets)\n- USD Backing required\n- No foregin stablecoins without OCC approval\n- Monthly public disclosures\n- Annual audits",
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": "Yes, but not specified",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Monthly",
+    "s_whitepaper_reportreport_plan": "Reports",
+    "s_redemption_speed": "T+2",
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": "Yes",
+    "s_local_subsidiary_needed": "No",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 18,
+    "stablecoins_currency_count": 27,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 1,
+      "country_id": 840,
+      "title": "GENIUS Act",
+      "enacted_date": "2025-07-18",
+      "description": "The act requires stablecoins to be backed one-for-one by US dollars or other low-risk assets. This establishes a stringent standard for purposes of determining reserves, doing audits, and providing transparency for buyers; prior to passage of the GENIUS Act, stablecoins were not required to maintain a 1-to-1 backing with a low-risk asset. ",
+      "citation": "https://www.congress.gov/bill/119th-congress/senate-bill/1582"
+    },
+    {
+      "id": 64,
+      "country_id": 840,
+      "title": "Digital Asset Market Clarity Act of 2025 (\"Clarity Act\") (Passed the House)",
+      "enacted_date": "2025-07-17",
+      "description": "The CLARITY Act is a landmark piece of U.S. legislation, passed by the House of Representatives on July 17, 2025, to establish a comprehensive regulatory framework for digital assets other than stablecoins (which are governed separately by the GENIUS Act). Its principal achievement is the formal division of regulatory jurisdiction by classifying digital assets into three categories: digital commodities (regulated by the CFTC), investment contract assets (regulated by the SEC), and permitted payment stablecoins (regulated by banking regulators).",
+      "citation": "https://www.congress.gov/crs-product/IN12583"
+    },
+    {
+      "id": 113,
+      "country_id": 840,
+      "title": "Wyoming Stable Token Act",
+      "enacted_date": "2023-03-17",
+      "description": "The Wyoming Stable Token Act is landmark state legislation authorizing Wyoming to issue a blockchain-based stablecoin backed by U.S. Treasury securities. The Act establishes a comprehensive regulatory and operational framework comprising nine statutory sections. ",
+      "citation": "https://wyoleg.gov/Legislation/2023/SF0127"
+    },
+    {
+      "id": 61,
+      "country_id": 840,
+      "title": "New York Department of Financial Services (NYDFS) Virtual Currency Guidance",
+      "enacted_date": "2022-06-08",
+      "description": "Requires stablecoins issued under NYDFS supervision to be fully backed, with redemption rights and monthly attestations. Applies to issuers licensed under NYDFS's BitLicense.",
+      "citation": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20220608_issuance_stablecoins"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "timeline_id": 1,
+      "date": "21/5/2025",
+      "type": 2,
+      "title": "Bill Introduction",
+      "details": "GENIUS Act introduced in Senate by Sen. Bill Hagerty (R-TN)",
+      "citation": null
+    },
+    {
+      "id": 5,
+      "timeline_id": 1,
+      "date": "18/7/2025",
+      "type": 3,
+      "title": "Stage changed",
+      "details": "Progressed to Live.",
+      "citation": null
+    },
+    {
+      "id": 4,
+      "timeline_id": 1,
+      "date": "18/7/2025",
+      "type": 3,
+      "title": "Presidential Signature",
+      "details": "President Trump signs GENIUS Act into law",
+      "citation": "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/"
+    },
+    {
+      "id": 6,
+      "timeline_id": 1,
+      "date": "18/1/2027",
+      "type": 3,
+      "title": "Primary Effective Date",
+      "details": "GENIUS Act becomes effective (18 months after enactment), unless implementing regulations finalized earlier; Federal and state regulatory regime becomes fully operational; permitted issuers may commence operations",
+      "citation": "https://insightplus.bakermckenzie.com/bm/banking-finance_1/united-states-the-genius-act-a-new-federal-framework-for-stablecoin-issuers-custodians-and-banks"
+    },
+    {
+      "id": 3,
+      "timeline_id": 1,
+      "date": "17/7/2025",
+      "type": 2,
+      "title": "House Passage",
+      "details": "House passes GENIUS Act with bipartisan vote of 308–122",
+      "citation": "https://www.banking.senate.gov/newsroom/majority/scott-applauds-house-passage-of-genius-act"
+    },
+    {
+      "id": 2,
+      "timeline_id": 1,
+      "date": "17/6/2025",
+      "type": 2,
+      "title": "Senate Passage",
+      "details": "Senate passes GENIUS Act with bipartisan vote of 68–30",
+      "citation": "https://www.cnbc.com/2025/06/17/genius-stablecoin-bill-crypto.html"
+    },
+    {
+      "id": 131,
+      "timeline_id": 1,
+      "date": "13/04/2026",
+      "type": 2,
+      "title": "Treasury NPRM on State‑Level Oversight Under GENIUS",
+      "details": "Treasury publishes an NPRM describing criteria for certifying state stablecoin regimes as “substantially similar” to GENIUS, enabling “state qualified payment stablecoin issuers” up to set size thresholds.",
+      "citation": "https://kpmg.com/us/en/articles/2026/genius-act-treasury-proposal-on-state-level-regulatory-regimes-reg-alert.html"
+    },
+    {
+      "id": 133,
+      "timeline_id": 1,
+      "date": "08/04/2026",
+      "type": 1,
+      "title": "White House CEA Study on Stablecoin Yield Prohibition",
+      "details": "The Council of Economic Advisers releases a report finding that a full prohibition on stablecoin yield would only marginally boost bank lending but meaningfully reduce consumer surplus, influencing later CLARITY negotiations on yield rules.",
+      "citation": "https://www.whitehouse.gov/research/2026/04/effects-of-stablecoin-yield-prohibition-on-bank-lending/"
+    },
+    {
+      "id": 132,
+      "timeline_id": 1,
+      "date": "08/04/2026",
+      "type": 1,
+      "title": "Treasury NPRM on BSA/Sanctions for Permitted Payment Stablecoins",
+      "details": "Treasury (FinCEN and OFAC) issues a proposed rule implementing GENIUS by treating permitted payment stablecoin issuers as BSA “financial institutions” with tailored AML/CFT and sanctions‑compliance requirements.",
+      "citation": "https://home.treasury.gov/news/press-releases/sb0435"
+    },
+    {
+      "id": 130,
+      "timeline_id": 1,
+      "date": "03/05/2026",
+      "type": 3,
+      "title": "CLARITY Act Yield Compromise and Market Reaction",
+      "details": "A compromise emerges in CLARITY negotiations: passive yield on simply holding stablecoins would be banned, but certain activity‑based rewards remain allowed, prompting crypto‑stock rallies while banking groups criticize the compromise as too permissive.",
+      "citation": "https://finance.yahoo.com/markets/crypto/articles/coinbase-surges-12-lummis-locks-085138682.html"
+    },
+    {
+      "id": 7,
+      "timeline_id": 1,
+      "date": "02/12/2025",
+      "type": 3,
+      "title": "FDIC to Propose First \"Genius Act\" Stablecoin Rules",
+      "details": "Acting Chair Hill confirms the FDIC will propose stablecoin application rules this month, the first regulations under the new Genius Act framework.",
+      "citation": "https://www.coindesk.com/policy/2025/12/01/u-s-fdic-chief-says-first-genius-act-regulations-heading-for-proposal-this-month"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 14,
+      "name": "Anchorage Digital Bank",
+      "official_name": "Anchorage Digital Bank National Association",
+      "is_verified": 0,
+      "priority": null
+    },
+    {
+      "id": 24,
+      "name": "BitGo",
+      "official_name": "BitGo Bank & Trust, National Association",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 47,
+      "name": "Bridge",
+      "official_name": "Bridge Building Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 1,
+      "name": "Circle",
+      "official_name": "Circle Internet Group, Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 42,
+      "name": "Fidelity Digital Assets",
+      "official_name": "Fidelity Digital Assets, National Association",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 13,
+      "name": "GMO Trust",
+      "official_name": "GMO-Z.com Trust Company, Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 15,
+      "name": "Gemini",
+      "official_name": "Gemini Trust Company, LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 4,
+      "name": "Paxos",
+      "official_name": "Paxos Holdings LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 12,
+      "name": "Ripple",
+      "official_name": "Ripple Labs Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 25,
+      "name": "SoFi",
+      "official_name": "SoFi Bank, National Association",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 40,
+      "name": "Wyoming Stable Token Commission",
+      "official_name": "Wyoming Stable Token Commission",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "77dcdf44-6c9b-41da-89b4-1c24cc5eb979",
+  "legiscan_id": 2069608,
+  "state": "FL",
+  "bill_number": "H1415",
+  "title": "Use of Digital Currency by the Department of Financial Services",
+  "description": "Establishes Florida Stablecoin Pilot Program within DFS; authorizes DFS to engage in certain activities, designate one or more payment stablecoins for certain activities, & accept payment stablecoins; requires that certain payment stablecoins meet specified criteria; authorizes program participants to elect to voluntarily participate in program & remit payment stablecoins to compatible digital wallet address; requires certain participants to provide DFS with such address; requires DFS to comply with certain requirements & provide such address for specified purpose; authorizes DFS to conduct examinations, audits, & investigations of permitted payment stablecoin issuers; requires DFS to coordinate with OFR under certain circumstances; requires DFS to monitor & evaluate pilot program & collect certain data; requires DFS to submit annual report containing certain information to Governor & Legislature beginning on specified date & annually thereafter; authorizes DFS to adopt rules.",
+  "summary": "This bill establishes a Florida Stablecoin Pilot Program within the Department of Financial Services (DFS) that allows the state to accept and use digital currency payments from program participants. The DFS is authorized to designate approved payment stablecoins, conduct examinations of stablecoin issuers, and require participants to provide digital wallet addresses for remitting payments, while being required to monitor the program and submit annual reports to the Governor and Legislature. The bill affects the DFS, stablecoin issuers, and government entities participating in the pilot program.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:27.308+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:22.498+00:00",
+  "note": null,
+  "change_hash": "11f924e7f991def6e70d5da5c033b72b",
+  "state_link": "https://www.flsenate.gov/Session/Bill/2026/1415",
+  "legiscan_url": "https://legiscan.com/FL/bill/H1415/2026",
+  "last_action": "Laid on Table, refer to CS/CS/SB 1568",
+  "last_action_date": "2026-03-11",
+  "session_id": 2220,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:33.70221+00:00",
+  "updated_at": "2026-03-25T02:03:28.240986+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "2b1a4067-9d6a-47e0-bfb0-08831f24a164",
+      "name": "Stablecoins",
+      "slug": "stablecoins",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "77dcdf44-6c9b-41da-89b4-1c24cc5eb979",
+      "legiscan_people_id": null,
+      "name": "Commerce Committee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "77dcdf44-6c9b-41da-89b4-1c24cc5eb979",
+      "legiscan_people_id": null,
+      "name": "Insurance & Banking Subcommittee",
+      "party": "",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "77dcdf44-6c9b-41da-89b4-1c24cc5eb979",
+      "legiscan_people_id": null,
+      "name": "Jeff Holcomb",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "77dcdf44-6c9b-41da-89b4-1c24cc5eb979",
+      "legiscan_people_id": null,
+      "name": "Mike Giallombardo",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Stablecoins",
+    "Payments & Commerce",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "stablecoins",
+    "payments-commerce",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Commerce Committee",
+  "sponsor_names": [
+    "Commerce Committee",
+    "Insurance & Banking Subcommittee",
+    "Jeff Holcomb",
+    "Mike Giallombardo"
+  ]
+}

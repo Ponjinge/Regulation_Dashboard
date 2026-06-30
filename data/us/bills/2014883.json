@@ -1,0 +1,81 @@
+{
+  "id": "2db98258-be38-4f8c-9a9e-9ad57d66fd9c",
+  "legiscan_id": 2014883,
+  "state": "US",
+  "bill_number": "HR248",
+  "title": "Emphasizing the importance and power of distributed ledger technologies (DLT) to support democratic governance, human rights, internet freedom, and transparency.",
+  "description": "Emphasizing the importance and power of distributed ledger technologies (DLT) to support democratic governance, human rights, internet freedom, and transparency.",
+  "summary": "This bill emphasizes the potential of distributed ledger technologies (such as blockchain) to strengthen democratic governance, protect human rights, support internet freedom, and increase transparency. While the bill does not appear to establish specific requirements or prohibitions, it expresses Congressional support for recognizing how these technologies could be applied to benefit democratic institutions and individual rights. The bill's focus is on highlighting the importance of distributed ledger technologies rather than creating new regulations or mandates.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:28.385+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T22:00:59.094+00:00",
+  "note": null,
+  "change_hash": "33b882f346605051cae51a3e417eaf40",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-resolution/248/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HR248/2025",
+  "last_action": "Referred to the House Committee on Foreign Affairs.",
+  "last_action_date": "2025-03-25",
+  "session_id": 2199,
+  "bill_type": "R",
+  "body": "H",
+  "created_at": "2026-03-24T21:06:06.705269+00:00",
+  "updated_at": "2026-03-25T02:04:42.515882+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2db98258-be38-4f8c-9a9e-9ad57d66fd9c",
+      "legiscan_people_id": null,
+      "name": "Gabe Amo",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2db98258-be38-4f8c-9a9e-9ad57d66fd9c",
+      "legiscan_people_id": null,
+      "name": "Young Kim",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Gabe Amo",
+  "sponsor_names": [
+    "Gabe Amo",
+    "Young Kim"
+  ]
+}

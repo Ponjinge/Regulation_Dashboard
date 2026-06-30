@@ -1,0 +1,91 @@
+{
+  "id": "18ceea9e-7569-4fb4-9908-0757d2f4857a",
+  "legiscan_id": 2090651,
+  "state": "TN",
+  "bill_number": "SB2053",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7; Title 13 and Title 68, relative to local government approval.",
+  "description": "As introduced, requires a local legislative body to approve the location of any quarry or digital asset mining facility in a public meeting. - Amends TCA Title 5; Title 6; Title 7; Title 13 and Title 68.",
+  "summary": "This Tennessee bill requires local legislative bodies to publicly approve the location of quarries and digital asset mining facilities within their jurisdictions. The measure amends multiple sections of Tennessee law governing local government authority and land use decisions. The bill affects companies and operators seeking to establish these facilities, as they would need to obtain approval through a public meeting process conducted by local officials.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-22T15:27:58.011+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:48:05.626+00:00",
+  "note": null,
+  "change_hash": "9103e35770118b902d736a3786dc2067",
+  "state_link": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2053&ga=114",
+  "legiscan_url": "https://legiscan.com/TN/bill/SB2053/2025",
+  "last_action": "Re-refer to S. Cal Comm",
+  "last_action_date": "2026-04-21",
+  "session_id": 2161,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:57:23.870063+00:00",
+  "updated_at": "2026-04-22T15:27:58.029799+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "18ceea9e-7569-4fb4-9908-0757d2f4857a",
+      "legiscan_people_id": null,
+      "name": "Ken Yager",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "18ceea9e-7569-4fb4-9908-0757d2f4857a",
+      "legiscan_people_id": null,
+      "name": "Randy McNally",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "18ceea9e-7569-4fb4-9908-0757d2f4857a",
+      "legiscan_people_id": null,
+      "name": "Heidi Campbell",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ken Yager",
+  "sponsor_names": [
+    "Ken Yager",
+    "Randy McNally",
+    "Heidi Campbell"
+  ]
+}

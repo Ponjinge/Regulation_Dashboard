@@ -1,0 +1,89 @@
+{
+  "id": "2e01b172-07b7-4261-8809-d897d992d552",
+  "legiscan_id": 2043698,
+  "state": "US",
+  "bill_number": "SB2766",
+  "title": "Consumer Safety Technology Act Digital Taxonomy Act Blockchain Innovation Act AI for Consumer Product Safety Act",
+  "description": "A bill to direct the Consumer Product Safety Commission to establish a pilot program to explore the use of artificial intelligence in support of the mission of the Commission and to direct the Secretary of Commerce and the Federal Trade Commission to study and report on the use of blockchain technology and tokens, respectively.",
+  "summary": "This bill directs the Consumer Product Safety Commission to establish a pilot program that tests artificial intelligence to support its consumer safety mission. It also requires the Secretary of Commerce and the Federal Trade Commission to study and report on the use of blockchain technology and tokens. The legislation affects federal agencies responsible for consumer protection and aims to explore how emerging technologies could improve product safety oversight.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:56.861+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:08.113+00:00",
+  "note": null,
+  "change_hash": "244582de29085215d5719d1b060ae818",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/2766/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB2766/2025",
+  "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "last_action_date": "2025-09-10",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:03:56.368506+00:00",
+  "updated_at": "2026-03-25T02:04:22.844535+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "2e01b172-07b7-4261-8809-d897d992d552",
+      "legiscan_people_id": null,
+      "name": "John Curtis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "2e01b172-07b7-4261-8809-d897d992d552",
+      "legiscan_people_id": null,
+      "name": "Lisa Rochester",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "John Curtis",
+  "sponsor_names": [
+    "John Curtis",
+    "Lisa Rochester"
+  ]
+}

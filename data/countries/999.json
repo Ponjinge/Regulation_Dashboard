@@ -1,0 +1,334 @@
+{
+  "table_summary": {
+    "id": 999,
+    "name": "European Union (EU)",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Electronic Money Tokens (EMTs). Require single fiat currency peg, with 1:1 backing. No foreign currency multi-currency combinations permitted.",
+    "crypto_backed": 1,
+    "crypto_alert": "Asset Referenced Tokens (ARTs) can reference multiple assets, including crypto, but only if they are issued by authorized entities. Crypto-only collateral are not recognized as EMTs.",
+    "commodity_backed": 1,
+    "commodity_alert": "ARTs can reference commodities (e.g. gold, silver, oil). They are allowed under MiCAR, if properly backed and authorized.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "MiCAR explicitly prohibits algorithmic stablecoins that attempt to maintain value through supply-side mechanisms rather than reserve backing. The regulation defines stablecoins strictly by their backing mechanism, not their purported design:​\n* EMTs must maintain 1:1 backing in fiat reserves\n* ARTs must maintain backing in clearly defined baskets of assets\n* Both require full, liquid reserve backing to ensure redemption capacity​\nAny token claiming to be a stablecoin but lacking adequate backing falls outside the legal definitions and faces enforcement action.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Allowed",
+    "commodity_backed_label": "Allowed",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 999,
+  "url": "https://tracker.stride.sc/country.html?id=999",
+  "detail": {
+    "id": 999,
+    "name": "European Union (EU)",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 2,
+    "fiat_backed": 1,
+    "fiat_alert": "Electronic Money Tokens (EMTs). Require single fiat currency peg, with 1:1 backing. No foreign currency multi-currency combinations permitted.",
+    "crypto_backed": 1,
+    "crypto_alert": "Asset Referenced Tokens (ARTs) can reference multiple assets, including crypto, but only if they are issued by authorized entities. Crypto-only collateral are not recognized as EMTs.",
+    "commodity_backed": 1,
+    "commodity_alert": "ARTs can reference commodities (e.g. gold, silver, oil). They are allowed under MiCAR, if properly backed and authorized.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "MiCAR explicitly prohibits algorithmic stablecoins that attempt to maintain value through supply-side mechanisms rather than reserve backing. The regulation defines stablecoins strictly by their backing mechanism, not their purported design:​\n* EMTs must maintain 1:1 backing in fiat reserves\n* ARTs must maintain backing in clearly defined baskets of assets\n* Both require full, liquid reserve backing to ensure redemption capacity​\nAny token claiming to be a stablecoin but lacking adequate backing falls outside the legal definitions and faces enforcement action.",
+    "description": "Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010, and Directives 2013/36/EU and (EU) 2019/1937.​\nThe regulation is unofficially called Markets in Crypto-Assets (MiCA) or Markets in Crypto-Assets Regulation (MiCAR) for short.\n\nMiCAR implements a categorical prohibition on yield-bearing stablecoins at both the issuer and service provider levels. This represents a fundamental policy departure from traditional e-money directives and has triggered significant market realignment.\n\nMiCAR grants unconditional redemption rights to all token holders on demand. The framework distinguishes between e-money tokens and asset-referenced tokens while establishing clear fee principles:​\nFor E-Money Tokens (Article 49):\n* EMT issuers must redeem tokens \"on request\" at par value in non-electronic money (cash or credit transfers). Redemption is typically fee-free, with limited exceptions specified in Article 46.​\n* The redemption obligation applies at all times, including during stress scenarios, ensuring equity among all token holders regardless of when they acquired or attempt to redeem their holdings.​\n\nFor Asset-Referenced Tokens (Article 39):\n* ART holders maintain a claim against issuers for redemption at market value of the referenced assets (not par value), or by delivery of the underlying assets themselves. Like EMTs, this redemption right is unconditional and continuous.\n\nUnlike redemption restrictions, MiCAR contains no explicit prohibition on issuance fees, meaning stablecoin issuers may charge fees when tokens are created or purchased. However, any such fees must be:​\n* Transparent and disclosed to users\n* Non-discriminatory among buyers\n* Clearly itemized in whitepapers and terms of service\n\n",
+    "regulator_name": "European Banking Authority (EBA), European Securities and Markets Authority (ESMA) & National Regulators",
+    "regulator_description": "EBA sets technical standards; ESMA advises on crypto classification; National Regulators in each EU member state authorize and supervise issuers. This results in decentralized supervision across 27 member states with coordination.\n\nThe EBA holds primary responsibility for supervising asset-referenced tokens (ARTs) and e-money tokens (EMTs). Its specific functions include:​\n* Significance Assessment: Conducting assessments to identify if ARTs or EMTs meet the criteria for \"significance\" (>€5 billion in circulation or >10 million token holders)\n* Direct Supervision: Acting as the direct supervisor for all significant ART issuers\n* Dual Supervision: Working alongside national competent authorities to oversee significant EMT issuers issued by electronic money institutions\n* Supervisory Colleges: Establishing and chairing supervisory colleges to coordinate oversight across member states\n* Investigatory Powers: Requesting information, conducting investigations, carrying out on-site inspections, imposing fines, and taking supervisory measures\n\nESMA functions as the supervisory authority for crypto-asset service providers (CASPs) operating across multiple EU countries and issues technical standards. Its role encompasses:​\n* Cross-Border CASP Oversight: Supervising crypto-asset service providers with operations spanning multiple member states\n* Technical Standards Development: Issuing regulatory technical standards (RTS) and implementing technical standards (ITS) to harmonize requirements across the EU\n* Market Abuse Supervision: Publishing guidelines on supervisory practices for detecting and preventing market abuse (most recently in April 2025)​\n* Emergency Powers: Taking precautionary measures to protect consumers and potentially intervening temporarily in crypto markets at the EU level\n* Coordination: Facilitating cooperation between national supervisory authorities and coordinating cross-border enforcement\n\nEach EU member state designates one or more competent authorities responsible for MiCAR implementation at the national level (e.g. BaFin in Germany, Central Bank of Ireland in Ireland, etc.). These authorities are responsible for:​\n* Licensing and Authorization: Granting authorization to crypto-asset service providers and stablecoin issuers operating within their jurisdiction\n* Local Supervision: Conducting on-site inspections, investigations, and routine monitoring\n* Enforcement: Imposing administrative sanctions, issuing cease-and-desist orders, and prohibiting unlawful practices\n* Criminal Referrals: Referring matters for criminal investigation when applicable\n* Penalty Implementation: Administering the graduated penalty regime outlined in MiCAR",
+    "sponsor_issuer_id": null,
+    "currency": "EUR",
+    "l_classification_name": "E-Money Tokens, Asset-Referenced Tokens",
+    "l_issuer_entity_type": "EMTs: EU Credit Institutions (Banks) and Electronic Money Institutions (EMIs)\nARTs: Any EU-established legal person, credit institutions\n\nAll issuers must be established in the EU, with their registered office in an EU Member State",
+    "l_capital_requirements": "EMTs: Token must reference at least 1 official currency, at least €350,000\nARTs: Minimum 2% of average reserve assets or €350,000, whichever is higher",
+    "l_backing_reserve": "Both EMTs and ARTs demand full 1:1 backing of issued tokens with reserves segregated from issuer assets to protect holders in insolvency.\n\nEMTs: At least 30% of funds received must be held in a separate account with an EU credit institution\nRemainder to be invested in secure, low-risk, and highly liquid financial instruments with minimal market and credit risk\nARTs: Issuers must maintain diversified, high-quality reserve assets\n\nMonthly third-party attestations required\n",
+    "l_report_whitepaper": "Issuers of both EMTs and ARTs must publish approved whitepapers detailing stabilization mechanisms, risks, reserves, user rights, and redemption processes before public offers.\nEMT and ART Issuers must have redemption and recovery plans in place, which must be submitted to the competent authority",
+    "l_redemption_speed": "EMTs and ARTs: Holders can redeem at any time at par or market value without fees",
+    "l_foreign_issuers": "Non-EU issuers cannot directly offer EMTs or ARTs in the EU and must establish an EU-domiciled entity",
+    "l_requirements": "- Token must reference at least one official currency\n- Full backing on a 1:1 basis by liquid, low-risk reserves\n- Maintain at least 30% of funds as reserve at a credit institution (Low-risk, high liquid assets with minimal market and credit risk)\n- Publish a compliant crypto-asset white paper",
+    "s_issuer_entity_type": "Licensed Banks/EMIs & Authorized legal persons",
+    "s_minimum_capital": "€350,000 or 2% of reserve assets (ARTs)",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Monthly",
+    "s_whitepaper_reportreport_plan": "Whitepaper",
+    "s_redemption_speed": "T+0",
+    "s_currencies_accepted": null,
+    "explicitly allow crossborder?": "EU/EEA Countries",
+    "s_local_subsidiary_needed": "Yes",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 0,
+    "stablecoins_currency_count": 16,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Allowed",
+    "commodity_backed_label": "Allowed",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 9,
+      "country_id": 999,
+      "title": "MiCAR - Markets in Crypto-Assets Regulation",
+      "enacted_date": "2024-12-30",
+      "description": "MiCAR is the first comprehensive cross-jurisdictional regulatory framework for crypto-assets at a global level. It establishes a harmonized regulatory regime across all EU member states, replacing a fragmented patchwork of national frameworks. The regulation is part of the European Commission's Digital Finance Package (adopted September 2020) designed to promote financial innovation while safeguarding consumer protection and financial stability.​\n\nThe framework addresses several key market areas:​\n* Issuance of crypto-assets including transparency and disclosure requirements\n* Crypto-asset service providers (CASPs) providing services like custody, exchange, trading, and advisory services\n* Consumer and investor protection for trading and custody of crypto-assets\n* Market abuse prevention on crypto exchanges\n* Business organization requirements for issuers and service providers\n\nMiCAR categorizes crypto-assets into three classes:​\n* Asset-Referenced Tokens (ARTs): Tokens referenced to a basket of assets or economic variables\n* E-Money Tokens (EMTs): Digital representations of fiat currency\n* Other crypto-assets: Including utility tokens and other crypto-assets not classified as ARTs or EMTs",
+      "citation": "https://www.centralbank.ie/regulation/markets-in-crypto-assets-regulation"
+    }
+  ],
+  "events": [
+    {
+      "id": 11,
+      "timeline_id": 3,
+      "date": "9/6/2023",
+      "type": 2,
+      "title": "Publication",
+      "details": "Published in Official Journal of the EU",
+      "citation": "https://www.bundesbank.de/en/tasks/banking-supervision/individual-aspects/micar-markets-in-crypto-assets-regulation-913886"
+    },
+    {
+      "id": 14,
+      "timeline_id": 3,
+      "date": "5/10/2023",
+      "type": 1,
+      "title": "ESMA Consultation 2",
+      "details": "Second technical standards consultation package published",
+      "citation": "https://www.esma.europa.eu/sites/default/files/2023-10/ESMA75-453128700-438_MiCA_Consultation_Paper_2nd_package.pdf"
+    },
+    {
+      "id": 20,
+      "timeline_id": 3,
+      "date": "31/3/2025",
+      "type": 2,
+      "title": "Final Technical Standards Entry into Force",
+      "details": "Final package of MiCAR-specific policy documents entered into force (20 days after publication on 2024-12-31)",
+      "citation": "https://advapay.eu/micar-what-businesses-need-to-know-and-do-next/"
+    },
+    {
+      "id": 16,
+      "timeline_id": 3,
+      "date": "30/6/2024",
+      "type": 3,
+      "title": "ART/EMT Applicability",
+      "details": "Stablecoin regulations (Titles III & IV) begin enforcement",
+      "citation": "https://legalnodes.com/article/mica-regulation-explained"
+    },
+    {
+      "id": 19,
+      "timeline_id": 3,
+      "date": "30/12/2024",
+      "type": 2,
+      "title": "Transfer of Funds Regulation",
+      "details": "Travel Rule compliance enforcement begins alongside MiCAR",
+      "citation": "https://tangany.com/blog/micar-key-deadlines"
+    },
+    {
+      "id": 18,
+      "timeline_id": 3,
+      "date": "30/12/2024",
+      "type": 3,
+      "title": "CASP Full Implementation",
+      "details": "All remaining provisions, including Crypto-Asset Service Provider (CASP) requirements, become applicable",
+      "citation": "https://www.bundesbank.de/en/tasks/banking-supervision/individual-aspects/micar-markets-in-crypto-assets-regulation-913886"
+    },
+    {
+      "id": 12,
+      "timeline_id": 3,
+      "date": "29/6/2023",
+      "type": 3,
+      "title": "Entry Into Force",
+      "details": "Regulation officially comes into force",
+      "citation": "https://www.bundesbank.de/en/tasks/banking-supervision/individual-aspects/micar-markets-in-crypto-assets-regulation-913886"
+    },
+    {
+      "id": 15,
+      "timeline_id": 3,
+      "date": "25/3/2024",
+      "type": 1,
+      "title": "ESMA Consultation 3",
+      "details": "Third technical standards consultation package published",
+      "citation": "https://www.esma.europa.eu/sites/default/files/2024-03/ESMA75-453128700-1002_MiCA_Consultation_Paper_-_RTS_market_abuse_and_GLs_on_investor_protection_and_operational_resilience.pdf"
+    },
+    {
+      "id": 9,
+      "timeline_id": 3,
+      "date": "20/4/2023",
+      "type": 2,
+      "title": "Legislative Approval",
+      "details": "European Parliament adopts MiCAR",
+      "citation": "https://en.wikipedia.org/wiki/Markets_in_Crypto-Assets"
+    },
+    {
+      "id": 17,
+      "timeline_id": 3,
+      "date": "17/12/2024",
+      "type": 1,
+      "title": "ESMA Final Standards Package",
+      "details": "ESMA publishes final regulatory technical standards (RTS) and implementing technical standards (ITS)",
+      "citation": "https://www.esma.europa.eu/sites/default/files/2024-12/ESMA75-223375936-6089_Final_Report_-_GLs_on_security_access_protocols_-_Art._14_1__d_.pdf"
+    },
+    {
+      "id": 10,
+      "timeline_id": 3,
+      "date": "16/5/2023",
+      "type": 2,
+      "title": "Council Approval",
+      "details": "European Council approval",
+      "citation": "https://www.bundesbank.de/en/tasks/banking-supervision/individual-aspects/micar-markets-in-crypto-assets-regulation-913886"
+    },
+    {
+      "id": 13,
+      "timeline_id": 3,
+      "date": "12/7/2023",
+      "type": 1,
+      "title": "ESMA Consultation 1",
+      "details": "First technical standards consultation package published",
+      "citation": "https://www.esma.europa.eu/sites/default/files/2023-07/ESMA74-449133380-425_MiCA_Consultation_Paper_1st_package.pdf"
+    },
+    {
+      "id": 21,
+      "timeline_id": 3,
+      "date": "1/7/2026",
+      "type": 2,
+      "title": "VASP to CASP Transition Deadline",
+      "details": "Virtual Asset Service Provider (VASP) license holders must transition to Crypto-Asset Service Provider (CASP) authorization",
+      "citation": "https://advapay.eu/micar-what-businesses-need-to-know-and-do-next/"
+    }
+  ],
+  "issuers": [
+    {
+      "id": 55,
+      "name": "Bison Bank",
+      "official_name": "Bison Bank, S.A.",
+      "is_verified": 0,
+      "priority": null
+    },
+    {
+      "id": 21,
+      "name": "AIEU Services",
+      "official_name": "AIEU Services Limited S.A.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 17,
+      "name": "AllUnity",
+      "official_name": "AllUnity GmbH",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 5,
+      "name": "Banking Circle",
+      "official_name": "B Circle Holding S.A.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 29,
+      "name": "Blue EMI",
+      "official_name": "BLUE EMI LT, UAB",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 1,
+      "name": "Circle",
+      "official_name": "Circle Internet Group, Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 6,
+      "name": "Eurodollar",
+      "official_name": "Eurodollar Group",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 28,
+      "name": "Fiat Republic",
+      "official_name": "Fiat Republic Netherlands B.V.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 51,
+      "name": "HEURO",
+      "official_name": "Heuro SAS",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 50,
+      "name": "Newrails",
+      "official_name": "Newrails, UAB",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 30,
+      "name": "ODDO BHF",
+      "official_name": "ODDO BHF SCA",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 4,
+      "name": "Paxos",
+      "official_name": "Paxos Holdings LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 7,
+      "name": "Quantoz",
+      "official_name": "Quantoz Payments B.V.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 12,
+      "name": "Ripple",
+      "official_name": "Ripple Labs Inc.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 2,
+      "name": "SG Forge",
+      "official_name": "Société Générale - FORGE",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 3,
+      "name": "Schuman Financial",
+      "official_name": "Schuman Financial AG",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 8,
+      "name": "StablR",
+      "official_name": "StablR Limited",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 27,
+      "name": "Stable Labs",
+      "official_name": "Payment Corporation SE",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 26,
+      "name": "Stable Mint",
+      "official_name": "Stable Mint Ltd",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

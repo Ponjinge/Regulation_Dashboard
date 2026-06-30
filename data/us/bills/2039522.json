@@ -1,0 +1,99 @@
+{
+  "id": "15bf731c-dec3-44ad-b814-dcd1519e4c3e",
+  "legiscan_id": 2039522,
+  "state": "US",
+  "bill_number": "SB2284",
+  "title": "Keep Your Coins Act of 2025",
+  "description": "A bill to prohibit Federal agencies from restricting the use of convertible virtual currency by a person to purchase goods or services for the person's own use, and for other purposes.",
+  "summary": "This bill prohibits federal agencies from restricting individuals' use of convertible virtual currency (such as cryptocurrency) to buy goods or services for personal use. The legislation aims to protect consumers' ability to spend digital assets without government interference. The bill applies to all federal agencies and their regulatory authority over virtual currency transactions for personal purchases.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:01.597+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:36.069+00:00",
+  "note": null,
+  "change_hash": "de53d43bfab54558ff58a9fd1df8ad61",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/2284/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB2284/2025",
+  "last_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "last_action_date": "2025-07-15",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:00:10.406138+00:00",
+  "updated_at": "2026-03-25T02:03:33.251768+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "15bf731c-dec3-44ad-b814-dcd1519e4c3e",
+      "legiscan_people_id": null,
+      "name": "Ted Budd",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "15bf731c-dec3-44ad-b814-dcd1519e4c3e",
+      "legiscan_people_id": null,
+      "name": "Mike Lee",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "15bf731c-dec3-44ad-b814-dcd1519e4c3e",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Payments & Commerce",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "payments-commerce",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ted Budd",
+  "sponsor_names": [
+    "Ted Budd",
+    "Mike Lee",
+    "Cynthia Lummis"
+  ]
+}

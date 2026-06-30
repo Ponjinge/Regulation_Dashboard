@@ -1,0 +1,81 @@
+{
+  "id": "8cf25ea0-0a3f-4103-b677-b7cf082de1b8",
+  "legiscan_id": 2072094,
+  "state": "US",
+  "bill_number": "SB3611",
+  "title": "Blockchain Regulatory Certainty Act of 2026",
+  "description": "A bill to clarify the treatment of certain non-controlling developers or providers of distributed ledger services involved in digital assets with respect to money transmission laws, and for other purposes.",
+  "summary": "This bill seeks to clarify how money transmission laws apply to developers and providers of blockchain and distributed ledger technology who are not in a controlling position. The legislation aims to provide regulatory certainty for non-controlling developers and service providers involved with digital assets, potentially exempting or limiting their obligations under federal money transmission regulations. The bill affects technology developers, blockchain service providers, and federal financial regulators overseeing money transmission compliance.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:33.298+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:56.536+00:00",
+  "note": null,
+  "change_hash": "9f5b3ba19e059e7b3be18ea4a8b2ea6b",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-bill/3611/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SB3611/2025",
+  "last_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "last_action_date": "2026-01-12",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:57:53.402115+00:00",
+  "updated_at": "2026-03-25T02:03:17.238048+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "8cf25ea0-0a3f-4103-b677-b7cf082de1b8",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "8cf25ea0-0a3f-4103-b677-b7cf082de1b8",
+      "legiscan_people_id": null,
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Cynthia Lummis",
+  "sponsor_names": [
+    "Cynthia Lummis",
+    "Ron Wyden"
+  ]
+}

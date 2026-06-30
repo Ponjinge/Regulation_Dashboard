@@ -1,0 +1,79 @@
+{
+  "id": "7dca38be-5ad4-4e56-b8e6-1b2a164a0af1",
+  "legiscan_id": 2056545,
+  "state": "ME",
+  "bill_number": "LD1998",
+  "title": "An Act to Authorize Registration of Certain Cash-dispensing Machines Through the Nationwide Mortgage Licensing System and Registry and to Limit the Use of Certain Cash-dispensing Machines as Virtual Currency Kiosks",
+  "description": "An Act to Authorize Registration of Certain Cash-dispensing Machines Through the Nationwide Mortgage Licensing System and Registry and to Limit the Use of Certain Cash-dispensing Machines as Virtual Currency Kiosks",
+  "summary": "This Maine bill authorizes cash-dispensing machines to be registered through the Nationwide Mortgage Licensing System and Registry. The bill also restricts the use of certain cash-dispensing machines from operating as virtual currency kiosks, limiting their function to traditional cash transactions. The measure affects operators and users of these machines by establishing regulatory requirements for their registration and operation.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:49.069+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:52:09.303+00:00",
+  "note": null,
+  "change_hash": "a9ab14e8aca70f5a7238217cf009f914",
+  "state_link": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1998&snum=132",
+  "legiscan_url": "https://legiscan.com/ME/bill/LD1998/2025",
+  "last_action": "PASSED TO BE ENACTED, in concurrence.",
+  "last_action_date": "2026-02-26",
+  "session_id": 2181,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:59:39.566552+00:00",
+  "updated_at": "2026-03-25T02:03:31.764347+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "7dca38be-5ad4-4e56-b8e6-1b2a164a0af1",
+      "legiscan_people_id": null,
+      "name": "Donna Bailey",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Donna Bailey",
+  "sponsor_names": [
+    "Donna Bailey"
+  ]
+}

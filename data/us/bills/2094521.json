@@ -1,0 +1,111 @@
+{
+  "id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+  "legiscan_id": 2094521,
+  "state": "SD",
+  "bill_number": "HB1155",
+  "title": "Permit the state to invest in Bitcoin.",
+  "description": "Permit the state to invest in Bitcoin.",
+  "summary": "This bill would authorize South Dakota to invest state funds in Bitcoin, allowing the state to hold cryptocurrency as part of its financial portfolio. The legislation would apply to state government agencies responsible for managing public funds and treasury operations. The bill establishes the legal framework for the state to purchase and hold Bitcoin as an investment asset.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:08.003+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:40.569+00:00",
+  "note": null,
+  "change_hash": "79214366f4c914616e7bebaf8fe0eeb0",
+  "state_link": "https://sdlegislature.gov/#/Session/Bill/26633",
+  "legiscan_url": "https://legiscan.com/SD/bill/HB1155/2026",
+  "last_action": "Commerce and Energy Deferred to the 41st legislative day, Passed, YEAS 10, NAYS 3. H.J. 13",
+  "last_action_date": "2026-02-06",
+  "session_id": 2231,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:52.003539+00:00",
+  "updated_at": "2026-03-25T02:02:56.986366+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+      "legiscan_people_id": null,
+      "name": "Logan Manhart",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+      "legiscan_people_id": null,
+      "name": "Tom Pischke",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+      "legiscan_people_id": null,
+      "name": "Timothy Goodwin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+      "legiscan_people_id": null,
+      "name": "Phil Jensen",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "99a5d951-a325-4490-bfba-a9dc2ce3a60e",
+      "legiscan_people_id": null,
+      "name": "Dylan Jordan",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Logan Manhart",
+  "sponsor_names": [
+    "Logan Manhart",
+    "Tom Pischke",
+    "Timothy Goodwin",
+    "Phil Jensen",
+    "Dylan Jordan"
+  ]
+}

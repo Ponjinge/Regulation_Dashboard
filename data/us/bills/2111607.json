@@ -1,0 +1,159 @@
+{
+  "id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+  "legiscan_id": 2111607,
+  "state": "WV",
+  "bill_number": "SB887",
+  "title": "Relating to requirements for licensure and regulation of money transmission services",
+  "description": "The purpose of this bill is to bring virtual currency kiosks within the purview of money transmission licensure and create disclosure requirements and daily transaction limitations for new and existing customers.",
+  "summary": "This West Virginia bill extends money transmission licensing requirements to virtual currency kiosks, bringing them under the same regulatory framework as other money transmission services. The bill establishes disclosure requirements for customers and imposes daily transaction limits for both new and existing customers using these kiosks. These regulations aim to increase oversight and consumer protections in the virtual currency market.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:56.845+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:46.384+00:00",
+  "note": null,
+  "change_hash": "275fa07a214f6ac6fa4be264040ecb91",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=887&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB887/2026",
+  "last_action": "To Finance",
+  "last_action_date": "2026-02-19",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:56:47.828203+00:00",
+  "updated_at": "2026-03-25T02:03:15.858356+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Trenton Barnhart",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Mike Oliverio",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Anne Charnock",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Laura Wakim Chapman",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Bill Hamilton",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Charles Clements",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Jack Woodrum",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "John Taylor",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "b65cbf28-ea44-4845-9024-9875c8878a58",
+      "legiscan_people_id": null,
+      "name": "Bennett Queen",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Consumer Protection",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "consumer-protection",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Trenton Barnhart",
+  "sponsor_names": [
+    "Trenton Barnhart",
+    "Mike Oliverio",
+    "Anne Charnock",
+    "Laura Wakim Chapman",
+    "Bill Hamilton",
+    "Charles Clements",
+    "Jack Woodrum",
+    "John Taylor",
+    "Bennett Queen"
+  ]
+}

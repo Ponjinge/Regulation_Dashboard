@@ -1,0 +1,103 @@
+{
+  "id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+  "legiscan_id": 2101342,
+  "state": "WV",
+  "bill_number": "SB670",
+  "title": "Adopting Uniform Protected Series Act",
+  "description": "Adopting Uniform Protected Series Act",
+  "summary": "This bill adopts the Uniform Protected Series Act in West Virginia, allowing limited liability companies to establish \"protected series\" — separate legal entities within a single company that can hold distinct assets and members while maintaining liability protections. The legislation establishes the framework for creating, managing, and dissolving protected series, including requirements for naming, registration with the Secretary of State, annual reporting, and governance procedures. The bill primarily affects business entities and their members by providing liability limitations and operational rules for protected series arrangements, similar to structures already available in other states.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-04-03T16:31:46.617+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Governor signature or enactment found in history",
+  "relevance_checked_at": "2026-03-24T21:49:24.58+00:00",
+  "note": null,
+  "change_hash": "5c4a898eb23f2ec0ba26bca614be938e",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=670&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/SB670/2026",
+  "last_action": "Approved by Governor 4/1/2026 - House Journal",
+  "last_action_date": "2026-03-14",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:01:26.58645+00:00",
+  "updated_at": "2026-04-03T16:31:46.641815+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+      "legiscan_people_id": null,
+      "name": "Patrick Martin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+      "legiscan_people_id": null,
+      "name": "Eric Tarr",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+      "legiscan_people_id": null,
+      "name": "Vince Deeds",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+      "legiscan_people_id": null,
+      "name": "John Taylor",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "eb49ae68-232a-442b-b83a-29ac5f9ca356",
+      "legiscan_people_id": null,
+      "name": "Tom Willis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Patrick Martin",
+  "sponsor_names": [
+    "Patrick Martin",
+    "Eric Tarr",
+    "Vince Deeds",
+    "John Taylor",
+    "Tom Willis"
+  ]
+}

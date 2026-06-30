@@ -1,0 +1,71 @@
+{
+  "id": "40753710-675e-4eba-8cef-bac71ece9993",
+  "legiscan_id": 1975497,
+  "state": "NY",
+  "bill_number": "S05157",
+  "title": "Relates to establishing a task force to study and report on the potential implementation of blockchain technology in state record keeping, information storage, and service delivery.",
+  "description": "Relates to establishing a task force to study and report on the potential implementation of blockchain technology in state record keeping, information storage, and service delivery.",
+  "summary": "This bill establishes a task force to study how blockchain technology could be used to improve New York State's record keeping, information storage, and service delivery systems. The task force would examine the potential benefits and feasibility of implementing blockchain across state agencies and operations. The bill requires the task force to report its findings and recommendations on blockchain adoption for state government functions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:41.775+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:38.641+00:00",
+  "note": null,
+  "change_hash": "0719487ea38e2e48f828668de3b733c2",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/S5157",
+  "legiscan_url": "https://legiscan.com/NY/bill/S05157/2025",
+  "last_action": "REFERRED TO INTERNET AND TECHNOLOGY",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:03:46.526868+00:00",
+  "updated_at": "2026-03-25T02:03:44.308491+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "40753710-675e-4eba-8cef-bac71ece9993",
+      "legiscan_people_id": null,
+      "name": "Leroy Comrie",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Leroy Comrie",
+  "sponsor_names": [
+    "Leroy Comrie"
+  ]
+}

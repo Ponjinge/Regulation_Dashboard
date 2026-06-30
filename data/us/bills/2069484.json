@@ -1,0 +1,63 @@
+{
+  "id": "6bbe8efb-58d0-49c7-a824-af2de7d52846",
+  "legiscan_id": 2069484,
+  "state": "RI",
+  "bill_number": "S2021",
+  "title": "Establishes a simplified exemption from state income tax for small-scale Bitcoin transactions up to $5,000 per month, or $20,000 per taxable year.",
+  "description": "TAXATION -- PERSONAL INCOME TAX - Establishes a simplified exemption from state income tax for small-scale Bitcoin transactions up to $5,000 per month, or $20,000 per taxable year.",
+  "summary": "This Rhode Island bill creates a tax exemption for individuals who engage in small-scale Bitcoin transactions, allowing them to exclude up to $5,000 per month (or $20,000 per taxable year) from state income tax calculations. The exemption simplifies tax filing for Rhode Island residents by removing the need to report income from Bitcoin transactions below these thresholds. The provision applies to personal income tax and is designed to reduce the tax burden on individuals conducting modest cryptocurrency transactions.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:34.691+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:13.993+00:00",
+  "note": null,
+  "change_hash": "8b50e78c6b37bf83f0d14b9ade892d5e",
+  "state_link": "https://status.rilegislature.gov/",
+  "legiscan_url": "https://legiscan.com/RI/bill/S2021/2026",
+  "last_action": "Introduced, referred to Senate Finance",
+  "last_action_date": "2026-01-09",
+  "session_id": 2253,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:57:54.507376+00:00",
+  "updated_at": "2026-03-25T02:03:26.221768+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "6bbe8efb-58d0-49c7-a824-af2de7d52846",
+      "legiscan_people_id": null,
+      "name": "Peter Appollonio",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation"
+  ],
+  "category_slugs": [
+    "crypto-taxation"
+  ],
+  "primary_sponsor": "Peter Appollonio",
+  "sponsor_names": [
+    "Peter Appollonio"
+  ]
+}

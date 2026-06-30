@@ -1,0 +1,149 @@
+{
+  "id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+  "legiscan_id": 2046834,
+  "state": "WI",
+  "bill_number": "SB535",
+  "title": "The regulation of digital assets.",
+  "description": "An Act to create 66.0443, 138.015, 217.03 (1) (p) and 551.202 (28) of the statutes; Relating to: the regulation of digital assets.",
+  "summary": "This Wisconsin bill establishes new regulations for digital assets by creating statutory provisions across multiple state codes. The legislation affects state agencies and entities involved in financial regulation, banking, and commerce by requiring them to implement standards and oversight mechanisms for digital asset activities. The bill creates new regulatory frameworks and definitions related to digital assets within Wisconsin's existing statutory structure.",
+  "status": 6,
+  "stage": "Introduced",
+  "is_dead": true,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": null,
+  "classify_confidence": null,
+  "classify_reason": null,
+  "relevance_checked_at": "2026-03-24T21:57:10.668+00:00",
+  "note": null,
+  "change_hash": "6d5318592b5301bb2a88dea106bebc29",
+  "state_link": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb535",
+  "legiscan_url": "https://legiscan.com/WI/bill/SB535/2025",
+  "last_action": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "last_action_date": "2026-03-23",
+  "session_id": 2197,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:53:57.64722+00:00",
+  "updated_at": "2026-03-27T22:29:09.012562+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Patrick Testin",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Adam Neylon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Nate Gustafson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Rick Gundrum",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Dan Knodl",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Rob Kreibich",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Scott Krug",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "4ff0f8a7-6a53-4386-91d5-a67d936bd4fe",
+      "legiscan_people_id": null,
+      "name": "Travis Tranel",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Money Transmission",
+    "Payments & Commerce"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "money-transmission",
+    "payments-commerce"
+  ],
+  "primary_sponsor": "Patrick Testin",
+  "sponsor_names": [
+    "Patrick Testin",
+    "Adam Neylon",
+    "Nate Gustafson",
+    "Rick Gundrum",
+    "Dan Knodl",
+    "Rob Kreibich",
+    "Scott Krug",
+    "Travis Tranel"
+  ]
+}

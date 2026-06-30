@@ -1,0 +1,87 @@
+{
+  "id": "43dae2c8-c68c-4d3b-a37c-488763e1b872",
+  "legiscan_id": 2018074,
+  "state": "MN",
+  "bill_number": "HF2946",
+  "title": "Minnesota Bitcoin Act proposed, payments to the state by cryptocurrency allowed, State Board of Investment authorized to invest in cryptocurrency, and various tax provisions modified.",
+  "description": "Minnesota Bitcoin Act proposed, payments to the state by cryptocurrency allowed, State Board of Investment authorized to invest in cryptocurrency, and various tax provisions modified.",
+  "summary": "This bill, known as the Minnesota Bitcoin Act, allows the state to accept cryptocurrency as payment and authorizes the State Board of Investment to invest in cryptocurrency assets. The bill also modifies various tax provisions related to these cryptocurrency transactions and investments. These changes would affect state agencies handling payments and investments, as well as individuals and businesses making cryptocurrency payments to Minnesota.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:48.072+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:52:06.705+00:00",
+  "note": null,
+  "change_hash": "aa3cfc83f94092ef3c7a4e78823af6c8",
+  "state_link": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2946/",
+  "legiscan_url": "https://legiscan.com/MN/bill/HF2946/2025",
+  "last_action": "Author stricken Wolgamott",
+  "last_action_date": "2026-02-26",
+  "session_id": 2151,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:46.205732+00:00",
+  "updated_at": "2026-03-25T02:05:04.749449+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "c4345ebf-b1f5-4fd1-9f08-4860e47908ec",
+      "name": "Payments & Commerce",
+      "slug": "payments-commerce",
+      "color": "#22c55e"
+    },
+    {
+      "id": "0ab6ecfc-f18d-4c84-b8f3-b98eecc7b976",
+      "name": "Strategic Bitcoin Reserve",
+      "slug": "strategic-bitcoin-reserve",
+      "color": "#F7931A"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "43dae2c8-c68c-4d3b-a37c-488763e1b872",
+      "legiscan_people_id": null,
+      "name": "Bernie Perryman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Government Use & Oversight",
+    "Payments & Commerce",
+    "Strategic Bitcoin Reserve"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "government-use-oversight",
+    "payments-commerce",
+    "strategic-bitcoin-reserve"
+  ],
+  "primary_sponsor": "Bernie Perryman",
+  "sponsor_names": [
+    "Bernie Perryman"
+  ]
+}

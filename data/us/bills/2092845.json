@@ -1,0 +1,119 @@
+{
+  "id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+  "legiscan_id": 2092845,
+  "state": "HI",
+  "bill_number": "SB2757",
+  "title": "Relating To Digital Asset Charters.",
+  "description": "Establishes within the Department of Commerce and Consumer Affairs' Division of Financial Institutions, beginning 1/1/2027, a digital asset charter program for licensing, regulating, and overseeing digital asset companies and digital asset business activities. Authorizes companies that participated in the Hawaii Digital Currency Innovation Lab to temporarily continue digital asset business activities without a charter in certain circumstances. Appropriates moneys from the compliance resolution fund. Effective 7/1/2050. (SD2)",
+  "summary": "This Hawaii bill establishes a new digital asset charter program within the Department of Commerce and Consumer Affairs' Division of Financial Institutions, effective January 1, 2027, to license, regulate, and oversee companies engaged in digital asset business activities. Companies that previously participated in the Hawaii Digital Currency Innovation Lab are permitted to temporarily continue their digital asset operations without obtaining a charter under certain conditions. The bill allocates funding from the compliance resolution fund to support the new regulatory program.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:07.85+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:49:03.089+00:00",
+  "note": null,
+  "change_hash": "ce510b34e06e47d9175eec9972719333",
+  "state_link": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2757&year=2026",
+  "legiscan_url": "https://legiscan.com/HI/bill/SB2757/2026",
+  "last_action": "The committee(s) on CPC recommend(s) that the measure be deferred.",
+  "last_action_date": "2026-03-17",
+  "session_id": 2245,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T21:01:24.145941+00:00",
+  "updated_at": "2026-03-25T02:05:02.14203+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+      "legiscan_people_id": null,
+      "name": "Jarrett Keohokalole",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+      "legiscan_people_id": null,
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+      "legiscan_people_id": null,
+      "name": "Troy Hashimoto",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+      "legiscan_people_id": null,
+      "name": "Herbert Richards",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "d1cb8dc7-a800-4237-ade5-dd51a9e89284",
+      "legiscan_people_id": null,
+      "name": "Glenn Wakai",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Money Transmission",
+    "Government Use & Oversight",
+    "Consumer Protection"
+  ],
+  "category_slugs": [
+    "money-transmission",
+    "government-use-oversight",
+    "consumer-protection"
+  ],
+  "primary_sponsor": "Jarrett Keohokalole",
+  "sponsor_names": [
+    "Jarrett Keohokalole",
+    "Stanley Chang",
+    "Troy Hashimoto",
+    "Herbert Richards",
+    "Glenn Wakai"
+  ]
+}

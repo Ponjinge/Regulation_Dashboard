@@ -1,0 +1,91 @@
+{
+  "id": "5739d640-fd42-4b9d-9ed1-a227717899c9",
+  "legiscan_id": 2145440,
+  "state": "MI",
+  "bill_number": "HB5882",
+  "title": "Local government: other; requirements for a moratorium imposed by a local unit of government on large-scale data centers or cryptocurrency mining facilities; provide for. Creates new act. TIE BAR WITH: HB 5881'26",
+  "description": "Local government: other; requirements for a moratorium imposed by a local unit of government on large-scale data centers or cryptocurrency mining facilities; provide for. Creates new act. TIE BAR WITH: HB 5881'26",
+  "summary": "This bill establishes new requirements for when local governments in Michigan impose moratoriums on large-scale data centers or cryptocurrency mining facilities. The legislation would set standards and procedures that local units of government must follow if they choose to restrict or temporarily ban these types of operations in their jurisdictions. The bill is tied to companion legislation (HB 5881), meaning both bills must pass together to take effect.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-04T18:42:21.653+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-05-04T18:42:24.717+00:00",
+  "note": null,
+  "change_hash": "fe196284882a966d061e9a6565be9155",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5882",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB5882/2025",
+  "last_action": "Bill Electronically Reproduced 04/23/2026",
+  "last_action_date": "2026-04-28",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-05-04T18:40:49.57998+00:00",
+  "updated_at": "2026-05-04T18:42:24.746853+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "307f9287-ad2f-4314-9764-af6220b7fdf7",
+      "name": "Mining & Energy",
+      "slug": "mining-energy",
+      "color": "#DD6B20"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "5739d640-fd42-4b9d-9ed1-a227717899c9",
+      "legiscan_people_id": null,
+      "name": "Reggie Miller",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "5739d640-fd42-4b9d-9ed1-a227717899c9",
+      "legiscan_people_id": null,
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "5739d640-fd42-4b9d-9ed1-a227717899c9",
+      "legiscan_people_id": null,
+      "name": "Veronica Paiz",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Mining & Energy",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "mining-energy",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Reggie Miller",
+  "sponsor_names": [
+    "Reggie Miller",
+    "Emily Dievendorf",
+    "Veronica Paiz"
+  ]
+}

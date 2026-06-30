@@ -1,0 +1,151 @@
+{
+  "id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+  "legiscan_id": 2033001,
+  "state": "MI",
+  "bill_number": "HB4510",
+  "title": "Retirement: other; investment in cryptocurrency by certain retirement funds; allow. Amends 1965 PA 314 (MCL 38.1132 - 38.1141) by adding sec. 19c.",
+  "description": "Retirement: other; investment in cryptocurrency by certain retirement funds; allow. Amends 1965 PA 314 (MCL 38.1132 - 38.1141) by adding sec. 19c.",
+  "summary": "This bill allows Michigan's public employee retirement system investment fiduciary (the state treasurer) to invest in cryptocurrency, but only in cryptocurrencies with a market capitalization of at least $250 billion averaged over the previous year, and only through exchange-traded products issued by registered investment companies. The legislation affects the management of state retirement funds by expanding the types of assets that can be held in these investment portfolios.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:26.316+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:17.451+00:00",
+  "note": null,
+  "change_hash": "c47c2b819feac3dca580524d86c486e1",
+  "state_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4510",
+  "legiscan_url": "https://legiscan.com/MI/bill/HB4510/2025",
+  "last_action": "Placed On Third Reading",
+  "last_action_date": "2026-03-11",
+  "session_id": 2183,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:35.948293+00:00",
+  "updated_at": "2026-03-25T02:04:41.130716+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Bill Schuette",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Alabas Farhat",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Joseph Aragona",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Tom Kunse",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Tyrone Carter",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "Jason Woolford",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "3d5b572c-a659-4ca7-9c42-a7f1dce85110",
+      "legiscan_people_id": null,
+      "name": "William Bruck",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Government Use & Oversight",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "government-use-oversight",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "Bill Schuette",
+  "sponsor_names": [
+    "Bill Schuette",
+    "Bryan Posthumus",
+    "Mike McFall",
+    "Alabas Farhat",
+    "Joseph Aragona",
+    "Tom Kunse",
+    "Tyrone Carter",
+    "Jason Woolford",
+    "William Bruck"
+  ]
+}

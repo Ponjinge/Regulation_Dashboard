@@ -1,0 +1,119 @@
+{
+  "table_summary": {
+    "id": 702,
+    "name": "Singapore",
+    "stage": 3,
+    "fiat_backed": 1,
+    "fiat_alert": "Stablecoins must be pegged to the Singapore dollar or G10 currencies (e.g. USD, EUR, JPY, etc.), and fully backed by low-risk assets. Domestic SGD issuers are preferred.",
+    "crypto_backed": 0,
+    "crypto_alert": "The Stablecoin Regulatory Framework is limited to single-currency fiat-pegged. Crypto-backed stablecoins are explicitly excluded.",
+    "commodity_backed": 0,
+    "commodity_alert": "The Stablecoin Regulatory Framework is limited to single-currency fiat-pegged. Commodity-backed stablecoins are explicitly excluded.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are prohibited under the MAS framework.",
+    "is_stablecoin_specific": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "id": 702,
+  "url": "https://tracker.stride.sc/country.html?id=702",
+  "detail": {
+    "id": 702,
+    "name": "Singapore",
+    "stage": 3,
+    "is_stablecoin_specific": 1,
+    "yield_allowed": 0,
+    "fiat_backed": 1,
+    "fiat_alert": "Stablecoins must be pegged to the Singapore dollar or G10 currencies (e.g. USD, EUR, JPY, etc.), and fully backed by low-risk assets. Domestic SGD issuers are preferred.",
+    "crypto_backed": 0,
+    "crypto_alert": "The Stablecoin Regulatory Framework is limited to single-currency fiat-pegged. Crypto-backed stablecoins are explicitly excluded.",
+    "commodity_backed": 0,
+    "commodity_alert": "The Stablecoin Regulatory Framework is limited to single-currency fiat-pegged. Commodity-backed stablecoins are explicitly excluded.",
+    "algorithm_backed": 0,
+    "algorithm_alert": "Algorithmic stablecoins are prohibited under the MAS framework.",
+    "description": "MAS Stablecoin Regulatory Framework (Aug 15, 2023): It covers Single-Currency Stablecoins (SCS) pegged to SGD or G10 currencies. It requires licensing, 1:1 reserve backing, timely (within 5 business days) redemption, and monthly attestations. Issuers of a \"MAS-regulated stablecoin\" with circulation exceeding S$5 million will need a Major Payment Institution (MPI) license from the MAS. SCS issuers below the threshold will not be regulated.",
+    "regulator_name": "Monetary Authority of Singapore (MAS)",
+    "regulator_description": "The Monetary Authority of Singapore (MAS) is Singapore's central bank and integrated financial regulator, established in 1971. It manages monetary policy, issues currency, regulates financial institutions, and oversees the stability and development of Singapore's financial sector, while also promoting innovation and positioning Singapore as a leading global financial hub.",
+    "sponsor_issuer_id": null,
+    "currency": "SGD",
+    "l_classification_name": "Single-Currency Stablecoin (SCS)",
+    "l_issuer_entity_type": "MAS licensed entities",
+    "l_capital_requirements": "- Issuers need base capital of at least S$1 million or 50% of annual operating expenses (whichever higher)\n- Must be pegged to Singapore Dollar or G10 currencies\n",
+    "l_backing_reserve": "- 1:1 backing (100% of circulation value) by low-risk assets like cash, equivalents, or short-term government debt (AA- rated)\n- Reserves must be segregated with licensed custodians\n- Monthly attestations and annual audits must be published",
+    "l_report_whitepaper": "Issuers must publish a whitepaper detailing stabilization mechanism, technology, risks, user rights and reserve audits. ",
+    "l_redemption_speed": "Full redemption at par value within 5 business days upon user request. ",
+    "l_foreign_issuers": "Foreign-issued stablecoins can still be used in Singapore but not under the MAS and aren't subject to the full framework. ",
+    "l_requirements": "- Must be pegged to Singapore Dollar or G10 Currencies\n- Fully backed by low-risk assets\n- 1:1 reserve backing\n- Redemption within 5 business days\n- Monthly attestations\n- Circulation exceeding S$5m needing a license from the MAS",
+    "s_issuer_entity_type": "Licensed Entities",
+    "s_minimum_capital": "S$1 million or about $800,000 or 50% of annual operating expense",
+    "s_1:1 backed (or better) with high-quality liquid assets": "Yes",
+    "s_segregated_accounts": "Yes",
+    "s_audits_attestations": "Monthly",
+    "s_whitepaper_reportreport_plan": "Whitepaper",
+    "s_redemption_speed": "T+5",
+    "s_currencies_accepted": "SGD & G10",
+    "explicitly allow crossborder?": null,
+    "s_local_subsidiary_needed": "No",
+    "sponsor_name": null,
+    "sponsor_id": null,
+    "stablecoins_hq_count": 3,
+    "stablecoins_currency_count": 1,
+    "stage_label": "Live",
+    "fiat_backed_label": "Allowed",
+    "crypto_backed_label": "Prohibited",
+    "commodity_backed_label": "Prohibited",
+    "algorithm_backed_label": "Prohibited"
+  },
+  "laws": [
+    {
+      "id": 49,
+      "country_id": 702,
+      "title": "MAS Stablecoin Regulatory Framework",
+      "enacted_date": "2023-08-15",
+      "description": "Establishes rules for single-currency stablecoins pegged to SGD or G10 currencies, requiring full backing by cash and equivalents, daily valuation, redemption rights, and prudential safeguards.",
+      "citation": "https://www.mas.gov.sg/news/media-releases/2023/mas-finalises-stablecoin-regulatory-framework"
+    },
+    {
+      "id": 50,
+      "country_id": 702,
+      "title": "Payment Services Act",
+      "enacted_date": "2019-01-28",
+      "description": "Provides licensing and oversight of digital payment token services, forming the foundation for regulating stablecoin issuers in Singapore.",
+      "citation": "https://www.mas.gov.sg/regulation/acts/payment-services-act"
+    }
+  ],
+  "events": [],
+  "issuers": [
+    {
+      "id": 20,
+      "name": "StraitsX",
+      "official_name": "Xfers Pte. Ltd. (and StraitsX Payment Services Pte. Ltd.)",
+      "is_verified": 0,
+      "priority": null
+    },
+    {
+      "id": 5,
+      "name": "Banking Circle",
+      "official_name": "B Circle Holding S.A.",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 4,
+      "name": "Paxos",
+      "official_name": "Paxos Holdings LLC",
+      "is_verified": null,
+      "priority": null
+    },
+    {
+      "id": 35,
+      "name": "Sygnum Bank",
+      "official_name": "Sygnum Bank AG",
+      "is_verified": null,
+      "priority": null
+    }
+  ]
+}

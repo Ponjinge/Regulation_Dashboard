@@ -1,0 +1,1421 @@
+{
+  "id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+  "legiscan_id": 1994350,
+  "state": "US",
+  "bill_number": "HB1919",
+  "title": "Anti-CBDC Surveillance State Act",
+  "description": "To amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank digital currency for monetary policy, and for other purposes.",
+  "summary": "This bill would amend the Federal Reserve Act to prohibit Federal Reserve banks from directly offering products or services to individual consumers and to restrict the use of central bank digital currency (CBDC) for monetary policy purposes. The restrictions would primarily affect the Federal Reserve and its operations, limiting their ability to interact directly with the public and constraining how they could implement monetary policy through digital currency mechanisms.",
+  "status": 1,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:00.124+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:31.973+00:00",
+  "note": null,
+  "change_hash": "d23c1f613f93cfd5f75c765fde6faa4c",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/1919/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB1919/2025",
+  "last_action": "Motion to reconsider laid on the table Agreed to without objection.",
+  "last_action_date": "2025-07-17",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T21:01:52.320101+00:00",
+  "updated_at": "2026-03-25T02:04:27.747365+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Tom Emmer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Sam Graves",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Diana Harshbarger",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Elijah Crane",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Juan Ciscomani",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "James Baird",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Trent Kelly",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Kat Cammack",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Charles Fleischmann",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Gregory Murphy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Stephanie Bice",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John Carter",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Dusty Johnson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Andrew Clyde",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Tom Tiffany",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Jack Bergman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Elizabeth Van Duyne",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Collins",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Robert Latta",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Dan Crenshaw",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John Ellzey",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Darrell Issa",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Burgess Owens",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Scott Perry",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ryan Zinke",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Clay Higgins",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ashley Hinson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Troy Balderson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Richard McCormick",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Carey",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Robert Wittman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Chip Roy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael McCaul",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John Rutherford",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Adrian Smith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Claudia Tenney",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Jeff Crank",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael Baumgartner",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ryan Mackenzie",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Addison McDowell",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mark Messmer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Derek Schmidt",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "David Taylor",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Brandon Gill",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael Guest",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Craig Goldman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Cliff Bentz",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Felix Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Julia Letlow",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Ezell",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Tom Cole",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Randy Feenstra",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Tracey Mann",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Darin LaHood",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ronny Jackson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ben Cline",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Nathaniel Moran",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Brett Guthrie",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Rudolph Yakym",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "August Pfluger",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mark Green",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Marlin Stutzman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Brian Babin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Troy Nehls",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Thomas Kean",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Derrick Van Orden",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Gus Bilirakis",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Kennedy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Steve Womack",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Kevin Hern",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Pete Stauber",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John McGuire",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Robert Bresnahan",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Nicholas Begich",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Austin Scott",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Charles Edwards",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Brian Jack",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mary Miller",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Greg Steube",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael Rulli",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "French Hill",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John Moolenaar",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Richard Hudson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Andrew Ogles",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Bost",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Scott Franklin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Marjorie Greene",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Andy Biggs",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael Cloud",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Flood",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Paul Gosar",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Young Kim",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Dan Meuser",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Warren Davidson",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Kevin Kiley",
+      "party": "I",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Byron Donalds",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Scott Fitzgerald",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Anna Luna",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Andrew Garbarino",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Frank Lucas",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Pete Sessions",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Bill Huizenga",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ann Wagner",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Garland Barr",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Roger Williams",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Barry Loudermilk",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "John Rose",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Bryan Steil",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "William Timmons",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Ralph Norman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michael Lawler",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Monica De La Cruz",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Zachary Nunn",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Maria Salazar",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Haridopolos",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Troy Downing",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Tim Moore",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Don Bacon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Josh Brecheen",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Kelly",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Glenn Grothman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Nancy Mace",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Guy Reschenthaler",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mike Rogers",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "David Rouzer",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "David Valadao",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Jeff Van Drew",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Randy Weber",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Erin Houchin",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Harriet Hageman",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Nicholas Langworthy",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Lance Gooden",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Brad Finstad",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Michelle Fischbach",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Aaron Bean",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "c3300932-9e7a-44c9-9d2c-5a8ca332bce2",
+      "legiscan_people_id": null,
+      "name": "Mark Amodei",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Tom Emmer",
+  "sponsor_names": [
+    "Tom Emmer",
+    "Sam Graves",
+    "Diana Harshbarger",
+    "Elijah Crane",
+    "Juan Ciscomani",
+    "James Baird",
+    "Trent Kelly",
+    "Kat Cammack",
+    "Charles Fleischmann",
+    "Gregory Murphy",
+    "Stephanie Bice",
+    "John Carter",
+    "Dusty Johnson",
+    "Andrew Clyde",
+    "Tom Tiffany",
+    "Jack Bergman",
+    "Elizabeth Van Duyne",
+    "Mike Collins",
+    "Robert Latta",
+    "Dan Crenshaw",
+    "John Ellzey",
+    "Darrell Issa",
+    "Burgess Owens",
+    "Scott Perry",
+    "Ryan Zinke",
+    "Clay Higgins",
+    "Ashley Hinson",
+    "Troy Balderson",
+    "Richard McCormick",
+    "Mike Carey",
+    "Robert Wittman",
+    "Chip Roy",
+    "Michael McCaul",
+    "John Rutherford",
+    "Adrian Smith",
+    "Claudia Tenney",
+    "Jeff Crank",
+    "Michael Baumgartner",
+    "Ryan Mackenzie",
+    "Addison McDowell",
+    "Mark Messmer",
+    "Derek Schmidt",
+    "David Taylor",
+    "Brandon Gill",
+    "Michael Guest",
+    "Craig Goldman",
+    "Cliff Bentz",
+    "Felix Moore",
+    "Julia Letlow",
+    "Mike Ezell",
+    "Tom Cole",
+    "Randy Feenstra",
+    "Tracey Mann",
+    "Darin LaHood",
+    "Ronny Jackson",
+    "Ben Cline",
+    "Nathaniel Moran",
+    "Brett Guthrie",
+    "Rudolph Yakym",
+    "August Pfluger",
+    "Mark Green",
+    "Marlin Stutzman",
+    "Brian Babin",
+    "Troy Nehls",
+    "Thomas Kean",
+    "Derrick Van Orden",
+    "Gus Bilirakis",
+    "Mike Kennedy",
+    "Steve Womack",
+    "Kevin Hern",
+    "Pete Stauber",
+    "John McGuire",
+    "Robert Bresnahan",
+    "Nicholas Begich",
+    "Austin Scott",
+    "Charles Edwards",
+    "Brian Jack",
+    "Mary Miller",
+    "Greg Steube",
+    "Michael Rulli",
+    "French Hill",
+    "John Moolenaar",
+    "Richard Hudson",
+    "Andrew Ogles",
+    "Mike Bost",
+    "Scott Franklin",
+    "Marjorie Greene",
+    "Andy Biggs",
+    "Michael Cloud",
+    "Mike Flood",
+    "Paul Gosar",
+    "Young Kim",
+    "Dan Meuser",
+    "Warren Davidson",
+    "Kevin Kiley",
+    "Byron Donalds",
+    "Scott Fitzgerald",
+    "Anna Luna",
+    "Andrew Garbarino",
+    "Frank Lucas",
+    "Pete Sessions",
+    "Bill Huizenga",
+    "Ann Wagner",
+    "Garland Barr",
+    "Roger Williams",
+    "Barry Loudermilk",
+    "John Rose",
+    "Bryan Steil",
+    "William Timmons",
+    "Ralph Norman",
+    "Michael Lawler",
+    "Monica De La Cruz",
+    "Zachary Nunn",
+    "Maria Salazar",
+    "Mike Haridopolos",
+    "Troy Downing",
+    "Tim Moore",
+    "Don Bacon",
+    "Josh Brecheen",
+    "Mike Kelly",
+    "Glenn Grothman",
+    "Nancy Mace",
+    "Guy Reschenthaler",
+    "Mike Rogers",
+    "David Rouzer",
+    "David Valadao",
+    "Jeff Van Drew",
+    "Randy Weber",
+    "Erin Houchin",
+    "Harriet Hageman",
+    "Nicholas Langworthy",
+    "Lance Gooden",
+    "Brad Finstad",
+    "Michelle Fischbach",
+    "Aaron Bean",
+    "Mark Amodei"
+  ]
+}

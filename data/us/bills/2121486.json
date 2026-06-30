@@ -1,0 +1,79 @@
+{
+  "id": "cec270f5-6cfc-4368-b3b4-72de178321e3",
+  "legiscan_id": 2121486,
+  "state": "CA",
+  "bill_number": "AB2409",
+  "title": "Public officers: meme coins.",
+  "description": "An act to add Section 1098.5 to the Government Code, relating to public officers.",
+  "summary": "This bill prohibits public officers and employees in California—including state and local elected or appointed officials and board members—from issuing meme coins, which are digital assets inspired by internet memes or trends designed to attract online communities for trading. The California Attorney General is authorized to enforce this prohibition through civil court actions seeking to stop the issuance of meme coins and recover any profits gained, with the bill providing specific definitions for relevant cryptocurrency and digital asset terms.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-05-15T16:26:35.749+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:50:47.896+00:00",
+  "note": null,
+  "change_hash": "9c9809c56f378d8ed533b9c8e5988b52",
+  "state_link": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2409",
+  "legiscan_url": "https://legiscan.com/CA/bill/AB2409/2025",
+  "last_action": "From committee: Amend, and do pass as amended. (Ayes 11. Noes 0.) (May 14).",
+  "last_action_date": "2026-05-14",
+  "session_id": 2172,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:57:37.070824+00:00",
+  "updated_at": "2026-05-15T16:26:35.765927+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "60a5fdbd-3005-4f91-a4dc-f765d682c396",
+      "name": "Securities & Tokens",
+      "slug": "securities-tokens",
+      "color": "#6366f1"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "cec270f5-6cfc-4368-b3b4-72de178321e3",
+      "legiscan_people_id": null,
+      "name": "Avelino Valencia",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight",
+    "Securities & Tokens"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight",
+    "securities-tokens"
+  ],
+  "primary_sponsor": "Avelino Valencia",
+  "sponsor_names": [
+    "Avelino Valencia"
+  ]
+}

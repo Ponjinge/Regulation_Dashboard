@@ -1,0 +1,80 @@
+{
+  "source": "https://www.bitcoinlaws.io",
+  "data_provider": "Legiscan (via Bitcoin Laws)",
+  "scraped_at": "2026-05-18T03:37:37.804088+00:00",
+  "pages": {
+    "main": "https://www.bitcoinlaws.io/",
+    "reserve_race": null
+  },
+  "extraction": "Next.js RSC flight payload (self.__next_f.push) embedded in HTML",
+  "summary": {
+    "total": 333,
+    "active": 269,
+    "enacted": 22,
+    "dead": 42,
+    "by_state": {
+      "AK": 4,
+      "AL": 6,
+      "AR": 6,
+      "AZ": 11,
+      "CA": 4,
+      "CT": 1,
+      "DE": 4,
+      "FL": 14,
+      "GA": 3,
+      "HI": 7,
+      "IA": 2,
+      "ID": 8,
+      "IL": 7,
+      "IN": 3,
+      "KS": 4,
+      "KY": 6,
+      "LA": 5,
+      "MA": 12,
+      "MD": 11,
+      "ME": 2,
+      "MI": 10,
+      "MN": 11,
+      "MO": 4,
+      "MS": 6,
+      "NC": 2,
+      "NE": 3,
+      "NH": 2,
+      "NJ": 13,
+      "NY": 31,
+      "OH": 2,
+      "OK": 5,
+      "PA": 1,
+      "RI": 10,
+      "SC": 3,
+      "SD": 3,
+      "TN": 10,
+      "US": 57,
+      "UT": 4,
+      "VA": 7,
+      "WA": 4,
+      "WI": 9,
+      "WV": 11,
+      "WY": 5
+    },
+    "by_stage": {
+      "Committee 1": 190,
+      "Introduced": 43,
+      "Chamber 2": 39,
+      "Enacted": 22,
+      "Committee 2": 21,
+      "Chamber 1": 18
+    },
+    "by_party": {
+      "?": 21,
+      "Bipartisan": 59,
+      "D": 120,
+      "R": 133
+    }
+  },
+  "counts": {
+    "bills": 333,
+    "categories": 14,
+    "reserve_race_bills": 0
+  }
+}

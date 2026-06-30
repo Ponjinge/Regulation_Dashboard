@@ -1,0 +1,71 @@
+{
+  "id": "6e739b4e-9094-4d53-901e-3559ba81eb8d",
+  "legiscan_id": 1900412,
+  "state": "NY",
+  "bill_number": "A00213",
+  "title": "Establishes a task force to study the impact of a state-issued cryptocurrency on the state of New York.",
+  "description": "Establishes a task force to study the impact of a state-issued cryptocurrency on the state of New York.",
+  "summary": "This bill establishes a nine-member task force to study whether New York State should create and issue its own cryptocurrency, including examining the regulatory, monetary policy, tax, and financial stability implications of doing so. The task force, composed of appointees from the governor, legislature, Department of Financial Services, and Office of Information Technology Services, must submit findings and recommendations to state leadership within one year. The bill requires state agencies to provide the task force with necessary data and resources to complete its analysis.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:42.259+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:56:41.382+00:00",
+  "note": null,
+  "change_hash": "2d3825a02dc212be5428385f88c50e33",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A213",
+  "legiscan_url": "https://legiscan.com/NY/bill/A00213/2025",
+  "last_action": "referred to governmental operations",
+  "last_action_date": "2026-01-07",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T21:02:51.3814+00:00",
+  "updated_at": "2026-03-25T02:03:46.568142+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "ddb80dd9-fecf-4255-852a-cc338c3e85a6",
+      "name": "CBDC",
+      "slug": "cbdc",
+      "color": "#ef4444"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "6e739b4e-9094-4d53-901e-3559ba81eb8d",
+      "legiscan_people_id": null,
+      "name": "Clyde Vanel",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "CBDC",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "cbdc",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Clyde Vanel",
+  "sponsor_names": [
+    "Clyde Vanel"
+  ]
+}

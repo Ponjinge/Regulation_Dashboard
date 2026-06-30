@@ -1,0 +1,71 @@
+{
+  "id": "fc2143f9-0a3f-463a-b99f-ac639a5da8db",
+  "legiscan_id": 2079081,
+  "state": "NY",
+  "bill_number": "A09543",
+  "title": "Directs the chief information officer conduct a study on the feasibility of utilizing blockchain technology in the state government and provide a report on its findings.",
+  "description": "Directs the chief information officer conduct a study on the feasibility of utilizing blockchain technology in the state government and provide a report on its findings.",
+  "summary": "This bill requires New York's chief information officer to study whether blockchain technology could be effectively used within state government operations. The officer must complete the study and submit a report detailing the feasibility findings to relevant state officials.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:26.397+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:20.207+00:00",
+  "note": null,
+  "change_hash": "4d48484aef72bf80706356c56fd9f3ec",
+  "state_link": "https://www.nysenate.gov/legislation/bills/2025/A9543",
+  "legiscan_url": "https://legiscan.com/NY/bill/A09543/2025",
+  "last_action": "referred to governmental operations",
+  "last_action_date": "2026-01-14",
+  "session_id": 2188,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T21:03:40.876076+00:00",
+  "updated_at": "2026-03-25T02:03:51.763336+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "fc2143f9-0a3f-463a-b99f-ac639a5da8db",
+      "legiscan_people_id": null,
+      "name": "Josh Jensen",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Josh Jensen",
+  "sponsor_names": [
+    "Josh Jensen"
+  ]
+}

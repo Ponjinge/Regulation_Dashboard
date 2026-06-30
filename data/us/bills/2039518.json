@@ -1,0 +1,87 @@
+{
+  "id": "afb3a146-b5e4-49fe-aef6-f11481923257",
+  "legiscan_id": 2039518,
+  "state": "US",
+  "bill_number": "HB4394",
+  "title": "the CODE Act of 2025 the Compliant Operations of Decentralized Entities Act of 2025",
+  "description": "To require the Secretary of the Treasury to develop a public-private partnership program to examine innovative anti-money laundering solutions for decentralized finance services, and for other purposes.",
+  "summary": "This bill requires the Secretary of the Treasury to establish a public-private partnership program to develop and test new anti-money laundering solutions specifically designed for decentralized finance services. The program would bring together government agencies and private sector companies to identify and implement innovative compliance technologies and practices for this emerging financial sector. The bill aims to create effective regulatory frameworks that balance consumer protection and financial security with innovation in decentralized finance.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:01.082+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:58:34.84+00:00",
+  "note": null,
+  "change_hash": "b6418cee9816966e83e5a2e94165b441",
+  "state_link": "https://www.congress.gov/bill/119th-congress/house-bill/4394/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/HB4394/2025",
+  "last_action": "Referred to the House Committee on Financial Services.",
+  "last_action_date": "2025-07-15",
+  "session_id": 2199,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:55:10.956169+00:00",
+  "updated_at": "2026-03-25T02:03:01.545432+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "afb3a146-b5e4-49fe-aef6-f11481923257",
+      "legiscan_people_id": null,
+      "name": "Sean Casten",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight",
+    "Money Transmission",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight",
+    "money-transmission",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Sean Casten",
+  "sponsor_names": [
+    "Sean Casten"
+  ]
+}

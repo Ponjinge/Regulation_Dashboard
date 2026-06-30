@@ -1,0 +1,119 @@
+{
+  "id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+  "legiscan_id": 1919225,
+  "state": "WA",
+  "bill_number": "SB5280",
+  "title": "Protecting consumers of virtual currency kiosks.",
+  "description": "Protecting consumers of virtual currency kiosks.",
+  "summary": "This bill establishes protections for consumers who use virtual currency kiosks in Washington State. The legislation aims to regulate these kiosks and safeguard users from potential fraud or unfair practices associated with buying and selling virtual currency through automated machines. The bill affects virtual currency kiosk operators and the consumers who use these services.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-30T14:37:45.941+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:52:22.635+00:00",
+  "note": null,
+  "change_hash": "d90c1cfd8a38aecfc0f0984a8486ef14",
+  "state_link": "https://app.leg.wa.gov/billsummary?BillNumber=5280&Year=2025&Initiative=false",
+  "legiscan_url": "https://legiscan.com/WA/bill/SB5280/2025",
+  "last_action": "By resolution, returned to Senate Rules Committee for third reading.",
+  "last_action_date": "2026-03-12",
+  "session_id": 2166,
+  "bill_type": "B",
+  "body": "S",
+  "created_at": "2026-03-24T20:58:36.628365+00:00",
+  "updated_at": "2026-03-30T14:37:45.967191+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "fbe2549c-68f8-49e7-8f50-8d5ea72eaa60",
+      "name": "Money Transmission",
+      "slug": "money-transmission",
+      "color": "#9C4221"
+    }
+  ],
+  "party": "Bipartisan",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+      "legiscan_people_id": null,
+      "name": "Claudia Kauffman",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+      "legiscan_people_id": null,
+      "name": "Leonard Christian",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+      "legiscan_people_id": null,
+      "name": "T'wina Nobles",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+      "legiscan_people_id": null,
+      "name": "Derek Stanford",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "85c72bf2-6638-4fd1-a17a-10faf17863f2",
+      "legiscan_people_id": null,
+      "name": "Javier Valdez",
+      "party": "D",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement",
+    "Money Transmission"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement",
+    "money-transmission"
+  ],
+  "primary_sponsor": "Claudia Kauffman",
+  "sponsor_names": [
+    "Claudia Kauffman",
+    "Leonard Christian",
+    "T'wina Nobles",
+    "Derek Stanford",
+    "Javier Valdez"
+  ]
+}

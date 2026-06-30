@@ -1,0 +1,71 @@
+{
+  "id": "03d6ab7d-3e8d-4fe4-a511-06bb74fc60b7",
+  "legiscan_id": 2115547,
+  "state": "MA",
+  "bill_number": "H5072",
+  "title": "Study Order",
+  "description": "Relativerelative to broadband, blockchain technology and other related matters.",
+  "summary": "This Massachusetts bill orders a study on broadband access, blockchain technology, and related matters. The study will likely examine the current state of these technologies in the state and their potential applications and impacts. The results are intended to inform future policy decisions regarding broadband infrastructure and emerging technologies like blockchain.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:02.623+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:53:14.223+00:00",
+  "note": null,
+  "change_hash": "6b5f2e81ed40b455f03caf45af42d2f9",
+  "state_link": "https://malegislature.gov/Bills/194/H5072",
+  "legiscan_url": "https://legiscan.com/MA/bill/H5072/2025",
+  "last_action": "Discharged to the committee on House Rules",
+  "last_action_date": "2026-02-12",
+  "session_id": 2182,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:58:37.908641+00:00",
+  "updated_at": "2026-03-25T02:03:23.010399+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "a9297c28-6d70-4a6b-b882-2ce660efa91f",
+      "name": "Blockchain & DLT",
+      "slug": "blockchain-dlt",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": null,
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "03d6ab7d-3e8d-4fe4-a511-06bb74fc60b7",
+      "legiscan_people_id": null,
+      "name": "Advanced Information Technology, the Internet and Cybersecurity",
+      "party": "",
+      "role": "Jnt",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Blockchain & DLT",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "blockchain-dlt",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Advanced Information Technology, the Internet and Cybersecurity",
+  "sponsor_names": [
+    "Advanced Information Technology, the Internet and Cybersecurity"
+  ]
+}

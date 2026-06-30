@@ -1,0 +1,81 @@
+{
+  "id": "74fdda36-5f57-4185-95e5-410c8de4f025",
+  "legiscan_id": 2060879,
+  "state": "UT",
+  "bill_number": "HB0072",
+  "title": "Criminal Use of Cryptocurrency Amendments",
+  "description": "Criminal Use of Cryptocurrency Amendments",
+  "summary": "This Utah bill amends state law to address the criminal use of cryptocurrency, likely establishing new penalties, definitions, or enforcement mechanisms related to cryptocurrency-facilitated crimes. The legislation would affect law enforcement agencies, prosecutors, and individuals involved in criminal activities using digital currencies. The specific amendments modify existing criminal statutes to better prosecute and deter cryptocurrency-based criminal conduct.",
+  "status": 4,
+  "stage": "Enacted",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-27T22:33:53.278+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed second chamber floor vote",
+  "relevance_checked_at": "2026-03-24T21:49:46.496+00:00",
+  "note": null,
+  "change_hash": "e0018d5848010f180f69f6e36fa3c637",
+  "state_link": "https://le.utah.gov/~2026/bills/static/HB0072.html",
+  "legiscan_url": "https://legiscan.com/UT/bill/HB0072/2026",
+  "last_action": "Governor Signed in Lieutenant Governor's office for filing",
+  "last_action_date": "2026-03-25",
+  "session_id": 2214,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:53:36.96883+00:00",
+  "updated_at": "2026-03-27T22:49:40.055046+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "74fdda36-5f57-4185-95e5-410c8de4f025",
+      "legiscan_people_id": null,
+      "name": "Ryan Wilcox",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "74fdda36-5f57-4185-95e5-410c8de4f025",
+      "legiscan_people_id": null,
+      "name": "Brady Brammer",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ryan Wilcox",
+  "sponsor_names": [
+    "Ryan Wilcox",
+    "Brady Brammer"
+  ]
+}

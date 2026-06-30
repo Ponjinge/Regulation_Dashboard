@@ -1,0 +1,113 @@
+{
+  "id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+  "legiscan_id": 2104697,
+  "state": "WV",
+  "bill_number": "HB5060",
+  "title": "Relating to Decentralized Unincorporated Nonprofit Associations",
+  "description": "The purpose of this bill is to make decentralized unincorporated nonprofit associations a recognized legal entity in the state and create the Decentralized Unincorporated Nonprofit Association Act.",
+  "summary": "This bill establishes a new legal framework in West Virginia that recognizes decentralized unincorporated nonprofit associations as official legal entities within the state. The legislation creates the Decentralized Unincorporated Nonprofit Association Act to govern how these organizations can operate and be structured. This change would affect nonprofit groups seeking to organize in a decentralized manner, providing them with legal status and presumably defining their rights, responsibilities, and operational requirements.",
+  "status": 2,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:41.213+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T21:51:15.317+00:00",
+  "note": null,
+  "change_hash": "d7ebee1acce9eb254cbe0d8854ea2fb7",
+  "state_link": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5060&year=2026&sessiontype=RS&btype=bill",
+  "legiscan_url": "https://legiscan.com/WV/bill/HB5060/2026",
+  "last_action": "To Judiciary",
+  "last_action_date": "2026-03-05",
+  "session_id": 2254,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:57:40.552075+00:00",
+  "updated_at": "2026-03-25T02:05:03.977893+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "f81c28a3-a1eb-4c2e-a9b1-bb13f4de3b05",
+      "name": "Other",
+      "slug": "other",
+      "color": "#6b7280"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "Tristan Leavitt",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "Jarred Cannon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "Bryan Smith",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "David Green",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "Daniel Dean",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "9394d280-b57b-41c2-b04b-0a7640a6cbb7",
+      "legiscan_people_id": null,
+      "name": "David Cannon",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Other"
+  ],
+  "category_slugs": [
+    "other"
+  ],
+  "primary_sponsor": "Tristan Leavitt",
+  "sponsor_names": [
+    "Tristan Leavitt",
+    "Jarred Cannon",
+    "Bryan Smith",
+    "David Green",
+    "Daniel Dean",
+    "David Cannon"
+  ]
+}

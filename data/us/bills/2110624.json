@@ -1,0 +1,79 @@
+{
+  "id": "47d4dd24-c0ac-4181-b383-da46a8764edd",
+  "legiscan_id": 2110624,
+  "state": "AZ",
+  "bill_number": "HB4044",
+  "title": "Public safety parity fund",
+  "description": "Public safety parity fund",
+  "summary": "This bill establishes a public safety parity fund to receive a portion of proceeds from the sale of forfeited digital assets (cryptocurrency and virtual currency) seized by the Arizona Attorney General's office. Specifically, after the first $300,000 of digital asset sales goes to the anti-racketeering revolving fund, any remaining proceeds are split equally between the anti-racketeering fund and the new public safety parity fund. The bill also sets requirements for secure storage and sale of seized digital assets through state-approved platforms and cryptocurrency exchanges to ensure accurate valuation and prevent loss or theft.",
+  "status": 2,
+  "stage": "Committee 2",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:18:02.125+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in second chamber (crossover)",
+  "relevance_checked_at": "2026-03-24T21:48:52.388+00:00",
+  "note": null,
+  "change_hash": "502856fe10f750e591f2f85e9b4fd44e",
+  "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/85561",
+  "legiscan_url": "https://legiscan.com/AZ/bill/HB4044/2026",
+  "last_action": "Senate read second time",
+  "last_action_date": "2026-03-17",
+  "session_id": 2235,
+  "bill_type": "B",
+  "body": "H",
+  "created_at": "2026-03-24T20:54:27.138798+00:00",
+  "updated_at": "2026-03-25T02:02:59.858839+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    },
+    {
+      "id": "2ab1e234-8bdb-4e3a-a9a6-6a1382895b91",
+      "name": "Digital Asset Custody",
+      "slug": "digital-asset-custody",
+      "color": "#a855f7"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "47d4dd24-c0ac-4181-b383-da46a8764edd",
+      "legiscan_people_id": null,
+      "name": "Jeff Weninger",
+      "party": "R",
+      "role": "Rep",
+      "is_primary": true
+    }
+  ],
+  "category_names": [
+    "Fraud & Enforcement",
+    "Government Use & Oversight",
+    "Digital Asset Custody"
+  ],
+  "category_slugs": [
+    "fraud-enforcement",
+    "government-use-oversight",
+    "digital-asset-custody"
+  ],
+  "primary_sponsor": "Jeff Weninger",
+  "sponsor_names": [
+    "Jeff Weninger"
+  ]
+}

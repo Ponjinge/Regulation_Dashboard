@@ -1,0 +1,91 @@
+{
+  "id": "88ba6753-64a8-4932-937d-9bff80d14dd6",
+  "legiscan_id": 2099680,
+  "state": "NJ",
+  "bill_number": "A3244",
+  "title": "Prohibits cryptocurrency automatic teller machines.",
+  "description": "Prohibits cryptocurrency automatic teller machines.",
+  "summary": "This bill prohibits any business entity from owning, controlling, installing, managing, selling, or offering for sale a cryptocurrency automatic teller machine (ATM) in New Jersey. The prohibition is classified as an unlawful practice under the state's consumer fraud act, with penalties of up to $10,000 for a first offense and $20,000 for subsequent offenses, along with potential cease and desist orders and damages. The bill is motivated by a significant rise in cryptocurrency ATM-related scams, with fraud losses surging from approximately $11 million in 2020 to over $110 million in 2023, disproportionately affecting seniors.",
+  "status": 1,
+  "stage": "Committee 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:19:30.55+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "In committee in originating chamber",
+  "relevance_checked_at": "2026-03-24T21:55:38.404+00:00",
+  "note": null,
+  "change_hash": "d15e9af623383312c06d5c5b5802d1d6",
+  "state_link": "https://www.njleg.state.nj.us/bill-search/2026/A3244",
+  "legiscan_url": "https://legiscan.com/NJ/bill/A3244/2026",
+  "last_action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "last_action_date": "2026-01-13",
+  "session_id": 2250,
+  "bill_type": "B",
+  "body": "A",
+  "created_at": "2026-03-24T20:56:56.427317+00:00",
+  "updated_at": "2026-03-25T02:03:13.22236+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "46d6ad02-4907-4b2e-ab50-fdf156d27b9b",
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "e9fcb6ae-3acb-4ab1-852f-2be6ace824c3",
+      "name": "Fraud & Enforcement",
+      "slug": "fraud-enforcement",
+      "color": "#f43f5e"
+    }
+  ],
+  "party": "D",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "88ba6753-64a8-4932-937d-9bff80d14dd6",
+      "legiscan_people_id": null,
+      "name": "Dan Hutchison",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "88ba6753-64a8-4932-937d-9bff80d14dd6",
+      "legiscan_people_id": null,
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "88ba6753-64a8-4932-937d-9bff80d14dd6",
+      "legiscan_people_id": null,
+      "name": "Cody Miller",
+      "party": "D",
+      "role": "Rep",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Consumer Protection",
+    "Fraud & Enforcement"
+  ],
+  "category_slugs": [
+    "consumer-protection",
+    "fraud-enforcement"
+  ],
+  "primary_sponsor": "Dan Hutchison",
+  "sponsor_names": [
+    "Dan Hutchison",
+    "William Sampson",
+    "Cody Miller"
+  ]
+}

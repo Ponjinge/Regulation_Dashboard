@@ -1,0 +1,211 @@
+{
+  "id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+  "legiscan_id": 1934158,
+  "state": "US",
+  "bill_number": "SJR3",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+  "description": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+  "summary": "This joint resolution disapproves of an Internal Revenue Service rule requiring brokers that regularly facilitate digital asset sales to report gross proceeds from those transactions. The resolution uses the congressional disapproval process under federal law to block the IRS rule from taking effect. If passed, the rule requiring digital asset gross proceeds reporting by brokers would be invalidated.",
+  "status": 2,
+  "stage": "Chamber 1",
+  "is_dead": false,
+  "is_manual": false,
+  "is_reserve_bill": false,
+  "is_relevant": true,
+  "classified_at": "2026-03-24T22:20:34.057+00:00",
+  "classify_confidence": "high",
+  "classify_reason": "Passed originating chamber",
+  "relevance_checked_at": "2026-03-24T22:01:15.029+00:00",
+  "note": null,
+  "change_hash": "a430e5b5bb8234f950c238f9cfa27c36",
+  "state_link": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/3/all-info",
+  "legiscan_url": "https://legiscan.com/US/bill/SJR3/2025",
+  "last_action": "Message received in Senate: Returned to the Senate pursuant to the provisions of H.Res. 212.",
+  "last_action_date": "2025-03-12",
+  "session_id": 2199,
+  "bill_type": "JR",
+  "body": "S",
+  "created_at": "2026-03-24T21:02:11.992667+00:00",
+  "updated_at": "2026-03-25T02:03:22.145307+00:00",
+  "is_current_session": true,
+  "bill_categories": null,
+  "bill_sponsors": null,
+  "categories": [
+    {
+      "id": "77e387ab-f07d-4195-929a-7fe89c197b9f",
+      "name": "Crypto Taxation",
+      "slug": "crypto-taxation",
+      "color": "#C05621"
+    },
+    {
+      "id": "8e042984-f6f3-46c1-b6ec-12732479c55c",
+      "name": "Government Use & Oversight",
+      "slug": "government-use-oversight",
+      "color": "#ec4899"
+    }
+  ],
+  "party": "R",
+  "sponsors": [
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": true
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "William Hagerty",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Thom Tillis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Tim Sheehy",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Ted Budd",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Bernie Moreno",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "John Curtis",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Tom Cotton",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Mike Lee",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Jim Banks",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Steve Daines",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Marsha Blackburn",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "Tim Scott",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    },
+    {
+      "id": "",
+      "bill_id": "bcf817c7-ac27-403d-b2e1-3b3a3a04b660",
+      "legiscan_people_id": null,
+      "name": "David McCormick",
+      "party": "R",
+      "role": "Sen",
+      "is_primary": false
+    }
+  ],
+  "category_names": [
+    "Crypto Taxation",
+    "Government Use & Oversight"
+  ],
+  "category_slugs": [
+    "crypto-taxation",
+    "government-use-oversight"
+  ],
+  "primary_sponsor": "Ted Cruz",
+  "sponsor_names": [
+    "Ted Cruz",
+    "Cynthia Lummis",
+    "William Hagerty",
+    "Thom Tillis",
+    "Tim Sheehy",
+    "Ted Budd",
+    "Bernie Moreno",
+    "John Curtis",
+    "Tom Cotton",
+    "Mike Lee",
+    "Jim Banks",
+    "Steve Daines",
+    "Marsha Blackburn",
+    "Tim Scott",
+    "David McCormick"
+  ]
+}
